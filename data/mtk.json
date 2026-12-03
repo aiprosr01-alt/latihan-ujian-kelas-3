@@ -18,7 +18,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_1.mp3"
     },
     {
       "id": "mtk_2",
@@ -35,7 +36,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_2.mp3"
     },
     {
       "id": "mtk_3",
@@ -52,7 +54,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_3.mp3"
     },
     {
       "id": "mtk_4",
@@ -69,7 +72,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_4.mp3"
     },
     {
       "id": "mtk_5",
@@ -86,7 +90,8 @@
       ],
       "jawaban": 3,
       "gambar": "assets/mtk/img_01.png",
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_5.mp3"
     },
     {
       "id": "mtk_6",
@@ -103,7 +108,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_6.mp3"
     },
     {
       "id": "mtk_7",
@@ -120,7 +126,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_7.mp3"
     },
     {
       "id": "mtk_8",
@@ -137,7 +144,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_8.mp3"
     },
     {
       "id": "mtk_9",
@@ -154,7 +162,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_9.mp3"
     },
     {
       "id": "mtk_10",
@@ -171,7 +180,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_10.mp3"
     },
     {
       "id": "mtk_11",
@@ -188,7 +198,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_11.mp3"
     },
     {
       "id": "mtk_12",
@@ -205,7 +216,8 @@
       ],
       "jawaban": 3,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_12.mp3"
     },
     {
       "id": "mtk_13",
@@ -222,7 +234,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_13.mp3"
     },
     {
       "id": "mtk_14",
@@ -239,7 +252,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_14.mp3"
     },
     {
       "id": "mtk_15",
@@ -256,7 +270,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_15.mp3"
     },
     {
       "id": "mtk_16",
@@ -273,7 +288,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_16.mp3"
     },
     {
       "id": "mtk_17",
@@ -290,7 +306,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_17.mp3"
     },
     {
       "id": "mtk_18",
@@ -307,7 +324,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_18.mp3"
     },
     {
       "id": "mtk_19",
@@ -324,7 +342,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_19.mp3"
     },
     {
       "id": "mtk_20",
@@ -341,7 +360,8 @@
       ],
       "jawaban": 3,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_20.mp3"
     },
     {
       "id": "mtk_21",
@@ -358,7 +378,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_21.mp3"
     },
     {
       "id": "mtk_22",
@@ -375,7 +396,8 @@
       ],
       "jawaban": 3,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_22.mp3"
     },
     {
       "id": "mtk_23",
@@ -392,7 +414,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_23.mp3"
     },
     {
       "id": "mtk_24",
@@ -409,7 +432,8 @@
       ],
       "jawaban": 0,
       "gambar": "assets/mtk/img_02.png",
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_24.mp3"
     },
     {
       "id": "mtk_25",
@@ -426,7 +450,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_25.mp3"
     },
     {
       "id": "mtk_26",
@@ -443,7 +468,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_26.mp3"
     },
     {
       "id": "mtk_27",
@@ -460,7 +486,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_27.mp3"
     },
     {
       "id": "mtk_28",
@@ -477,7 +504,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_28.mp3"
     },
     {
       "id": "mtk_29",
@@ -494,7 +522,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_29.mp3"
     },
     {
       "id": "mtk_30",
@@ -511,7 +540,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_30.mp3"
     },
     {
       "id": "mtk_31",
@@ -531,7 +561,8 @@
         3
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_31.mp3"
     },
     {
       "id": "mtk_32",
@@ -551,7 +582,8 @@
         3
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_32.mp3"
     },
     {
       "id": "mtk_33",
@@ -571,7 +603,8 @@
         2
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_33.mp3"
     },
     {
       "id": "mtk_34",
@@ -591,7 +624,8 @@
         2
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_34.mp3"
     },
     {
       "id": "mtk_35",
@@ -611,7 +645,8 @@
         2
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_35.mp3"
     },
     {
       "id": "mtk_36",
@@ -659,7 +694,8 @@
         0
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_36.mp3"
     },
     {
       "id": "mtk_37",
@@ -675,7 +711,8 @@
       ],
       "gambar": null,
       "needs_review": false,
-      "pembahasan": "3.518 + 1.976 = 5.494"
+      "pembahasan": "3.518 + 1.976 = 5.494",
+      "audio": "assets/audio/mtk/mtk_37.mp3"
     },
     {
       "id": "mtk_38",
@@ -691,7 +728,8 @@
       ],
       "gambar": null,
       "needs_review": false,
-      "pembahasan": "3.018 - 972 = 2.046"
+      "pembahasan": "3.018 - 972 = 2.046",
+      "audio": "assets/audio/mtk/mtk_38.mp3"
     },
     {
       "id": "mtk_39",
@@ -706,7 +744,8 @@
       ],
       "gambar": null,
       "needs_review": false,
-      "pembahasan": "8 x 7 = 56"
+      "pembahasan": "8 x 7 = 56",
+      "audio": "assets/audio/mtk/mtk_39.mp3"
     },
     {
       "id": "mtk_40",
@@ -722,7 +761,8 @@
       ],
       "gambar": null,
       "needs_review": false,
-      "pembahasan": "3 x 10 = 30 telur"
+      "pembahasan": "3 x 10 = 30 telur",
+      "audio": "assets/audio/mtk/mtk_40.mp3"
     },
     {
       "id": "mtk_41",
@@ -738,7 +778,8 @@
       ],
       "gambar": null,
       "needs_review": false,
-      "pembahasan": "40 - 28 = 12 km"
+      "pembahasan": "40 - 28 = 12 km",
+      "audio": "assets/audio/mtk/mtk_41.mp3"
     },
     {
       "id": "mtk_42",
@@ -754,7 +795,8 @@
       ],
       "gambar": null,
       "needs_review": false,
-      "pembahasan": "2.000 + 200 + 30 + 9 = 2.239"
+      "pembahasan": "2.000 + 200 + 30 + 9 = 2.239",
+      "audio": "assets/audio/mtk/mtk_42.mp3"
     },
     {
       "id": "mtk_43",
@@ -769,7 +811,8 @@
       ],
       "gambar": null,
       "needs_review": false,
-      "pembahasan": "45 x 6 = 270"
+      "pembahasan": "45 x 6 = 270",
+      "audio": "assets/audio/mtk/mtk_43.mp3"
     },
     {
       "id": "mtk_44",
@@ -785,7 +828,8 @@
       ],
       "gambar": null,
       "needs_review": false,
-      "pembahasan": "Urutkan dari angka terkecil: 1, 2, 4, 6 -> 1.246"
+      "pembahasan": "Urutkan dari angka terkecil: 1, 2, 4, 6 -> 1.246",
+      "audio": "assets/audio/mtk/mtk_44.mp3"
     },
     {
       "id": "mtk_45",
@@ -799,7 +843,8 @@
         "dua ribu tiga ratus empat puluh lima"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_45.mp3"
     },
     {
       "id": "mtk_46",
@@ -815,7 +860,8 @@
       ],
       "gambar": null,
       "needs_review": false,
-      "pembahasan": "400 - 125 = 275 buah"
+      "pembahasan": "400 - 125 = 275 buah",
+      "audio": "assets/audio/mtk/mtk_46.mp3"
     }
   ]
 }

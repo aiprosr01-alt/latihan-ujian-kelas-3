@@ -18,7 +18,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_1.mp3"
     },
     {
       "id": "p_english_2",
@@ -35,7 +36,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_2.mp3"
     },
     {
       "id": "p_english_3",
@@ -52,7 +54,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_3.mp3"
     },
     {
       "id": "p_english_4",
@@ -69,7 +72,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_4.mp3"
     },
     {
       "id": "p_english_5",
@@ -86,7 +90,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_5.mp3"
     },
     {
       "id": "p_english_6",
@@ -103,7 +108,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_6.mp3"
     },
     {
       "id": "p_english_7",
@@ -120,7 +126,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_7.mp3"
     },
     {
       "id": "p_english_8",
@@ -137,7 +144,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_8.mp3"
     },
     {
       "id": "p_english_9",
@@ -154,7 +162,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_9.mp3"
     },
     {
       "id": "p_english_10",
@@ -171,7 +180,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_10.mp3"
     },
     {
       "id": "p_english_11",
@@ -188,7 +198,8 @@
       ],
       "jawaban": 3,
       "gambar": "assets/p_english/img_01.png",
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_11.mp3"
     },
     {
       "id": "p_english_12",
@@ -205,7 +216,8 @@
       ],
       "jawaban": 3,
       "gambar": "assets/p_english/img_02.png",
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_12.mp3"
     },
     {
       "id": "p_english_13",
@@ -222,7 +234,8 @@
       ],
       "jawaban": 2,
       "gambar": "assets/p_english/img_03.png",
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_13.mp3"
     },
     {
       "id": "p_english_14",
@@ -239,7 +252,8 @@
       ],
       "jawaban": 0,
       "gambar": "assets/p_english/img_04.png",
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_14.mp3"
     },
     {
       "id": "p_english_15",
@@ -288,7 +302,8 @@
         0
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_15.mp3"
     },
     {
       "id": "p_english_16",
@@ -305,7 +320,8 @@
       ],
       "jawaban": 0,
       "gambar": "assets/p_english/img_06.png",
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_16.mp3"
     },
     {
       "id": "p_english_17",
@@ -322,7 +338,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_17.mp3"
     },
     {
       "id": "p_english_18",
@@ -339,7 +356,8 @@
       ],
       "jawaban": 2,
       "gambar": "assets/p_english/img_02.png",
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_18.mp3"
     },
     {
       "id": "p_english_19",
@@ -356,7 +374,8 @@
       ],
       "jawaban": 0,
       "gambar": "assets/p_english/img_04.png",
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_19.mp3"
     },
     {
       "id": "p_english_20",
@@ -373,7 +392,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_20.mp3"
     },
     {
       "id": "p_english_21",
@@ -390,7 +410,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_21.mp3"
     },
     {
       "id": "p_english_22",
@@ -407,7 +428,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_22.mp3"
     },
     {
       "id": "p_english_23",
@@ -424,7 +446,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_23.mp3"
     },
     {
       "id": "p_english_24",
@@ -441,7 +464,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_24.mp3"
     },
     {
       "id": "p_english_25",
@@ -458,7 +482,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_25.mp3"
     },
     {
       "id": "p_english_26",
@@ -472,7 +497,8 @@
         "four cups of tea"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_26.mp3"
     },
     {
       "id": "p_english_27",
@@ -486,7 +512,8 @@
         "three slices of bread"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_27.mp3"
     },
     {
       "id": "p_english_28",
@@ -500,7 +527,8 @@
         "two bottles of milk"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_28.mp3"
     },
     {
       "id": "p_english_29",
@@ -514,7 +542,8 @@
         "three plates of fried rice"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_29.mp3"
     },
     {
       "id": "p_english_30",
@@ -528,7 +557,8 @@
         "two bowls of salad"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_30.mp3"
     }
   ]
 }

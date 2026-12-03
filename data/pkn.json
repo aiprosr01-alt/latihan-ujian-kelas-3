@@ -18,7 +18,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_1.mp3"
     },
     {
       "id": "pkn_2",
@@ -35,7 +36,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_2.mp3"
     },
     {
       "id": "pkn_3",
@@ -52,7 +54,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_3.mp3"
     },
     {
       "id": "pkn_4",
@@ -69,7 +72,8 @@
       ],
       "jawaban": 3,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_4.mp3"
     },
     {
       "id": "pkn_5",
@@ -86,7 +90,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_5.mp3"
     },
     {
       "id": "pkn_6",
@@ -103,7 +108,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_6.mp3"
     },
     {
       "id": "pkn_7",
@@ -120,7 +126,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_7.mp3"
     },
     {
       "id": "pkn_8",
@@ -137,7 +144,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_8.mp3"
     },
     {
       "id": "pkn_9",
@@ -154,7 +162,8 @@
       ],
       "jawaban": 3,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_9.mp3"
     },
     {
       "id": "pkn_10",
@@ -171,7 +180,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_10.mp3"
     },
     {
       "id": "pkn_11",
@@ -188,7 +198,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_11.mp3"
     },
     {
       "id": "pkn_12",
@@ -205,7 +216,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_12.mp3"
     },
     {
       "id": "pkn_13",
@@ -222,7 +234,8 @@
       ],
       "jawaban": 3,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_13.mp3"
     },
     {
       "id": "pkn_14",
@@ -239,7 +252,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_14.mp3"
     },
     {
       "id": "pkn_15",
@@ -256,7 +270,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_15.mp3"
     },
     {
       "id": "pkn_16",
@@ -273,7 +288,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_16.mp3"
     },
     {
       "id": "pkn_17",
@@ -290,7 +306,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_17.mp3"
     },
     {
       "id": "pkn_18",
@@ -307,7 +324,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_18.mp3"
     },
     {
       "id": "pkn_19",
@@ -324,7 +342,8 @@
       ],
       "jawaban": 3,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_19.mp3"
     },
     {
       "id": "pkn_20",
@@ -341,7 +360,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_20.mp3"
     },
     {
       "id": "pkn_21",
@@ -358,7 +378,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_21.mp3"
     },
     {
       "id": "pkn_22",
@@ -375,7 +396,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_22.mp3"
     },
     {
       "id": "pkn_23",
@@ -392,7 +414,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_23.mp3"
     },
     {
       "id": "pkn_24",
@@ -409,7 +432,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_24.mp3"
     },
     {
       "id": "pkn_25",
@@ -426,7 +450,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_25.mp3"
     },
     {
       "id": "pkn_26",
@@ -443,7 +468,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_26.mp3"
     },
     {
       "id": "pkn_27",
@@ -460,7 +486,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_27.mp3"
     },
     {
       "id": "pkn_28",
@@ -477,7 +504,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_28.mp3"
     },
     {
       "id": "pkn_29",
@@ -494,7 +522,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_29.mp3"
     },
     {
       "id": "pkn_30",
@@ -511,7 +540,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_30.mp3"
     },
     {
       "id": "pkn_31",
@@ -531,7 +561,8 @@
         1
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_31.mp3"
     },
     {
       "id": "pkn_32",
@@ -551,7 +582,8 @@
         1
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_32.mp3"
     },
     {
       "id": "pkn_33",
@@ -571,7 +603,8 @@
         1
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_33.mp3"
     },
     {
       "id": "pkn_34",
@@ -591,7 +624,8 @@
         1
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_34.mp3"
     },
     {
       "id": "pkn_35",
@@ -611,7 +645,8 @@
         3
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_35.mp3"
     },
     {
       "id": "pkn_36",
@@ -659,7 +694,8 @@
         3
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_36.mp3"
     },
     {
       "id": "pkn_37",
@@ -673,7 +709,8 @@
         "seimbang"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_37.mp3"
     },
     {
       "id": "pkn_38",
@@ -688,7 +725,8 @@
         "hukuman"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_38.mp3"
     },
     {
       "id": "pkn_39",
@@ -703,7 +741,8 @@
         "menghargai"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_39.mp3"
     },
     {
       "id": "pkn_40",
@@ -717,7 +756,8 @@
         "kewajiban"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_40.mp3"
     },
     {
       "id": "pkn_41",
@@ -731,7 +771,8 @@
         "hak"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_41.mp3"
     },
     {
       "id": "pkn_42",
@@ -745,7 +786,8 @@
         "bhinneka tunggal ika"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_42.mp3"
     },
     {
       "id": "pkn_43",
@@ -760,7 +802,8 @@
         "indonesia"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_43.mp3"
     },
     {
       "id": "pkn_44",
@@ -774,7 +817,8 @@
         "jawa"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_44.mp3"
     },
     {
       "id": "pkn_45",
@@ -790,7 +834,8 @@
         "menghina"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_45.mp3"
     },
     {
       "id": "pkn_46",
@@ -804,7 +849,8 @@
         "bangsa"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_46.mp3"
     }
   ]
 }

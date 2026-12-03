@@ -18,7 +18,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_1.mp3"
     },
     {
       "id": "pai_2",
@@ -35,7 +36,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_2.mp3"
     },
     {
       "id": "pai_3",
@@ -52,7 +54,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_3.mp3"
     },
     {
       "id": "pai_4",
@@ -69,7 +72,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_4.mp3"
     },
     {
       "id": "pai_5",
@@ -86,7 +90,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_5.mp3"
     },
     {
       "id": "pai_6",
@@ -103,7 +108,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_6.mp3"
     },
     {
       "id": "pai_7",
@@ -120,7 +126,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_7.mp3"
     },
     {
       "id": "pai_8",
@@ -137,7 +144,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_8.mp3"
     },
     {
       "id": "pai_9",
@@ -154,7 +162,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_9.mp3"
     },
     {
       "id": "pai_10",
@@ -171,7 +180,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_10.mp3"
     },
     {
       "id": "pai_11",
@@ -188,7 +198,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_11.mp3"
     },
     {
       "id": "pai_12",
@@ -205,7 +216,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_12.mp3"
     },
     {
       "id": "pai_13",
@@ -222,7 +234,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_13.mp3"
     },
     {
       "id": "pai_14",
@@ -239,7 +252,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_14.mp3"
     },
     {
       "id": "pai_15",
@@ -256,7 +270,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_15.mp3"
     },
     {
       "id": "pai_16",
@@ -273,7 +288,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_16.mp3"
     },
     {
       "id": "pai_17",
@@ -290,7 +306,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_17.mp3"
     },
     {
       "id": "pai_18",
@@ -307,7 +324,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_18.mp3"
     },
     {
       "id": "pai_19",
@@ -324,7 +342,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_19.mp3"
     },
     {
       "id": "pai_20",
@@ -341,7 +360,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_20.mp3"
     },
     {
       "id": "pai_21",
@@ -358,7 +378,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_21.mp3"
     },
     {
       "id": "pai_22",
@@ -375,7 +396,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_22.mp3"
     },
     {
       "id": "pai_23",
@@ -392,7 +414,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_23.mp3"
     },
     {
       "id": "pai_24",
@@ -409,7 +432,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_24.mp3"
     },
     {
       "id": "pai_25",
@@ -426,7 +450,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_25.mp3"
     },
     {
       "id": "pai_26",
@@ -443,7 +468,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_26.mp3"
     },
     {
       "id": "pai_27",
@@ -460,7 +486,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_27.mp3"
     },
     {
       "id": "pai_28",
@@ -477,7 +504,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_28.mp3"
     },
     {
       "id": "pai_29",
@@ -494,7 +522,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_29.mp3"
     },
     {
       "id": "pai_30",
@@ -511,7 +540,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_30.mp3"
     },
     {
       "id": "pai_31",
@@ -528,7 +558,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_31.mp3"
     },
     {
       "id": "pai_32",
@@ -545,7 +576,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_32.mp3"
     },
     {
       "id": "pai_33",
@@ -562,7 +594,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_33.mp3"
     },
     {
       "id": "pai_34",
@@ -579,7 +612,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_34.mp3"
     },
     {
       "id": "pai_35",
@@ -596,7 +630,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_35.mp3"
     },
     {
       "id": "pai_36",
@@ -613,7 +648,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_36.mp3"
     },
     {
       "id": "pai_37",
@@ -630,7 +666,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_37.mp3"
     },
     {
       "id": "pai_38",
@@ -647,7 +684,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_38.mp3"
     },
     {
       "id": "pai_39",
@@ -664,7 +702,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_39.mp3"
     },
     {
       "id": "pai_40",
@@ -681,7 +720,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_40.mp3"
     },
     {
       "id": "pai_41",
@@ -731,7 +771,8 @@
         0
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_41.mp3"
     },
     {
       "id": "pai_42",
@@ -746,7 +787,8 @@
         "malaikat jibril"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_42.mp3"
     },
     {
       "id": "pai_43",
@@ -760,7 +802,8 @@
         "berdiri sendiri"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_43.mp3"
     },
     {
       "id": "pai_44",
@@ -774,7 +817,8 @@
         "besar"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_44.mp3"
     },
     {
       "id": "pai_45",
@@ -790,7 +834,8 @@
         "sebelum terbit fajar"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_45.mp3"
     },
     {
       "id": "pai_46",
@@ -805,7 +850,8 @@
         "domba"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_46.mp3"
     }
   ]
 }

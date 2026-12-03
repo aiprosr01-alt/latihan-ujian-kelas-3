@@ -16,7 +16,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_1.mp3"
     },
     {
       "id": "ipas_2",
@@ -31,7 +32,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_2.mp3"
     },
     {
       "id": "ipas_3",
@@ -46,7 +48,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_3.mp3"
     },
     {
       "id": "ipas_4",
@@ -61,7 +64,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_4.mp3"
     },
     {
       "id": "ipas_5",
@@ -77,7 +81,8 @@
       "jawaban": 1,
       "gambar": null,
       "needs_review": false,
-      "pembahasan": "Energi juga berasal dari matahari, angin, air, makanan, dll."
+      "pembahasan": "Energi juga berasal dari matahari, angin, air, makanan, dll.",
+      "audio": "assets/audio/ipas/ipas_5.mp3"
     },
     {
       "id": "ipas_6",
@@ -92,7 +97,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_6.mp3"
     },
     {
       "id": "ipas_7",
@@ -108,7 +114,8 @@
       "jawaban": 1,
       "gambar": null,
       "needs_review": false,
-      "pembahasan": "Membeli barang sesuai kebutuhan baru disebut sikap hemat."
+      "pembahasan": "Membeli barang sesuai kebutuhan baru disebut sikap hemat.",
+      "audio": "assets/audio/ipas/ipas_7.mp3"
     },
     {
       "id": "ipas_8",
@@ -125,7 +132,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_8.mp3"
     },
     {
       "id": "ipas_9",
@@ -142,7 +150,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_9.mp3"
     },
     {
       "id": "ipas_10",
@@ -159,7 +168,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_10.mp3"
     },
     {
       "id": "ipas_11",
@@ -176,7 +186,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_11.mp3"
     },
     {
       "id": "ipas_12",
@@ -193,7 +204,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_12.mp3"
     },
     {
       "id": "ipas_13",
@@ -210,7 +222,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_13.mp3"
     },
     {
       "id": "ipas_14",
@@ -227,7 +240,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_14.mp3"
     },
     {
       "id": "ipas_15",
@@ -244,7 +258,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_15.mp3"
     },
     {
       "id": "ipas_16",
@@ -261,7 +276,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_16.mp3"
     },
     {
       "id": "ipas_17",
@@ -278,7 +294,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_17.mp3"
     },
     {
       "id": "ipas_18",
@@ -298,7 +315,8 @@
         2
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_18.mp3"
     },
     {
       "id": "ipas_19",
@@ -318,7 +336,8 @@
         2
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_19.mp3"
     },
     {
       "id": "ipas_20",
@@ -338,7 +357,8 @@
         1
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_20.mp3"
     },
     {
       "id": "ipas_21",
@@ -358,7 +378,8 @@
         2
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_21.mp3"
     },
     {
       "id": "ipas_22",
@@ -378,7 +399,8 @@
         2
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_22.mp3"
     },
     {
       "id": "ipas_23",
@@ -438,7 +460,8 @@
         5
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_23.mp3"
     },
     {
       "id": "ipas_24",
@@ -454,7 +477,8 @@
         "hidung dan paru-paru"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_24.mp3"
     },
     {
       "id": "ipas_25",
@@ -469,7 +493,8 @@
         "tangan dan kaki"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_25.mp3"
     },
     {
       "id": "ipas_26",
@@ -484,7 +509,8 @@
         "gerak"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_26.mp3"
     },
     {
       "id": "ipas_27",
@@ -502,7 +528,8 @@
         "alat listrik"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_27.mp3"
     },
     {
       "id": "ipas_28",
@@ -518,7 +545,8 @@
         "stek"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_28.mp3"
     },
     {
       "id": "ipas_29",
@@ -534,7 +562,8 @@
         "arca"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_29.mp3"
     }
   ]
 }

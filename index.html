@@ -938,68 +938,138 @@
     }
 
     // =========================================================
-    // 3. Tombol 🔊 Baca Soal (Direct click handler, cancel first)
+    // 3. Tombol 🔊 Baca Soal (Neural MP3 + Smart Web Speech fallback)
     // =========================================================
+    let ttsAudio = null;
+
     function stopSpeech() {
+      if (ttsAudio) {
+        ttsAudio.onended = null;
+        ttsAudio.onerror = null;
+        ttsAudio.pause();
+        ttsAudio.currentTime = 0;
+      }
       if ("speechSynthesis" in window) {
         window.speechSynthesis.cancel();
       }
       state.speaking = false;
     }
 
-    function speakQuestion() {
-      state.ttsError = "";
+    function normalizeSpokenText(text, lang) {
+      let s = String(text || "");
+      const blankWord = lang === "en-US" ? ", blank, " : ", titik titik, ";
+      s = s.replace(/\[\s*\]/g, blankWord);
+      s = s.replace(/(?:\.\s*){3,}|_{3,}|…+/g, blankWord);
+      if (lang === "en-US") {
+        s = s.replace(/\ba\.m\.?\b/gi, "A M").replace(/\bp\.m\.?\b/gi, "P M");
+        s = s.replace(/(\d)\s*[x×]\s*(\d)/g, "$1 times $2");
+        s = s.replace(/(\d)\s*\+\s*(\d)/g, "$1 plus $2");
+        s = s.replace(/(\d)\s*[−-]\s*(\d)/g, "$1 minus $2");
+        s = s.replace(/=/g, " equals ").replace(/</g, " less than ").replace(/>/g, " greater than ");
+      } else {
+        s = s.replace(/\bSwt\.?/g, "Subhanahu wa Ta'ala").replace(/\bsaw\.?/gi, "Sallallahu alaihi wasallam");
+        s = s.replace(/\bRp\.?\s*([\d.]+)/g, "$1 rupiah");
+        s = s.replace(/(\d)\s*[x×]\s*(\d)/g, "$1 kali $2");
+        s = s.replace(/(\d)\s*:\s*(\d)/g, "$1 dibagi $2");
+        s = s.replace(/(\d)\s*\+\s*(\d)/g, "$1 ditambah $2");
+        s = s.replace(/(\d)\s*[−-]\s*(\d)/g, "$1 dikurangi $2");
+        s = s.replace(/=/g, " sama dengan ").replace(/</g, " lebih kecil dari ").replace(/>/g, " lebih besar dari ");
+      }
+      return s.replace(/\s+/g, " ").trim();
+    }
+
+    function pickBestVoice(lang) {
+      const voices = window.speechSynthesis.getVoices() || [];
+      const prefix = lang.split("-")[0].toLowerCase();
+      const target = lang.toLowerCase();
+      const candidates = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith(prefix));
+      if (!candidates.length) return { voice: null, anyVoices: voices.length > 0 };
+
+      const score = (v) => {
+        const n = (v.name || "").toLowerCase();
+        let pts = 0;
+        if (v.lang.toLowerCase() === target) pts += 15;
+        if (!v.localService) pts += 25;
+        if (/google|natural|online|premium|enhanced|siri|damayanti|ava|aria|jenny|samantha/.test(n)) pts += 50;
+        return pts;
+      };
+      candidates.sort((a, b) => score(b) - score(a));
+      return { voice: candidates[0], anyVoices: true };
+    }
+
+    function speakWithWebSpeech(q) {
       if (!("speechSynthesis" in window)) {
+        state.speaking = false;
         state.ttsError = "Suara tidak tersedia di browser ini.";
         render();
         return;
       }
-
-      if (state.speaking) {
-        window.speechSynthesis.cancel();
-        state.speaking = false;
-        render();
-        return;
-      }
-
-      const q = state.questions[state.qIdx];
-      if (!q) return;
-
       window.speechSynthesis.cancel();
       const lang = (state.currentSubject && state.currentSubject.lang) || "id-ID";
-      const voices = window.speechSynthesis.getVoices() || [];
-      const prefix = lang.split("-")[0].toLowerCase();
-      const matchedVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith(prefix));
-
-      if (voices.length > 0 && !matchedVoice) {
+      const { voice, anyVoices } = pickBestVoice(lang);
+      if (anyVoices && !voice) {
         state.ttsError = `Voice ${lang} belum tersedia di perangkat ini.`;
       }
 
-      let textToRead = q.soal.replace(/\.{3,}|_{3,}/g, " titik titik ");
+      let textToRead = normalizeSpokenText(q.soal, lang) + ".";
       if (q.tipe === "pg" || q.tipe === "pg_kompleks") {
+        if (q.tipe === "pg_kompleks") {
+          textToRead += lang === "en-US" ? " Choose more than one." : " Pilih lebih dari satu jawaban.";
+        }
         q.opsi.forEach((opt, i) => {
-          textToRead += `. ${String.fromCharCode(65 + i)}, ${opt}`;
+          const ltr = String.fromCharCode(65 + i);
+          const prefix = lang === "en-US" ? `Option ${ltr}:` : `Pilihan ${ltr}:`;
+          textToRead += ` ${prefix} ${normalizeSpokenText(opt, lang)}.`;
         });
       }
 
       const utter = new SpeechSynthesisUtterance(textToRead);
       utter.lang = lang;
-      utter.rate = 0.94;
-      if (matchedVoice) utter.voice = matchedVoice;
-
-      utter.onend = () => {
-        state.speaking = false;
-        render();
-      };
+      utter.rate = 0.96;
+      utter.pitch = 1.04;
+      if (voice) utter.voice = voice;
+      utter.onend = () => { state.speaking = false; render(); };
       utter.onerror = () => {
         state.speaking = false;
         state.ttsError = `Gagal memutar suara (${lang}).`;
         render();
       };
-
       state.speaking = true;
       window.speechSynthesis.speak(utter);
       render();
+    }
+
+    function speakQuestion() {
+      state.ttsError = "";
+      if (state.speaking) {
+        stopSpeech();
+        render();
+        return;
+      }
+      const q = state.questions[state.qIdx];
+      if (!q) return;
+      stopSpeech();
+
+      if (q.audio) {
+        if (!ttsAudio) ttsAudio = new Audio();
+        ttsAudio.src = q.audio;
+        ttsAudio.onended = () => {
+          state.speaking = false;
+          render();
+        };
+        ttsAudio.onerror = () => {
+          speakWithWebSpeech(q);
+        };
+        state.speaking = true;
+        const p = ttsAudio.play();
+        if (p && p.catch) {
+          p.catch(() => speakWithWebSpeech(q));
+        }
+        render();
+        return;
+      }
+
+      speakWithWebSpeech(q);
     }
 
     // =========================================================

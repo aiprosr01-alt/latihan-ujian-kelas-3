@@ -18,7 +18,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_1.mp3"
     },
     {
       "id": "b_indo_2",
@@ -35,7 +36,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_2.mp3"
     },
     {
       "id": "b_indo_3",
@@ -52,7 +54,8 @@
       ],
       "jawaban": 3,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_3.mp3"
     },
     {
       "id": "b_indo_4",
@@ -69,7 +72,8 @@
       ],
       "jawaban": 3,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_4.mp3"
     },
     {
       "id": "b_indo_5",
@@ -86,7 +90,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_5.mp3"
     },
     {
       "id": "b_indo_6",
@@ -103,7 +108,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_6.mp3"
     },
     {
       "id": "b_indo_7",
@@ -120,7 +126,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_7.mp3"
     },
     {
       "id": "b_indo_8",
@@ -137,7 +144,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_8.mp3"
     },
     {
       "id": "b_indo_9",
@@ -154,7 +162,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_9.mp3"
     },
     {
       "id": "b_indo_10",
@@ -171,7 +180,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_10.mp3"
     },
     {
       "id": "b_indo_11",
@@ -188,7 +198,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_11.mp3"
     },
     {
       "id": "b_indo_12",
@@ -205,7 +216,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_12.mp3"
     },
     {
       "id": "b_indo_13",
@@ -222,7 +234,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_13.mp3"
     },
     {
       "id": "b_indo_14",
@@ -239,7 +252,8 @@
       ],
       "jawaban": 3,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_14.mp3"
     },
     {
       "id": "b_indo_15",
@@ -256,7 +270,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_15.mp3"
     },
     {
       "id": "b_indo_16",
@@ -276,7 +291,8 @@
         2
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_16.mp3"
     },
     {
       "id": "b_indo_17",
@@ -296,7 +312,8 @@
         2
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_17.mp3"
     },
     {
       "id": "b_indo_18",
@@ -316,7 +333,8 @@
         2
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_18.mp3"
     },
     {
       "id": "b_indo_19",
@@ -336,7 +354,8 @@
         2
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_19.mp3"
     },
     {
       "id": "b_indo_20",
@@ -356,7 +375,8 @@
         3
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_20.mp3"
     },
     {
       "id": "b_indo_21",
@@ -404,7 +424,8 @@
         1
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_21.mp3"
     },
     {
       "id": "b_indo_22",
@@ -418,7 +439,8 @@
         "egrang"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_22.mp3"
     },
     {
       "id": "b_indo_23",
@@ -434,7 +456,8 @@
         "kalimat tanya tertutup"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_23.mp3"
     },
     {
       "id": "b_indo_24",
@@ -448,7 +471,8 @@
         "egrang"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_24.mp3"
     },
     {
       "id": "b_indo_25",
@@ -462,7 +486,8 @@
         "ketahuan"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_25.mp3"
     },
     {
       "id": "b_indo_26",
@@ -476,7 +501,8 @@
         "akrobat"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_26.mp3"
     },
     {
       "id": "b_indo_27",
@@ -493,7 +519,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_27.mp3"
     },
     {
       "id": "b_indo_28",
@@ -510,7 +537,8 @@
       ],
       "jawaban": 3,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_28.mp3"
     },
     {
       "id": "b_indo_29",
@@ -527,7 +555,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_29.mp3"
     },
     {
       "id": "b_indo_30",
@@ -544,7 +573,8 @@
       ],
       "jawaban": 3,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_30.mp3"
     },
     {
       "id": "b_indo_31",
@@ -561,7 +591,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_31.mp3"
     },
     {
       "id": "b_indo_32",
@@ -578,7 +609,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_32.mp3"
     },
     {
       "id": "b_indo_33",
@@ -595,7 +627,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_33.mp3"
     },
     {
       "id": "b_indo_34",
@@ -612,7 +645,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_34.mp3"
     },
     {
       "id": "b_indo_35",
@@ -629,7 +663,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_35.mp3"
     },
     {
       "id": "b_indo_36",
@@ -646,7 +681,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_36.mp3"
     },
     {
       "id": "b_indo_37",
@@ -660,7 +696,8 @@
         "fakta"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_37.mp3"
     },
     {
       "id": "b_indo_38",
@@ -674,7 +711,8 @@
         "denah"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_38.mp3"
     },
     {
       "id": "b_indo_39",
@@ -688,7 +726,8 @@
         "egrang"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_39.mp3"
     },
     {
       "id": "b_indo_40",
@@ -702,7 +741,8 @@
         "berapa"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_40.mp3"
     },
     {
       "id": "b_indo_41",
@@ -716,7 +756,8 @@
         "mengapa"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_41.mp3"
     },
     {
       "id": "b_indo_42",
@@ -732,7 +773,8 @@
         "kalimat tanya tertutup"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_42.mp3"
     },
     {
       "id": "b_indo_43",
@@ -746,7 +788,8 @@
         "bagaimana"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_43.mp3"
     },
     {
       "id": "b_indo_44",
@@ -762,7 +805,8 @@
         "seru"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_44.mp3"
     },
     {
       "id": "b_indo_45",
@@ -776,7 +820,8 @@
         "ketahuan"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_45.mp3"
     },
     {
       "id": "b_indo_46",
@@ -790,7 +835,8 @@
         "fiksi"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_46.mp3"
     },
     {
       "id": "b_indo_47",
@@ -805,7 +851,8 @@
         "sinar matahari"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_47.mp3"
     },
     {
       "id": "b_indo_48",
@@ -819,7 +866,8 @@
         "karena"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_48.mp3"
     },
     {
       "id": "b_indo_49",
@@ -833,7 +881,8 @@
         "akrobat"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_49.mp3"
     },
     {
       "id": "b_indo_50",
@@ -849,7 +898,8 @@
       ],
       "gambar": null,
       "needs_review": false,
-      "pembahasan": "Contoh: hore (senang), wah/wow (kagum)"
+      "pembahasan": "Contoh: hore (senang), wah/wow (kagum)",
+      "audio": "assets/audio/b_indo/b_indo_50.mp3"
     },
     {
       "id": "b_indo_51",
@@ -864,7 +914,8 @@
         "keadaan"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_51.mp3"
     }
   ]
 }

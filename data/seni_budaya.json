@@ -18,7 +18,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_1.mp3"
     },
     {
       "id": "seni_budaya_2",
@@ -35,7 +36,8 @@
       ],
       "jawaban": 3,
       "gambar": "assets/seni_budaya/img_01.png",
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_2.mp3"
     },
     {
       "id": "seni_budaya_3",
@@ -52,7 +54,8 @@
       ],
       "jawaban": 3,
       "gambar": "assets/seni_budaya/img_02.png",
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_3.mp3"
     },
     {
       "id": "seni_budaya_4",
@@ -69,7 +72,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_4.mp3"
     },
     {
       "id": "seni_budaya_5",
@@ -86,7 +90,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_5.mp3"
     },
     {
       "id": "seni_budaya_6",
@@ -103,7 +108,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_6.mp3"
     },
     {
       "id": "seni_budaya_7",
@@ -120,7 +126,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_7.mp3"
     },
     {
       "id": "seni_budaya_8",
@@ -137,7 +144,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_8.mp3"
     },
     {
       "id": "seni_budaya_9",
@@ -154,7 +162,8 @@
       ],
       "jawaban": 3,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_9.mp3"
     },
     {
       "id": "seni_budaya_10",
@@ -171,7 +180,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_10.mp3"
     },
     {
       "id": "seni_budaya_11",
@@ -188,7 +198,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_11.mp3"
     },
     {
       "id": "seni_budaya_12",
@@ -205,7 +216,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_12.mp3"
     },
     {
       "id": "seni_budaya_13",
@@ -222,7 +234,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_13.mp3"
     },
     {
       "id": "seni_budaya_14",
@@ -239,7 +252,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_14.mp3"
     },
     {
       "id": "seni_budaya_15",
@@ -256,7 +270,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_15.mp3"
     },
     {
       "id": "seni_budaya_16",
@@ -273,7 +288,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_16.mp3"
     },
     {
       "id": "seni_budaya_17",
@@ -290,7 +306,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_17.mp3"
     },
     {
       "id": "seni_budaya_18",
@@ -307,7 +324,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_18.mp3"
     },
     {
       "id": "seni_budaya_19",
@@ -324,7 +342,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_19.mp3"
     },
     {
       "id": "seni_budaya_20",
@@ -341,7 +360,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_20.mp3"
     },
     {
       "id": "seni_budaya_21",
@@ -358,7 +378,8 @@
       ],
       "jawaban": 2,
       "gambar": "assets/seni_budaya/img_03.png",
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_21.mp3"
     },
     {
       "id": "seni_budaya_22",
@@ -375,7 +396,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_22.mp3"
     },
     {
       "id": "seni_budaya_23",
@@ -392,7 +414,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_23.mp3"
     },
     {
       "id": "seni_budaya_24",
@@ -409,7 +432,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_24.mp3"
     },
     {
       "id": "seni_budaya_25",
@@ -426,7 +450,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_25.mp3"
     },
     {
       "id": "seni_budaya_26",
@@ -443,7 +468,8 @@
       ],
       "jawaban": 2,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_26.mp3"
     },
     {
       "id": "seni_budaya_27",
@@ -460,7 +486,8 @@
       ],
       "jawaban": 0,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_27.mp3"
     },
     {
       "id": "seni_budaya_28",
@@ -477,7 +504,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_28.mp3"
     },
     {
       "id": "seni_budaya_29",
@@ -494,7 +522,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_29.mp3"
     },
     {
       "id": "seni_budaya_30",
@@ -511,7 +540,8 @@
       ],
       "jawaban": 1,
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_30.mp3"
     },
     {
       "id": "seni_budaya_31",
@@ -526,7 +556,8 @@
         "gambar dekoratif"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_31.mp3"
     },
     {
       "id": "seni_budaya_32",
@@ -540,7 +571,8 @@
         "komik"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_32.mp3"
     },
     {
       "id": "seni_budaya_33",
@@ -554,7 +586,8 @@
         "panel"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_33.mp3"
     },
     {
       "id": "seni_budaya_34",
@@ -569,7 +602,8 @@
         "akrilik"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_34.mp3"
     },
     {
       "id": "seni_budaya_35",
@@ -585,7 +619,8 @@
         "tekstur kasar"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_35.mp3"
     },
     {
       "id": "seni_budaya_36",
@@ -600,7 +635,8 @@
         "tekstur semu"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_36.mp3"
     },
     {
       "id": "seni_budaya_37",
@@ -615,7 +651,8 @@
         "komik montase"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_37.mp3"
     },
     {
       "id": "seni_budaya_38",
@@ -630,7 +667,8 @@
         "alur"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_38.mp3"
     },
     {
       "id": "seni_budaya_39",
@@ -645,7 +683,8 @@
         "tekstur semu"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_39.mp3"
     },
     {
       "id": "seni_budaya_40",
@@ -660,7 +699,8 @@
         "komposisi simetris"
       ],
       "gambar": "assets/seni_budaya/img_04.png",
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_40.mp3"
     },
     {
       "id": "seni_budaya_41",
@@ -675,7 +715,8 @@
         "jingga"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_41.mp3"
     },
     {
       "id": "seni_budaya_42",
@@ -689,7 +730,8 @@
         "balon kata"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_42.mp3"
     },
     {
       "id": "seni_budaya_43",
@@ -703,7 +745,8 @@
         "angklung"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_43.mp3"
     },
     {
       "id": "seni_budaya_44",
@@ -718,7 +761,8 @@
         "gerak maknawi"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_44.mp3"
     },
     {
       "id": "seni_budaya_45",
@@ -732,7 +776,8 @@
         "putih"
       ],
       "gambar": null,
-      "needs_review": false
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_45.mp3"
     }
   ]
 }
