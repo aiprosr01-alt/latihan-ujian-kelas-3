@@ -1,0 +1,534 @@
+{
+  "id": "p_english",
+  "nama": "Primary English",
+  "lang": "en-US",
+  "soal": [
+    {
+      "id": "p_english_1",
+      "num": "1",
+      "bagian": "PART 1 – Multiple Choice (No. 1 – 14)",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "What do you eat for dinner?",
+      "opsi": [
+        "I eat rice, meat, and fruit",
+        "I drink a glass of water",
+        "I play with my doll",
+        "I ride a bicycle"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_2",
+      "num": "2",
+      "bagian": "PART 1 – Multiple Choice (No. 1 – 14)",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Which one is a fruit?",
+      "opsi": [
+        "Carrot",
+        "Spinach",
+        "Apple",
+        "Bread"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_3",
+      "num": "3",
+      "bagian": "PART 1 – Multiple Choice (No. 1 – 14)",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Why should I eat healthy food?",
+      "opsi": [
+        "Because it is good for my health",
+        "Because it makes me sleepy",
+        "Because it is very expensive",
+        "Because I don't like toys"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_4",
+      "num": "4",
+      "bagian": "PART 1 – Multiple Choice (No. 1 – 14)",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "We drink ... of milk.",
+      "opsi": [
+        "A slice",
+        "A glass",
+        "A bowl",
+        "A plate"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_5",
+      "num": "5",
+      "bagian": "PART 1 – Multiple Choice (No. 1 – 14)",
+      "tipe": "pg",
+      "bacaan": "Read the text carefully to answer questions number 5 to 9! My name is Sinta. I have a doll, a teddy bear, a toy car and a robot. My favourite toy is a teddy bear. My teddy bear is brown. Every night, Sinta plays with her teddy bear. Her brother plays with the toy car. Her sister plays with the doll and robot.",
+      "soal": "What toys does Sinta have?",
+      "opsi": [
+        "A doll, a teddy bear, a toy car, and a robot",
+        "A ball, a kite, a bike, and a train",
+        "A puppet, a dollhouse, and a ball",
+        "A robot, a spaceship, and a car"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_6",
+      "num": "6",
+      "bagian": "PART 1 – Multiple Choice (No. 1 – 14)",
+      "tipe": "pg",
+      "bacaan": "Read the text carefully to answer questions number 5 to 9! My name is Sinta. I have a doll, a teddy bear, a toy car and a robot. My favourite toy is a teddy bear. My teddy bear is brown. Every night, Sinta plays with her teddy bear. Her brother plays with the toy car. Her sister plays with the doll and robot.",
+      "soal": "What is Sinta's favorite toy?",
+      "opsi": [
+        "Her doll",
+        "Her teddy bear",
+        "Her toy car",
+        "Her robot"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_7",
+      "num": "7",
+      "bagian": "PART 1 – Multiple Choice (No. 1 – 14)",
+      "tipe": "pg",
+      "bacaan": "Read the text carefully to answer questions number 5 to 9! My name is Sinta. I have a doll, a teddy bear, a toy car and a robot. My favourite toy is a teddy bear. My teddy bear is brown. Every night, Sinta plays with her teddy bear. Her brother plays with the toy car. Her sister plays with the doll and robot.",
+      "soal": "What color is the teddy bear?",
+      "opsi": [
+        "Brown",
+        "White",
+        "Black",
+        "Pink"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_8",
+      "num": "8",
+      "bagian": "PART 1 – Multiple Choice (No. 1 – 14)",
+      "tipe": "pg",
+      "bacaan": "Read the text carefully to answer questions number 5 to 9! My name is Sinta. I have a doll, a teddy bear, a toy car and a robot. My favourite toy is a teddy bear. My teddy bear is brown. Every night, Sinta plays with her teddy bear. Her brother plays with the toy car. Her sister plays with the doll and robot.",
+      "soal": "When does Sinta play with her teddy bear?",
+      "opsi": [
+        "Every morning",
+        "Every afternoon",
+        "Every night",
+        "Every Sunday"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_9",
+      "num": "9",
+      "bagian": "PART 1 – Multiple Choice (No. 1 – 14)",
+      "tipe": "pg",
+      "bacaan": "Read the text carefully to answer questions number 5 to 9! My name is Sinta. I have a doll, a teddy bear, a toy car and a robot. My favourite toy is a teddy bear. My teddy bear is brown. Every night, Sinta plays with her teddy bear. Her brother plays with the toy car. Her sister plays with the doll and robot.",
+      "soal": "Who plays with Sinta's toy car?",
+      "opsi": [
+        "Her sister",
+        "Her brother",
+        "Her mother",
+        "Her father"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_10",
+      "num": "10",
+      "bagian": "PART 1 – Multiple Choice (No. 1 – 14)",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Which one is an uncountable noun?",
+      "opsi": [
+        "Apple",
+        "Book",
+        "Water",
+        "Chair"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_11",
+      "num": "11",
+      "bagian": "PART 1 – Multiple Choice (No. 1 – 14)",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "What is this? This is a ....",
+      "opsi": [
+        "Toy car",
+        "Doll",
+        "Robot",
+        "Teddy bear"
+      ],
+      "jawaban": 3,
+      "gambar": "assets/p_english/img_01.png",
+      "needs_review": false
+    },
+    {
+      "id": "p_english_12",
+      "num": "12",
+      "bagian": "PART 1 – Multiple Choice (No. 1 – 14)",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Haruto: What is that? Asahi: That is a ....",
+      "opsi": [
+        "Ball",
+        "Bike",
+        "Doll",
+        "Robot"
+      ],
+      "jawaban": 3,
+      "gambar": "assets/p_english/img_02.png",
+      "needs_review": false
+    },
+    {
+      "id": "p_english_13",
+      "num": "13",
+      "bagian": "PART 1 – Multiple Choice (No. 1 – 14)",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Jeongwoo kicks his ....",
+      "opsi": [
+        "Teddy bear",
+        "Robot",
+        "Ball",
+        "Toy box"
+      ],
+      "jawaban": 2,
+      "gambar": "assets/p_english/img_03.png",
+      "needs_review": false
+    },
+    {
+      "id": "p_english_14",
+      "num": "14",
+      "bagian": "PART 1 – Multiple Choice (No. 1 – 14)",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Is this a bike?",
+      "opsi": [
+        "Yes, it is",
+        "No, it is not",
+        "Yes, they are",
+        "No, they are not"
+      ],
+      "jawaban": 0,
+      "gambar": "assets/p_english/img_04.png",
+      "needs_review": false
+    },
+    {
+      "id": "p_english_15",
+      "num": "matching",
+      "bagian": "PART 2 – Matching & Essay",
+      "tipe": "menjodohkan",
+      "bacaan": null,
+      "soal": "Pasangkan pernyataan di sebelah kiri dengan jawaban di sebelah kanan!",
+      "opsi": {
+        "kiri": [
+          {
+            "teks": "Mum makes a ...................... for my lunch.",
+            "gambar": null
+          },
+          {
+            "teks": "Put the lettuce on the ......................",
+            "gambar": null
+          },
+          {
+            "teks": "I eat a ...................... of cereal for breakfast.",
+            "gambar": null
+          },
+          {
+            "teks": "I play with a ...................... and a dollhouse.",
+            "gambar": null
+          },
+          {
+            "teks": "Our puppets are in the ......................",
+            "gambar": null
+          }
+        ],
+        "kanan": [
+          "Toy box",
+          "Bread",
+          "Doll",
+          "Bowl",
+          "Cup",
+          "Plate"
+        ]
+      },
+      "jawaban": [
+        1,
+        5,
+        3,
+        2,
+        0
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_16",
+      "num": "1",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "I like playing ....",
+      "opsi": [
+        "Doll",
+        "Robot",
+        "Ball",
+        "Bike"
+      ],
+      "jawaban": 0,
+      "gambar": "assets/p_english/img_06.png",
+      "needs_review": false
+    },
+    {
+      "id": "p_english_17",
+      "num": "2",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "I drink a ... of milk every morning.",
+      "opsi": [
+        "Slice",
+        "Bowl",
+        "Glass",
+        "Plate"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_18",
+      "num": "3",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Haruto: What is that? Asahi: That is a ....",
+      "opsi": [
+        "Doll",
+        "Bike",
+        "Robot",
+        "Ball"
+      ],
+      "jawaban": 2,
+      "gambar": "assets/p_english/img_02.png",
+      "needs_review": false
+    },
+    {
+      "id": "p_english_19",
+      "num": "4",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Is this a bike?",
+      "opsi": [
+        "Yes, it is",
+        "No, it is not",
+        "Yes, I do",
+        "No, I don't"
+      ],
+      "jawaban": 0,
+      "gambar": "assets/p_english/img_04.png",
+      "needs_review": false
+    },
+    {
+      "id": "p_english_20",
+      "num": "5",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Which sentence is correct?",
+      "opsi": [
+        "I eats some rice for lunch.",
+        "I eat some rice for lunch.",
+        "I eating some rice for lunch.",
+        "I eat a rice for lunch."
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_21",
+      "num": "6",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "We usually eat lunch at ....",
+      "opsi": [
+        "Morning",
+        "Noon",
+        "Midnight",
+        "Dawn"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_22",
+      "num": "7",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "\"I like my teddy bear.\" The opposite expression is ....",
+      "opsi": [
+        "I love my teddy bear.",
+        "I have my teddy bear.",
+        "I don't like my teddy bear.",
+        "I play my teddy bear."
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_23",
+      "num": "8",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Rina has a toy that can fly in the sky. It is a ....",
+      "opsi": [
+        "Toy car",
+        "Dollhouse",
+        "Spaceship",
+        "Train set"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_24",
+      "num": "9",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "\"A cup of tea\" in Indonesian is ....",
+      "opsi": [
+        "Secangkir teh",
+        "Segelas susu",
+        "Sepiring nasi",
+        "Semangkuk sup"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_25",
+      "num": "10",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Which one is a toy?",
+      "opsi": [
+        "Bread",
+        "Puppet",
+        "Lettuce",
+        "Cereal"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_26",
+      "num": "1",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "isian",
+      "bacaan": "Word Bank: [ Bowl | Slice | Bottle | Plate | Cup ]\nWrite the complete quantifier phrase (example: Two glasses of water).",
+      "soal": "Four / tea → ________________________________________",
+      "opsi": [],
+      "jawaban": [
+        "four cups of tea"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_27",
+      "num": "2",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "isian",
+      "bacaan": "Word Bank: [ Bowl | Slice | Bottle | Plate | Cup ]\nWrite the complete quantifier phrase (example: Two glasses of water).",
+      "soal": "Three / bread → ________________________________________",
+      "opsi": [],
+      "jawaban": [
+        "three slices of bread"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_28",
+      "num": "3",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "isian",
+      "bacaan": "Word Bank: [ Bowl | Slice | Bottle | Plate | Cup ]\nWrite the complete quantifier phrase (example: Two glasses of water).",
+      "soal": "Two / milk → ________________________________________",
+      "opsi": [],
+      "jawaban": [
+        "two bottles of milk"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_29",
+      "num": "4",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "isian",
+      "bacaan": "Word Bank: [ Bowl | Slice | Bottle | Plate | Cup ]\nWrite the complete quantifier phrase (example: Two glasses of water).",
+      "soal": "Three / fried rice → ______________________________________",
+      "opsi": [],
+      "jawaban": [
+        "three plates of fried rice"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_english_30",
+      "num": "5",
+      "bagian": "PART 3 – Multiple Choice (No. 1 – 8",
+      "tipe": "isian",
+      "bacaan": "Word Bank: [ Bowl | Slice | Bottle | Plate | Cup ]\nWrite the complete quantifier phrase (example: Two glasses of water).",
+      "soal": "Two / salad → ________________________________________",
+      "opsi": [],
+      "jawaban": [
+        "two bowls of salad"
+      ],
+      "gambar": null,
+      "needs_review": false
+    }
+  ]
+}

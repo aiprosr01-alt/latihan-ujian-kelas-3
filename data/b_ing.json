@@ -1,0 +1,658 @@
+{
+  "id": "b_ing",
+  "nama": "Bahasa Inggris",
+  "lang": "en-US",
+  "soal": [
+    {
+      "id": "b_ing_1",
+      "num": "1",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "We usually eat dinner . . . .",
+      "opsi": [
+        "in the morning",
+        "in the afternoon",
+        "in the evening",
+        "in the bedroom"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_2",
+      "num": "2",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "Read the text below for questions 2 - 5! My Favorite Food My name is Rina. I like Indonesian food. My favorite food is Mie Aceh. I also like fried chicken and meatballs. I like rice, too. But I don't like noodles. My brother, Andi, likes noodles, but he doesn't like meatballs. We often eat our favorite food together.",
+      "soal": "What is Rina's favorite food?",
+      "opsi": [
+        "Fried chicken",
+        "Meatballs",
+        "Mie Aceh",
+        "Noodles"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_3",
+      "num": "3",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "Read the text below for questions 2 - 5! My Favorite Food My name is Rina. I like Indonesian food. My favorite food is Mie Aceh. I also like fried chicken and meatballs. I like rice, too. But I don't like noodles. My brother, Andi, likes noodles, but he doesn't like meatballs. We often eat our favorite food together.",
+      "soal": "What other food does Rina like?",
+      "opsi": [
+        "Fried chicken and meatballs",
+        "Noodles and meatballs",
+        "Rice and noodles",
+        "Noodles and chicken"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_4",
+      "num": "4",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "Read the text below for questions 2 - 5! My Favorite Food My name is Rina. I like Indonesian food. My favorite food is Mie Aceh. I also like fried chicken and meatballs. I like rice, too. But I don't like noodles. My brother, Andi, likes noodles, but he doesn't like meatballs. We often eat our favorite food together.",
+      "soal": "Does Rina like noodles?",
+      "opsi": [
+        "Yes, she does.",
+        "No, she doesn't.",
+        "Yes, he does.",
+        "No, he doesn't."
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_5",
+      "num": "5",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "Read the text below for questions 2 - 5! My Favorite Food My name is Rina. I like Indonesian food. My favorite food is Mie Aceh. I also like fried chicken and meatballs. I like rice, too. But I don't like noodles. My brother, Andi, likes noodles, but he doesn't like meatballs. We often eat our favorite food together.",
+      "soal": "What food does Andi like?",
+      "opsi": [
+        "Meatballs",
+        "Noodles",
+        "Rice",
+        "Mie Aceh"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_6",
+      "num": "6",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "We usually drink . . . when we are thirsty.",
+      "opsi": [
+        "water",
+        "rice",
+        "bread",
+        "cake"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_7",
+      "num": "7",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Hyunsuk: What is your favorite food? Wulan: My favorite food is . . . .",
+      "opsi": [
+        "coffee",
+        "juice",
+        "cake",
+        "water"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_8",
+      "num": "8",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "She . . . like coffee.",
+      "opsi": [
+        "doesn't",
+        "do",
+        "does",
+        "don't"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_9",
+      "num": "9",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "Read the text below for questions 9 - 13! My Meals Joshua has breakfast at 7 o'clock every morning. He usually has fried chicken and rice for breakfast. He drinks milk, too. At 12 o'clock, Joshua has lunch at school. He likes eating noodles and vegetables for lunch. He drinks water. In the evening, Joshua has dinner with his family. His mother cooks fish, rice, and soup. Joshua likes fish, but he doesn't like soup.",
+      "soal": "What does Joshua have for breakfast?",
+      "opsi": [
+        "Noodles and vegetables",
+        "Fish and soup",
+        "Fried chicken and rice",
+        "Bread and eggs"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_10",
+      "num": "10",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "Read the text below for questions 9 - 13! My Meals Joshua has breakfast at 7 o'clock every morning. He usually has fried chicken and rice for breakfast. He drinks milk, too. At 12 o'clock, Joshua has lunch at school. He likes eating noodles and vegetables for lunch. He drinks water. In the evening, Joshua has dinner with his family. His mother cooks fish, rice, and soup. Joshua likes fish, but he doesn't like soup.",
+      "soal": "What does Joshua drink for breakfast?",
+      "opsi": [
+        "Water",
+        "Milk",
+        "Juice",
+        "Tea"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_11",
+      "num": "11",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "Read the text below for questions 9 - 13! My Meals Joshua has breakfast at 7 o'clock every morning. He usually has fried chicken and rice for breakfast. He drinks milk, too. At 12 o'clock, Joshua has lunch at school. He likes eating noodles and vegetables for lunch. He drinks water. In the evening, Joshua has dinner with his family. His mother cooks fish, rice, and soup. Joshua likes fish, but he doesn't like soup.",
+      "soal": "Where does Joshua have lunch?",
+      "opsi": [
+        "At home",
+        "At a restaurant",
+        "At school",
+        "At his grandmother's house"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_12",
+      "num": "12",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "Read the text below for questions 9 - 13! My Meals Joshua has breakfast at 7 o'clock every morning. He usually has fried chicken and rice for breakfast. He drinks milk, too. At 12 o'clock, Joshua has lunch at school. He likes eating noodles and vegetables for lunch. He drinks water. In the evening, Joshua has dinner with his family. His mother cooks fish, rice, and soup. Joshua likes fish, but he doesn't like soup.",
+      "soal": "What does Joshua like for dinner?",
+      "opsi": [
+        "Soup",
+        "Fish",
+        "Noodles",
+        "Vegetables"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_13",
+      "num": "13",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "Read the text below for questions 9 - 13! My Meals Joshua has breakfast at 7 o'clock every morning. He usually has fried chicken and rice for breakfast. He drinks milk, too. At 12 o'clock, Joshua has lunch at school. He likes eating noodles and vegetables for lunch. He drinks water. In the evening, Joshua has dinner with his family. His mother cooks fish, rice, and soup. Joshua likes fish, but he doesn't like soup.",
+      "soal": "Who does Joshua have dinner with?",
+      "opsi": [
+        "His friends",
+        "His teacher",
+        "His brother",
+        "His family"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_14",
+      "num": "14",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Lintang loves orange juice, but she doesn't like coffee. What drink does Lintang dislike?",
+      "opsi": [
+        "Water",
+        "Milk",
+        "Orange juice",
+        "Coffee"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_15",
+      "num": "15",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Daffa and Rita . . . like fish.",
+      "opsi": [
+        "does",
+        "do",
+        "doesn't",
+        "don't"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_16",
+      "num": "16",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Wiwi: What food do you like? Acel: I like . . . . (Look at the picture!)",
+      "opsi": [
+        "fried chicken",
+        "rice",
+        "noodle",
+        "ice cream"
+      ],
+      "jawaban": 0,
+      "gambar": "assets/b_ing/img_01.jpeg",
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_17",
+      "num": "17",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "When it comes to breakfast, Ibnu doesn't like . . . . (susu)",
+      "opsi": [
+        "milk",
+        "soup",
+        "tea",
+        "orange juice"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_18",
+      "num": "18",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Andi doesn't enjoy eating . . . . (Look at the picture!)",
+      "opsi": [
+        "rice",
+        "bread",
+        "meatball",
+        "juice"
+      ],
+      "jawaban": 0,
+      "gambar": "assets/b_ing/img_02.png",
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_19",
+      "num": "19",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Andri doesn't like rice, but he likes bread. Which food does Andri like?",
+      "opsi": [
+        "Rice",
+        "Milkshake",
+        "Soda",
+        "Bread"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_20",
+      "num": "20",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Uwi: What is your favorite drink? Eca: My favorite drink is . . . .",
+      "opsi": [
+        "coffee",
+        "fish",
+        "banana",
+        "water"
+      ],
+      "jawaban": 0,
+      "gambar": "assets/b_ing/img_03.png",
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_21",
+      "num": "21",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Lina often says, \"I like . . . (mie)!\"",
+      "opsi": [
+        "egg",
+        "noodle",
+        "soto",
+        "meatball"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_22",
+      "num": "22",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Lintang loves milk, but she doesn't like coffee. What drink does Lintang dislike?",
+      "opsi": [
+        "Water",
+        "Milk",
+        "Tea",
+        "Coffee"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_23",
+      "num": "23",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Nia loves meat, but doesn't enjoy hot soup. Which food does she like?",
+      "opsi": [
+        "Spaghetti",
+        "Meat",
+        "Chicken",
+        "Water"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_24",
+      "num": "24",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "In the morning, Kaisar drinks milk. What meal is he having?",
+      "opsi": [
+        "Lunch",
+        "Snack",
+        "Breakfast",
+        "Dinner"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_25",
+      "num": "25",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Yamato drinks juice with her lunch. When does she drink juice?",
+      "opsi": [
+        "Afternoon",
+        "Evening",
+        "Morning",
+        "Midnight"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_26",
+      "num": "26",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Joshua has breakfast at 7 o'clock. He has fried chicken and rice. He drinks milk. At 12 o'clock, he has lunch. He eats noodles and drinks water. Which statements are TRUE?",
+      "opsi": [
+        "Joshua has breakfast at 7 o'clock.",
+        "Joshua has fried chicken for breakfast.",
+        "Joshua drinks coffee for breakfast.",
+        "Joshua eats fish for lunch."
+      ],
+      "jawaban": [
+        0,
+        1
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_27",
+      "num": "27",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Which of the following are names of meals?",
+      "opsi": [
+        "Breakfast",
+        "Dinner",
+        "Chicken",
+        "Lunch"
+      ],
+      "jawaban": [
+        0,
+        1,
+        3
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_28",
+      "num": "28",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Which sentences are correct?",
+      "opsi": [
+        "She doesn't like milk.",
+        "They don't like fish.",
+        "He don't like chicken.",
+        "We doesn't eat bread."
+      ],
+      "jawaban": [
+        0,
+        1
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_29",
+      "num": "29",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Andi has breakfast at home. He eats noodles and drinks milk. He has lunch at school. For lunch, he eats rice and chicken. In the evening, he has dinner with his family. Which statements are TRUE?",
+      "opsi": [
+        "Andi has breakfast at canteen.",
+        "Andi eats noodles for breakfast.",
+        "Andi has lunch at school.",
+        "Andi has dinner with his family."
+      ],
+      "jawaban": [
+        1,
+        2,
+        3
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_30",
+      "num": "30",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Which are foods?",
+      "opsi": [
+        "Meatball",
+        "Noodle",
+        "Fried chicken",
+        "Tea"
+      ],
+      "jawaban": [
+        0,
+        1,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_31",
+      "num": "matching",
+      "bagian": "Menjodohkan",
+      "tipe": "menjodohkan",
+      "bacaan": null,
+      "soal": "Pasangkan pernyataan di sebelah kiri dengan jawaban di sebelah kanan!",
+      "opsi": {
+        "kiri": [
+          {
+            "teks": "We have . . . in the morning.",
+            "gambar": null
+          },
+          {
+            "teks": "Do you like meatballs? No, I . . . like it.",
+            "gambar": null
+          },
+          {
+            "teks": "She . . . fried chicken.",
+            "gambar": null
+          },
+          {
+            "teks": "We have . . . at 12 o'clock.",
+            "gambar": null
+          },
+          {
+            "teks": "He has . . . in the evening.",
+            "gambar": null
+          }
+        ],
+        "kanan": [
+          "Lunch",
+          "Does not",
+          "Dinner",
+          "Do not",
+          "Breakfast",
+          "Likes",
+          "Snack"
+        ]
+      },
+      "jawaban": [
+        4,
+        3,
+        5,
+        0,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_32",
+      "num": "36",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "I . . . . . . . . . . . . . . . . . fried rice. (✓)",
+      "opsi": [],
+      "jawaban": [
+        "like"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_33",
+      "num": "37",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "My mother . . . . . . . . . . . . . . . . . sushi. (✗)",
+      "opsi": [],
+      "jawaban": [
+        "doesn't like",
+        "does not like"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_34",
+      "num": "38",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Rina and Sinta . . . . . . . . . . . . . . . . . meatballs. (✗)",
+      "opsi": [],
+      "jawaban": [
+        "don't like",
+        "do not like"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_35",
+      "num": "39",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "They . . . . . . . . . . . . . . . . . spicy noodles. (✓)",
+      "opsi": [],
+      "jawaban": [
+        "like"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_ing_36",
+      "num": "40",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "She . . . . . . . . . . . . . . . . . coffee. (✗)",
+      "opsi": [],
+      "jawaban": [
+        "doesn't like",
+        "does not like"
+      ],
+      "gambar": null,
+      "needs_review": false
+    }
+  ]
+}

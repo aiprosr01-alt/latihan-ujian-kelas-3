@@ -1,0 +1,778 @@
+{
+  "id": "p_math",
+  "nama": "Primary Math",
+  "lang": "en-US",
+  "soal": [
+    {
+      "id": "p_math_1",
+      "num": "1",
+      "bagian": "PART 1 – I. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "915 =",
+      "opsi": [
+        "Nine hundred and fifty",
+        "Nine hundred and fifteen",
+        "Nine hundred and five",
+        "Ninety-five"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_2",
+      "num": "2",
+      "bagian": "PART 1 – I. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "324 =",
+      "opsi": [
+        "Three hundred and twenty-four",
+        "Three hundred and forty-two",
+        "Three hundred and four",
+        "Two hundred and thirty-four"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_3",
+      "num": "3",
+      "bagian": "PART 1 – I. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Five hundred ninety-nine =",
+      "opsi": [
+        "509",
+        "590",
+        "599",
+        "959"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_4",
+      "num": "4",
+      "bagian": "PART 1 – I. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Eight hundred seventy-one =",
+      "opsi": [
+        "817",
+        "781",
+        "870",
+        "871"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_5",
+      "num": "5",
+      "bagian": "PART 1 – I. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Choose the smallest number in the options.",
+      "opsi": [
+        "998",
+        "969",
+        "929",
+        "999"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_6",
+      "num": "6",
+      "bagian": "PART 1 – I. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Look at the clock! What time does the clock show?",
+      "opsi": [
+        "05 : 38",
+        "06 : 38",
+        "07 : 28",
+        "08 : 28"
+      ],
+      "jawaban": 0,
+      "gambar": "assets/p_math/img_01.png",
+      "needs_review": false
+    },
+    {
+      "id": "p_math_7",
+      "num": "7",
+      "bagian": "PART 1 – I. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "It's 09:35 now. What time is 12 min earlier?",
+      "opsi": [
+        "09 : 47",
+        "09 : 25",
+        "09 : 23",
+        "09 : 12"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_8",
+      "num": "8",
+      "bagian": "PART 1 – I. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "It's 08:45 now. What time is 1 h later?",
+      "opsi": [
+        "07 : 45",
+        "09 : 45",
+        "08 : 46",
+        "10 : 45"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_9",
+      "num": "9",
+      "bagian": "PART 1 – I. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": "Time | Monday | Tuesday | Wednesday | Thursday | Friday\n1 p.m | Swimming | Dance | English | Television | Gaming\n2 p.m | Piano | Dance | English | Tennis | Homework\n3 p.m | Piano | Homework | Cycling | Homework | Television",
+      "soal": "On what day does Olivia go cycling?",
+      "opsi": [
+        "Monday",
+        "Tuesday",
+        "Thursday",
+        "Wednesday"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_10",
+      "num": "10",
+      "bagian": "PART 1 – I. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": "Time | Monday | Tuesday | Wednesday | Thursday | Friday\n1 p.m | Swimming | Dance | English | Television | Gaming\n2 p.m | Piano | Dance | English | Tennis | Homework\n3 p.m | Piano | Homework | Cycling | Homework | Television",
+      "soal": "On Thursday at 2 p.m, what lesson does Olivia have?",
+      "opsi": [
+        "Tennis",
+        "Homework",
+        "Dance",
+        "Piano"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_11",
+      "num": "1",
+      "bagian": "PART 2 – II. Choose more than one answer! (Circle or cross 2 correct answers)",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Which numbers are odd?",
+      "opsi": [
+        "554",
+        "555",
+        "556",
+        "557"
+      ],
+      "jawaban": [
+        1,
+        3
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_12",
+      "num": "2",
+      "bagian": "PART 2 – II. Choose more than one answer! (Circle or cross 2 correct answers)",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Which numbers are even?",
+      "opsi": [
+        "681",
+        "682",
+        "683",
+        "684"
+      ],
+      "jawaban": [
+        1,
+        3
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_13",
+      "num": "3",
+      "bagian": "PART 2 – II. Choose more than one answer! (Circle or cross 2 correct answers)",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Which activities do we usually do at 7 a.m?",
+      "opsi": [
+        "Go to school",
+        "Have breakfast",
+        "Go to sleep",
+        "Eat dinner"
+      ],
+      "jawaban": [
+        0,
+        1
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_14",
+      "num": "4",
+      "bagian": "PART 2 – II. Choose more than one answer! (Circle or cross 2 correct answers)",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Which of the following number sentences make 100?",
+      "opsi": [
+        "80 + 10 = 100",
+        "90 + 10 = 100",
+        "75 + 15 = 100",
+        "85 + 15 = 100"
+      ],
+      "jawaban": [
+        1,
+        3
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_15",
+      "num": "5",
+      "bagian": "PART 2 – II. Choose more than one answer! (Circle or cross 2 correct answers)",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Which of the following number sentences make 100?",
+      "opsi": [
+        "60 + 40 = 100",
+        "50 + 50 = 100",
+        "40 + 50 = 100",
+        "70 + 20 = 100"
+      ],
+      "jawaban": [
+        0,
+        1
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_16",
+      "num": "matching",
+      "bagian": "PART 3 – III. Match the clocks with the correct digital time!",
+      "tipe": "menjodohkan",
+      "bacaan": null,
+      "soal": "Pasangkan pernyataan di sebelah kiri dengan jawaban di sebelah kanan!",
+      "opsi": {
+        "kiri": [
+          {
+            "teks": "",
+            "gambar": "assets/p_math/img_02.png"
+          },
+          {
+            "teks": "",
+            "gambar": "assets/p_math/img_03.png"
+          },
+          {
+            "teks": "",
+            "gambar": "assets/p_math/img_04.png"
+          },
+          {
+            "teks": "",
+            "gambar": "assets/p_math/img_05.png"
+          },
+          {
+            "teks": "",
+            "gambar": "assets/p_math/img_06.png"
+          }
+        ],
+        "kanan": [
+          "09 : 20",
+          "07 : 02",
+          "05 : 42",
+          "01 : 12",
+          "03 : 54"
+        ]
+      },
+      "jawaban": [
+        1,
+        0,
+        3,
+        4,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_17a",
+      "num": "1a",
+      "bagian": "PART 3 – IV. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Compare the pair of numbers with > or < :  621  ___  331",
+      "opsi": [],
+      "jawaban": [
+        ">"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_17b",
+      "num": "1b",
+      "bagian": "PART 3 – IV. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Compare the pair of numbers with > or < :  989  ___  998",
+      "opsi": [],
+      "jawaban": [
+        "<"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_18",
+      "num": "2",
+      "bagian": "PART 3 – IV. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Arrange the numbers from the smallest (separate with commas): 199, 259, 108, 352",
+      "opsi": [],
+      "jawaban": [
+        "108, 199, 259, 352",
+        "108,199,259,352"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_19a",
+      "num": "3a",
+      "bagian": "PART 3 – IV. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Fill in the blank with a.m or p.m : I eat my breakfast at 8 ____",
+      "opsi": [],
+      "jawaban": [
+        "a.m",
+        "am",
+        "a.m."
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_19b",
+      "num": "3b",
+      "bagian": "PART 3 – IV. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Fill in the blank with a.m or p.m : I go to sleep at 9 ____",
+      "opsi": [],
+      "jawaban": [
+        "p.m",
+        "pm",
+        "p.m."
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_19c",
+      "num": "3c",
+      "bagian": "PART 3 – IV. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Fill in the blank with a.m or p.m : I wake up at 5 ____",
+      "opsi": [],
+      "jawaban": [
+        "a.m",
+        "am",
+        "a.m."
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_20a",
+      "num": "4a",
+      "bagian": "PART 3 – IV. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Work out the addition:  229 + 432 = ____",
+      "opsi": [],
+      "jawaban": [
+        "661"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_20b",
+      "num": "4b",
+      "bagian": "PART 3 – IV. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Work out the addition:  376 + 142 = ____",
+      "opsi": [],
+      "jawaban": [
+        "518"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_21a",
+      "num": "5a",
+      "bagian": "PART 3 – IV. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Work out the subtraction:  780 − 222 = ____",
+      "opsi": [],
+      "jawaban": [
+        "558"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_21b",
+      "num": "5b",
+      "bagian": "PART 3 – IV. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Work out the subtraction:  592 − 233 = ____",
+      "opsi": [],
+      "jawaban": [
+        "359"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_22",
+      "num": "1",
+      "bagian": "PART 4 – A. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Choose the correct number word. 747 =",
+      "opsi": [
+        "Seven hundred and seventy-four",
+        "Seven hundred and forty",
+        "Seven hundred and four",
+        "Seven hundred and forty-seven"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_23",
+      "num": "2",
+      "bagian": "PART 4 – A. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Choose the correct number word. 945 =",
+      "opsi": [
+        "Nine hundred and fifty-four",
+        "Nine hundred and forty",
+        "Nine hundred and five",
+        "Nine hundred and forty-five"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_24",
+      "num": "3",
+      "bagian": "PART 4 – A. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Choose the correct number. Six hundred ninety-two =",
+      "opsi": [
+        "629",
+        "690",
+        "692",
+        "962"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_25",
+      "num": "4",
+      "bagian": "PART 4 – A. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Choose the correct number. Four hundred forty-four =",
+      "opsi": [
+        "414",
+        "444",
+        "440",
+        "404"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_26",
+      "num": "5",
+      "bagian": "PART 4 – A. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "What time does the clock show?",
+      "opsi": [
+        "06 : 38",
+        "07 : 28",
+        "08 : 28",
+        "05 : 38"
+      ],
+      "jawaban": 3,
+      "gambar": "assets/p_math/img_01.png",
+      "needs_review": false
+    },
+    {
+      "id": "p_math_27",
+      "num": "6",
+      "bagian": "PART 4 – A. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "What time does the clock show?",
+      "opsi": [
+        "08 : 41",
+        "09 : 41",
+        "09 : 19",
+        "10 : 41"
+      ],
+      "jawaban": 1,
+      "gambar": "assets/p_math/img_07.png",
+      "needs_review": false
+    },
+    {
+      "id": "p_math_28",
+      "num": "7",
+      "bagian": "PART 4 – A. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": "Time | Monday | Tuesday | Wednesday | Thursday | Friday\n2 p.m | English | Television | Dance | Television | Homework\n3 p.m | English | Swimming | Dance | Homework | Cycling\n4 p.m | Piano | Swimming | Television | Tennis | Cycling",
+      "soal": "On what day does Maria go swimming?",
+      "opsi": [
+        "Monday",
+        "Wednesday",
+        "Thursday",
+        "Tuesday"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_29",
+      "num": "8",
+      "bagian": "PART 4 – A. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": "Time | Monday | Tuesday | Wednesday | Thursday | Friday\n2 p.m | English | Television | Dance | Television | Homework\n3 p.m | English | Swimming | Dance | Homework | Cycling\n4 p.m | Piano | Swimming | Television | Tennis | Cycling",
+      "soal": "On Monday at 4 p.m, what lesson does Maria have?",
+      "opsi": [
+        "English",
+        "Dance",
+        "Piano",
+        "Tennis"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_30",
+      "num": "9",
+      "bagian": "PART 4 – A. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": "Time | Monday | Tuesday | Wednesday | Thursday | Friday\n2 p.m | English | Television | Dance | Television | Homework\n3 p.m | English | Swimming | Dance | Homework | Cycling\n4 p.m | Piano | Swimming | Television | Tennis | Cycling",
+      "soal": "It's 11:45 now. What time is 1 h later?",
+      "opsi": [
+        "11 : 46",
+        "12 : 45",
+        "10 : 45",
+        "12 : 15"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_31",
+      "num": "10",
+      "bagian": "PART 4 – A. Choose the correct answer by crossing (X) A, B, C, or D!",
+      "tipe": "pg",
+      "bacaan": "Time | Monday | Tuesday | Wednesday | Thursday | Friday\n2 p.m | English | Television | Dance | Television | Homework\n3 p.m | English | Swimming | Dance | Homework | Cycling\n4 p.m | Piano | Swimming | Television | Tennis | Cycling",
+      "soal": "It's 6:25 now. What time is 14 min earlier?",
+      "opsi": [
+        "06 : 11",
+        "06 : 39",
+        "06 : 14",
+        "05 : 11"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_32a",
+      "num": "1a",
+      "bagian": "PART 5 – B. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Compare the pair of numbers with > or < :  292  ___  960",
+      "opsi": [],
+      "jawaban": [
+        "<"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_32b",
+      "num": "1b",
+      "bagian": "PART 5 – B. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Compare the pair of numbers with > or < :  854  ___  254",
+      "opsi": [],
+      "jawaban": [
+        ">"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_32c",
+      "num": "1c",
+      "bagian": "PART 5 – B. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Compare the pair of numbers with > or < :  900  ___  720",
+      "opsi": [],
+      "jawaban": [
+        ">"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_33a",
+      "num": "2a",
+      "bagian": "PART 5 – B. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Arrange from the smallest (separate with commas): 154, 853, 102, 352",
+      "opsi": [],
+      "jawaban": [
+        "102, 154, 352, 853",
+        "102,154,352,853"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_33b",
+      "num": "2b",
+      "bagian": "PART 5 – B. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Arrange from the smallest (separate with commas): 915, 370, 599, 598",
+      "opsi": [],
+      "jawaban": [
+        "370, 598, 599, 915",
+        "370,598,599,915"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_35a",
+      "num": "4a",
+      "bagian": "PART 5 – B. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Fill in the blank with a.m or p.m : I go to school at 6 ____",
+      "opsi": [],
+      "jawaban": [
+        "a.m",
+        "am",
+        "a.m."
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_35b",
+      "num": "4b",
+      "bagian": "PART 5 – B. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Fill in the blank with a.m or p.m : I eat my lunch at 2 ____",
+      "opsi": [],
+      "jawaban": [
+        "p.m",
+        "pm",
+        "p.m."
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_35c",
+      "num": "4c",
+      "bagian": "PART 5 – B. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Fill in the blank with a.m or p.m : I go to sleep at 9 ____",
+      "opsi": [],
+      "jawaban": [
+        "p.m",
+        "pm",
+        "p.m."
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_math_35d",
+      "num": "4d",
+      "bagian": "PART 5 – B. Short Answer",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Fill in the blank with a.m or p.m : I wake up at 5 ____",
+      "opsi": [],
+      "jawaban": [
+        "a.m",
+        "am",
+        "a.m."
+      ],
+      "gambar": null,
+      "needs_review": false
+    }
+  ]
+}

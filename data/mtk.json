@@ -1,0 +1,821 @@
+{
+  "id": "mtk",
+  "nama": "Matematika",
+  "lang": "id-ID",
+  "soal": [
+    {
+      "id": "mtk_1",
+      "num": "1",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Nama bilangan dari lambang bilangan 3.816 adalah ....",
+      "opsi": [
+        "Tiga ribu delapan ratus enam",
+        "Tiga ribu delapan ratus enam puluh",
+        "Tiga ribu delapan ratus enam belas",
+        "Tiga ribu delapan puluh enam"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_2",
+      "num": "2",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perhatikan bilangan berikut: 1.356, 1.368, 1.398, 1.376. Bilangan yang memiliki nilai paling besar adalah ....",
+      "opsi": [
+        "1.356",
+        "1.368",
+        "1.398",
+        "1.376"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_3",
+      "num": "3",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Lambang bilangan dari empat ribu tiga ratus delapan puluh adalah ....",
+      "opsi": [
+        "4.380",
+        "4.308",
+        "4.830",
+        "4.038"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_4",
+      "num": "4",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Pak Dewa memanen buah-buahan. Hasil panen apel sebanyak 1.350 buah dan mangga sebanyak 1.450 buah. Jumlah hasil panen keseluruhan adalah ....",
+      "opsi": [
+        "2.700",
+        "2.750",
+        "2.800",
+        "2.900"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_5",
+      "num": "5",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perhatikan gambar kubus satuan di bawah ini! Banyak kubus di atas adalah ....",
+      "opsi": [
+        "569",
+        "570",
+        "578",
+        "579"
+      ],
+      "jawaban": 3,
+      "gambar": "assets/mtk/img_01.png",
+      "needs_review": false
+    },
+    {
+      "id": "mtk_6",
+      "num": "6",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Pada bilangan 6.723, angka yang mempunyai nilai tempat ratusan adalah angka ....",
+      "opsi": [
+        "6",
+        "7",
+        "2",
+        "3"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_7",
+      "num": "7",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Nilai tempat angka 8 pada bilangan 3.087 adalah ....",
+      "opsi": [
+        "ribuan",
+        "ratusan",
+        "puluhan",
+        "satuan"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_8",
+      "num": "8",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Urutan bilangan 1.218, 1.208, dan 1.216 dari yang terkecil adalah ....",
+      "opsi": [
+        "1.218, 1.216, 1.208",
+        "1.208, 1.218, 1.216",
+        "1.208, 1.216, 1.218",
+        "1.216, 1.208, 1.218"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_9",
+      "num": "9",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Bentuk panjang 60 + 8 + 5.000 + 700 disusun menjadi bilangan ....",
+      "opsi": [
+        "6.857",
+        "5.678",
+        "5.768",
+        "7.568"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_10",
+      "num": "10",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Hasil penjumlahan dari 2.543 + 738 adalah ....",
+      "opsi": [
+        "3.271",
+        "3.280",
+        "3.281",
+        "3.381"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_11",
+      "num": "11",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Hasil pengurangan dari 4.782 - 2.351 adalah ....",
+      "opsi": [
+        "2.421",
+        "2.431",
+        "2.441",
+        "2.531"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_12",
+      "num": "12",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "20 + 4.000 + 9 + ..... = 4.729. Bilangan yang tepat untuk melengkapi titik-titik tersebut adalah ....",
+      "opsi": [
+        "7",
+        "70",
+        "7000",
+        "700"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_13",
+      "num": "13",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Putri memiliki 905 kelereng. Apabila dia memberikan 382 kelereng kepada temannya, maka sisa kelereng Putri adalah ....",
+      "opsi": [
+        "523",
+        "533",
+        "623",
+        "683"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_14",
+      "num": "14",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Bentuk perkalian dari penjumlahan berulang 8 + 8 + 8 + 8 + 8 adalah ....",
+      "opsi": [
+        "5 x 8",
+        "8 x 4",
+        "8 x 5",
+        "8 x 8"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_15",
+      "num": "15",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "6 x ..... = 42. Bilangan yang tepat untuk mengisi titik-titik adalah ....",
+      "opsi": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_16",
+      "num": "16",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Angka 8 pada bilangan 2.845 menempati nilai tempat ....",
+      "opsi": [
+        "Ribuan",
+        "Puluhan",
+        "Ratusan",
+        "Satuan"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_17",
+      "num": "17",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Nilai angka 5 pada bilangan 2.659 adalah ....",
+      "opsi": [
+        "5",
+        "50",
+        "500",
+        "5.000"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_18",
+      "num": "18",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Hasil dari 4.128 + 986 adalah ....",
+      "opsi": [
+        "5.114",
+        "5.014",
+        "5.104",
+        "5.214"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_19",
+      "num": "19",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perhatikan kelompok bilangan berikut: (A) 3.275 | (B) 3.895 | (C) 3.315 | (D) 3.925 | (E) 3.505. Urutan bilangan di atas dari yang terkecil adalah ....",
+      "opsi": [
+        "A - C - B - E - D",
+        "A - C - E - B - D",
+        "C - A - E - B - D",
+        "D - B - E - C - A"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_20",
+      "num": "20",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Berdasarkan kelompok bilangan pada soal nomor 19, selisih bilangan terbesar dan terkecil adalah ....",
+      "opsi": [
+        "550",
+        "600",
+        "620",
+        "650"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_21",
+      "num": "21",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Dua bilangan yang sama bila dijumlahkan hasilnya 10 dan bila dikalikan hasilnya 25. Bilangan tersebut adalah ....",
+      "opsi": [
+        "2",
+        "4",
+        "5",
+        "10"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_22",
+      "num": "22",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Andi memiliki 4 kotak permen, setiap kotak berisi 12 permen. Banyak permen Andi semuanya adalah ....",
+      "opsi": [
+        "16",
+        "36",
+        "44",
+        "48"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_23",
+      "num": "23",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "75 + ..... = 120. Bilangan yang tepat untuk melengkapi kalimat penjumlahan tersebut adalah ....",
+      "opsi": [
+        "35",
+        "45",
+        "55",
+        "75"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_24",
+      "num": "24",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perhatikan ilustrasi di bawah ini! Rina mempunyai beberapa apel. Ibu memberikan 25 apel lagi sehingga sekarang Rina mempunyai 70 apel. Kalimat matematika yang tepat adalah ....",
+      "opsi": [
+        "[ ] + 25 = 70",
+        "70 + 25 = [ ]",
+        "25 - [ ] = 70",
+        "[ ] - 25 = 70"
+      ],
+      "jawaban": 0,
+      "gambar": "assets/mtk/img_02.png",
+      "needs_review": false
+    },
+    {
+      "id": "mtk_25",
+      "num": "25",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Di dalam kotak terdapat 45 pensil. Setelah beberapa pensil dimasukkan lagi, jumlahnya menjadi 80 pensil. Kalimat matematika yang tepat adalah ....",
+      "opsi": [
+        "45 + [ ] = 80",
+        "80 + 45 = [ ]",
+        "45 - [ ] = 80",
+        "[ ] - 45 = 80"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_26",
+      "num": "26",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Siti mempunyai 95 kelereng. Ia memberikan beberapa kelereng kepada adiknya sehingga tersisa 60 kelereng. Kalimat matematika yang sesuai adalah ....",
+      "opsi": [
+        "95 + [ ] = 60",
+        "95 - [ ] = 60",
+        "[ ] - 95 = 60",
+        "60 - [ ] = 95"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_27",
+      "num": "27",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perpustakaan memiliki beberapa buku. Kemudian mendapat tambahan 125 buku sehingga sekarang menjadi 300 buku. Banyak buku mula-mula adalah ....",
+      "opsi": [
+        "150",
+        "175",
+        "225",
+        "425"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_28",
+      "num": "28",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Ayah memiliki 500 ribu rupiah. Setelah membeli tas, uang Ayah tersisa 325 ribu rupiah. Harga tas tersebut adalah ....",
+      "opsi": [
+        "175 ribu rupiah",
+        "225 ribu rupiah",
+        "275 ribu rupiah",
+        "825 ribu rupiah"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_29",
+      "num": "29",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Di kandang terdapat beberapa ayam. Kemudian datang 35 ayam lagi sehingga sekarang menjadi 100 ekor. Banyak ayam mula-mula adalah ....",
+      "opsi": [
+        "55",
+        "60",
+        "65",
+        "75"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_30",
+      "num": "30",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Dodi mempunyai 450 stiker. Ia memberikan beberapa stiker kepada temannya sehingga tersisa 275 stiker. Kalimat matematika yang tepat adalah ....",
+      "opsi": [
+        "450 + [ ] = 275",
+        "275 - [ ] = 450",
+        "450 - [ ] = 275",
+        "[ ] + 450 = 275"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_31",
+      "num": "1",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Pak Santoso memiliki 3 kebun mangga. Kebun pertama menghasilkan 545 buah, kebun kedua 554 buah, dan kebun ketiga 425 buah. Pernyataan yang benar adalah ....",
+      "opsi": [
+        "a. Selisih panen kebun pertama dan kedua adalah 19 buah",
+        "b. Selisih panen kebun kedua dan ketiga adalah 129 buah",
+        "c. Kebun ketiga menghasilkan buah paling banyak",
+        "d. Jumlah buah dari ketiga kebun adalah 1.524 buah"
+      ],
+      "jawaban": [
+        1,
+        3
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_32",
+      "num": "2",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Bilangan berikut yang merupakan hasil perkalian 8 adalah ....",
+      "opsi": [
+        "a. 24",
+        "b. 36",
+        "c. 42",
+        "d. 48"
+      ],
+      "jawaban": [
+        0,
+        3
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_33",
+      "num": "3",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Operasi pembagian di bawah ini yang hasilnya benar adalah ....",
+      "opsi": [
+        "a. 24 : 4 = 5",
+        "b. 30 : 5 = 6",
+        "c. 48 : 6 = 8",
+        "d. 54 : 9 = 7"
+      ],
+      "jawaban": [
+        1,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_34",
+      "num": "4",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Pasangan penjumlahan di bawah ini yang hasilnya 100 adalah ....",
+      "opsi": [
+        "a. 42 + 58",
+        "b. 35 + 75",
+        "c. 51 + 49",
+        "d. 64 + 46"
+      ],
+      "jawaban": [
+        0,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_35",
+      "num": "5",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Perhatikan bilangan 4.285. Pernyataan nilai tempat yang benar adalah ....",
+      "opsi": [
+        "a. Angka 4 bernilai 4.000",
+        "b. Angka 2 bernilai 20",
+        "c. Angka 8 bernilai 80",
+        "d. Angka 5 bernilai 500"
+      ],
+      "jawaban": [
+        0,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_36",
+      "num": "matching",
+      "bagian": "Menjodohkan",
+      "tipe": "menjodohkan",
+      "bacaan": null,
+      "soal": "Pasangkan pernyataan di sebelah kiri dengan jawaban di sebelah kanan!",
+      "opsi": {
+        "kiri": [
+          {
+            "teks": "5 x ....... = 40",
+            "gambar": null
+          },
+          {
+            "teks": "....... - 15 = 30",
+            "gambar": null
+          },
+          {
+            "teks": "4 + ....... + 6 = 17",
+            "gambar": null
+          },
+          {
+            "teks": "24 + ....... = 45",
+            "gambar": null
+          },
+          {
+            "teks": "....... : 7 = 8",
+            "gambar": null
+          }
+        ],
+        "kanan": [
+          "56",
+          "8",
+          "21",
+          "7",
+          "45"
+        ]
+      },
+      "jawaban": [
+        1,
+        4,
+        3,
+        2,
+        0
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_37",
+      "num": "1",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Ayah memiliki 3.518 bibit ikan lele dan 1.976 bibit ikan nila. Banyak bibit ikan yang dimiliki Ayah semuanya adalah ...........................",
+      "opsi": [],
+      "jawaban": [
+        "5494",
+        "5.494"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "3.518 + 1.976 = 5.494"
+    },
+    {
+      "id": "mtk_38",
+      "num": "2",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Di sebuah perpustakaan terdapat 3.018 buku. Sebanyak 972 buku dipinjam siswa. Sisa buku di perpustakaan adalah ...........................",
+      "opsi": [],
+      "jawaban": [
+        "2046",
+        "2.046"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "3.018 - 972 = 2.046"
+    },
+    {
+      "id": "mtk_39",
+      "num": "3",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Hasil kali delapan dengan tujuh adalah ...........................",
+      "opsi": [],
+      "jawaban": [
+        "56"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "8 x 7 = 56"
+    },
+    {
+      "id": "mtk_40",
+      "num": "4",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Di dapur Bu Ida terdapat 3 kotak telur. Tiap kotak berisi 10 telur. Banyak telur semuanya adalah ...........................",
+      "opsi": [],
+      "jawaban": [
+        "30",
+        "30 telur"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "3 x 10 = 30 telur"
+    },
+    {
+      "id": "mtk_41",
+      "num": "5",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Danu mengikuti lomba maraton sepanjang 40 km. Ia sudah menempuh jarak 28 km. Sisa jarak yang harus ditempuh Danu adalah ...................... km.",
+      "opsi": [],
+      "jawaban": [
+        "12",
+        "12 km"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "40 - 28 = 12 km"
+    },
+    {
+      "id": "mtk_42",
+      "num": "6",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Susunan bilangan dari 200 + 30 + 2.000 + 9 adalah ...........................",
+      "opsi": [],
+      "jawaban": [
+        "2239",
+        "2.239"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "2.000 + 200 + 30 + 9 = 2.239"
+    },
+    {
+      "id": "mtk_43",
+      "num": "7",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Hasil dari empat puluh lima dikali enam (45 x 6) adalah ...........................",
+      "opsi": [],
+      "jawaban": [
+        "270"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "45 x 6 = 270"
+    },
+    {
+      "id": "mtk_44",
+      "num": "8",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Bilangan terkecil yang dapat dibentuk dari angka 2, 4, 6, dan 1 adalah ...........................",
+      "opsi": [],
+      "jawaban": [
+        "1246",
+        "1.246"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "Urutkan dari angka terkecil: 1, 2, 4, 6 -> 1.246"
+    },
+    {
+      "id": "mtk_45",
+      "num": "9",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Bilangan 2.345 dibaca ...........................................................................................................................",
+      "opsi": [],
+      "jawaban": [
+        "dua ribu tiga ratus empat puluh lima"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "mtk_46",
+      "num": "10",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Ibu mempunyai beberapa jeruk. Ibu membeli 125 jeruk lagi sehingga menjadi 400 buah. Banyak jeruk Ibu mula-mula adalah ...........................",
+      "opsi": [],
+      "jawaban": [
+        "275",
+        "275 buah"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "400 - 125 = 275 buah"
+    }
+  ]
+}

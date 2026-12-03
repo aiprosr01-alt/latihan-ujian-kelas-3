@@ -1,0 +1,495 @@
+{
+  "id": "p_science",
+  "nama": "Primary Science",
+  "lang": "en-US",
+  "soal": [
+    {
+      "id": "p_science_1",
+      "num": "1",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Look at the picture below! It is a ....",
+      "opsi": [
+        "Horseshoe magnet",
+        "Bar magnet",
+        "Ring magnet",
+        "Cylinder magnet"
+      ],
+      "jawaban": 1,
+      "gambar": "assets/p_science/img_01.png",
+      "needs_review": false
+    },
+    {
+      "id": "p_science_2",
+      "num": "2",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Look at the picture below! It is a ....",
+      "opsi": [
+        "U-shaped magnet",
+        "Bar magnet",
+        "Button magnet",
+        "Horseshoe magnet"
+      ],
+      "jawaban": 3,
+      "gambar": "assets/p_science/img_02.png",
+      "needs_review": false
+    },
+    {
+      "id": "p_science_3",
+      "num": "3",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "A magnet has 2 poles. They are ....",
+      "opsi": [
+        "East pole and West pole",
+        "Top pole and Bottom pole",
+        "South pole and North pole",
+        "Left pole and Right pole"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_4",
+      "num": "4",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Which of the following objects is a magnetic object?",
+      "opsi": [
+        "Wooden ruler",
+        "Nickel coin",
+        "Plastic spoon",
+        "Rubber eraser"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_5",
+      "num": "5",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Which of the following objects is a non-magnetic object?",
+      "opsi": [
+        "Iron nail",
+        "Steel paperclip",
+        "Cobalt metal",
+        "Gold ring"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_6",
+      "num": "6",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Which of the following objects is liquid?",
+      "opsi": [
+        "Milk",
+        "Stone",
+        "Book",
+        "Pencil"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_7",
+      "num": "7",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Which of the following objects is solid?",
+      "opsi": [
+        "Rock",
+        "Water",
+        "Orange juice",
+        "Air"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_8",
+      "num": "8",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Which of the following objects is gas?",
+      "opsi": [
+        "Ice cube",
+        "Honey",
+        "Wind",
+        "Wooden chair"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_9",
+      "num": "9",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Which of the following statements is correct?",
+      "opsi": [
+        "Liquid can flow",
+        "Solid can flow easily",
+        "Liquid has a fixed shape",
+        "Gas cannot fill a balloon"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_10",
+      "num": "10",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Which of the following statements is correct?",
+      "opsi": [
+        "Milk and oil are gases",
+        "Wind and air are gases",
+        "Rock and wood are liquids",
+        "Water and juice are solids"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_11",
+      "num": "11",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sweat, pee, and poop are examples that living things need to ....",
+      "opsi": [
+        "Excrete",
+        "Grow",
+        "Move",
+        "Reproduce"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_12",
+      "num": "12",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "The basic need of living things to get oxygen is",
+      "opsi": [
+        "Breathe",
+        "Eat",
+        "Sleep",
+        "Run"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_13",
+      "num": "13",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Look at the picture below. It belongs to ....",
+      "opsi": [
+        "Living things",
+        "Things that were once alive",
+        "Things that have never lived",
+        "Growing things"
+      ],
+      "jawaban": 1,
+      "gambar": "assets/p_science/img_03.jpeg",
+      "needs_review": false
+    },
+    {
+      "id": "p_science_14",
+      "num": "14",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Flowers help the plant to ....",
+      "opsi": [
+        "Absorb water",
+        "Stand upright",
+        "Make food",
+        "Reproduce"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_15",
+      "num": "15",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "What part of the plant helps it to anchor firmly to the soil?",
+      "opsi": [
+        "Flower",
+        "Leaf",
+        "Stem",
+        "Roots"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_16",
+      "num": "16",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Leaf helps the plant to ....",
+      "opsi": [
+        "Make food",
+        "Support",
+        "Reproduce",
+        "Absorb water"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_17",
+      "num": "17",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "What is the part of the plant marked with 'X'?",
+      "opsi": [
+        "Root",
+        "Stem",
+        "Leaf",
+        "Flower"
+      ],
+      "jawaban": 2,
+      "gambar": "assets/p_science/img_04.jpeg",
+      "needs_review": false
+    },
+    {
+      "id": "p_science_18",
+      "num": "18",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "What is the part of the plant marked with 'X'?",
+      "opsi": [
+        "Stem",
+        "Root",
+        "Fruit",
+        "Leaf"
+      ],
+      "jawaban": 1,
+      "gambar": "assets/p_science/img_05.png",
+      "needs_review": false
+    },
+    {
+      "id": "p_science_19",
+      "num": "19",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "People who study fossils are called ....",
+      "opsi": [
+        "Astronauts",
+        "Palaeontologists",
+        "Doctors",
+        "Dentists"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_20",
+      "num": "20",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "What instrument do we use to measure force?",
+      "opsi": [
+        "Thermometer",
+        "Ruler",
+        "Forcemeter",
+        "Weighing scale"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_21",
+      "num": "1",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "The conditions that plants need to grow well are ....",
+      "opsi": [
+        "Sunlight",
+        "Darkness",
+        "Plastic",
+        "Water"
+      ],
+      "jawaban": [
+        0,
+        3
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_22",
+      "num": "2",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "What do living things need to stay alive?",
+      "opsi": [
+        "Nutrition",
+        "Breathing",
+        "Toys",
+        "Television"
+      ],
+      "jawaban": [
+        0,
+        1
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_23",
+      "num": "3",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "What are things that were once alive?",
+      "opsi": [
+        "Fried fish",
+        "Plastic bottle",
+        "Fried chicken",
+        "Glass cup"
+      ],
+      "jawaban": [
+        0,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_24",
+      "num": "4",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "What are things that have never lived?",
+      "opsi": [
+        "Rock",
+        "Wooden chair",
+        "Leather bag",
+        "Water"
+      ],
+      "jawaban": [
+        0,
+        3
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_25",
+      "num": "5",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Which of the following activities show helpful friction?",
+      "opsi": [
+        "Climbing a rope",
+        "Slipping on a wet floor",
+        "Skating on ice without stopping",
+        "Stopping a car by using car brakes"
+      ],
+      "jawaban": [
+        0,
+        3
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "p_science_26",
+      "num": "matching",
+      "bagian": "Menjodohkan",
+      "tipe": "menjodohkan",
+      "bacaan": null,
+      "soal": "Pasangkan pernyataan di sebelah kiri dengan jawaban di sebelah kanan!",
+      "opsi": {
+        "kiri": [
+          {
+            "teks": "",
+            "gambar": "assets/p_science/img_06.jpeg"
+          },
+          {
+            "teks": "",
+            "gambar": "assets/p_science/img_07.png"
+          },
+          {
+            "teks": "",
+            "gambar": "assets/p_science/img_08.jpeg"
+          },
+          {
+            "teks": "",
+            "gambar": "assets/p_science/img_09.jpeg"
+          },
+          {
+            "teks": "",
+            "gambar": "assets/p_science/img_10.png"
+          }
+        ],
+        "kanan": [
+          "Excrete",
+          "Move",
+          "Reproduce",
+          "Grow",
+          "Breathe"
+        ]
+      },
+      "jawaban": [
+        2,
+        0,
+        4,
+        3,
+        1
+      ],
+      "gambar": null,
+      "needs_review": false
+    }
+  ]
+}

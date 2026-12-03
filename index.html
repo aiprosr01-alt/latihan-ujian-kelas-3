@@ -1,0 +1,1727 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Latihan Ujian Kelas 3</title>
+
+  <!-- Minimal PWA untuk Android Chrome & iPad Safari -->
+  <link rel="manifest" href="manifest.json" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Kelas 3" />
+  <meta name="theme-color" content="#4F46E5" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <style>
+    /* Self-hosted Nunito (tanpa CDN) */
+    @font-face {
+      font-family: 'Nunito';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url('assets/fonts/nunito-600-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+    @font-face {
+      font-family: 'Nunito';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url('assets/fonts/nunito-600-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Nunito';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url('assets/fonts/nunito-700-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+    @font-face {
+      font-family: 'Nunito';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url('assets/fonts/nunito-700-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Nunito';
+      font-style: normal;
+      font-weight: 800;
+      font-display: swap;
+      src: url('assets/fonts/nunito-800-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+    @font-face {
+      font-family: 'Nunito';
+      font-style: normal;
+      font-weight: 800;
+      font-display: swap;
+      src: url('assets/fonts/nunito-800-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    /* 3 Warna Utama: Primer (#4F46E5), Aksen Kuning Bintang (#F59E0B), Netral (#F8FAFC / #FFFFFF / #1E293B) */
+    :root {
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #475569;
+      --primary: #4F46E5;
+      --primary-soft: #EEF2FF;
+      --star: #F59E0B;
+      --border: #CBD5E1;
+      /* Feedback semantik (tanpa merah) */
+      --ok-bg: #DCFCE7;
+      --ok-border: #22C55E;
+      --ok-text: #14532D;
+      --warn-bg: #FEF3C7;
+      --warn-border: #F59E0B;
+      --warn-text: #92400E;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* CSS Wajib iPad Safari */
+    html, body {
+      margin: 0;
+      touch-action: manipulation;
+      overscroll-behavior: none;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 18px;
+      line-height: 1.4;
+    }
+
+    body {
+      padding: env(safe-area-inset-top) env(safe-area-inset-right)
+               env(safe-area-inset-bottom) env(safe-area-inset-left);
+      min-height: 100dvh;
+    }
+
+    button, .card {
+      min-height: 60px;
+      font-family: inherit;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    /* App Shell */
+    .app {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 14px 18px;
+    }
+
+    .app.quiz-mode {
+      height: 100dvh;
+      max-height: 100dvh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 12px 18px;
+    }
+
+    /* Top Bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .nav-btn {
+      background: var(--card);
+      color: var(--text);
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 0 18px;
+      font-size: 18px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+    }
+
+    .nav-btn:active {
+      transform: scale(0.97);
+    }
+
+    .nav-btn.mute-on {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+      color: var(--warn-text);
+    }
+
+    /* Thick Progress Bar in Quiz Topbar */
+    .quiz-progress {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .quiz-progress-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .stars-inline {
+      color: var(--star);
+      font-size: 22px;
+      letter-spacing: 2px;
+      white-space: nowrap;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 16px;
+      background: #E2E8F0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--primary);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    /* Home Grid */
+    .home-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .home-title {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 800;
+    }
+
+    .home-sub {
+      margin: 2px 0 0 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .subject-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 14px;
+    }
+
+    .subject-card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 4px 12px rgba(30, 41, 59, 0.05);
+      transition: transform 0.12s ease;
+    }
+
+    .subject-card:active {
+      transform: scale(0.97);
+    }
+
+    .subject-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .subject-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      font-size: 30px;
+      flex-shrink: 0;
+    }
+
+    .subject-name {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .subject-prog {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .star-pill {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    /* Mission Picker */
+    .card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 20px;
+    }
+
+    .mission-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .mission-btn {
+      background: var(--bg);
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      padding: 14px 16px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mission-btn.done {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+    }
+
+    .mission-btn:active {
+      transform: scale(0.97);
+    }
+
+    /* Quiz Stage (1 screen, NO scroll) */
+    .quiz-stage {
+      flex: 1;
+      min-height: 0;
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      overflow: hidden;
+    }
+
+    .q-prompt-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .speak-btn {
+      min-width: 60px;
+      min-height: 60px;
+      padding: 0 16px;
+      border-radius: 16px;
+      border: 2px solid var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 22px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .speak-btn.speaking {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .q-text-wrap {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .q-text {
+      margin: 0;
+      font-size: clamp(24px, 2.5vw, 28px);
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    .q-subnote {
+      margin-top: 4px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .tts-error {
+      margin-top: 4px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--warn-text);
+      background: var(--warn-bg);
+      padding: 4px 10px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+
+    .story-btn {
+      min-height: 60px;
+      padding: 0 16px;
+      border-radius: 16px;
+      border: 2px solid var(--border);
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      font-size: 18px;
+      font-weight: 800;
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    /* Image max 40% height */
+    .q-img-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      max-height: 34dvh;
+      min-height: 0;
+      flex-shrink: 1;
+    }
+
+    .q-img-wrap img {
+      max-height: 34dvh;
+      max-width: 100%;
+      object-fit: contain;
+      border-radius: 14px;
+      border: 2px solid var(--border);
+      background: #fff;
+    }
+
+    /* Options Grid: Portrait 1 col, Landscape 2 cols */
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    @media (orientation: landscape) {
+      .options-grid.two-col {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .opt-btn {
+      min-height: 60px;
+      padding: 12px 16px;
+      border-radius: 18px;
+      border: 2px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 22px;
+      font-weight: 700;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      transition: transform 0.1s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .opt-btn:active:not(:disabled) {
+      transform: scale(0.98);
+    }
+
+    .opt-badge {
+      min-width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      border: 2px solid var(--border);
+      background: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+
+    .opt-btn.selected {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+    }
+
+    .opt-btn.selected .opt-badge {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .opt-btn.correct {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+      color: var(--ok-text);
+    }
+
+    .opt-btn.correct .opt-badge {
+      background: var(--ok-border);
+      border-color: var(--ok-border);
+      color: #fff;
+    }
+
+    .opt-btn.wrong-warn {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+      color: var(--warn-text);
+      opacity: 0.72;
+    }
+
+    /* Isian Input */
+    .isian-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .isian-input {
+      width: 100%;
+      min-height: 64px;
+      font-size: 22px;
+      font-weight: 800;
+      padding: 12px 18px;
+      border: 3px solid var(--border);
+      border-radius: 18px;
+      background: var(--bg);
+      color: var(--text);
+      outline: none;
+    }
+
+    .isian-input:focus {
+      border-color: var(--primary);
+      background: #fff;
+    }
+
+    .chip-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .chip-btn {
+      min-height: 60px;
+      min-width: 72px;
+      padding: 0 18px;
+      border-radius: 16px;
+      border: 2px solid var(--border);
+      background: var(--bg);
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    /* Menjodohkan: Tap Kiri -> Tap Kanan */
+    .match-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      flex: 1;
+      min-height: 0;
+      align-content: center;
+    }
+
+    .match-col {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-height: 0;
+    }
+
+    .match-card {
+      min-height: 60px;
+      padding: 8px 14px;
+      border-radius: 16px;
+      border: 2px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 20px;
+      font-weight: 700;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .match-card img {
+      max-height: 48px;
+      max-width: 100%;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+
+    .match-card.active-left {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+    }
+
+    .match-card.wrong-flash {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+      color: var(--warn-text);
+    }
+
+    /* Bottom Action & Feedback Row */
+    .bottom-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+      min-height: 60px;
+    }
+
+    .feedback-pill {
+      flex: 1;
+      min-height: 60px;
+      border-radius: 16px;
+      padding: 10px 16px;
+      font-size: 18px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .feedback-pill.ok {
+      background: var(--ok-bg);
+      border: 2px solid var(--ok-border);
+      color: var(--ok-text);
+    }
+
+    .feedback-pill.warn {
+      background: var(--warn-bg);
+      border: 2px solid var(--warn-border);
+      color: var(--warn-text);
+    }
+
+    .cta-btn {
+      min-height: 60px;
+      padding: 0 26px;
+      border-radius: 18px;
+      border: none;
+      background: var(--primary);
+      color: #fff;
+      font-size: 20px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .cta-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .cta-btn.secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 2px solid var(--border);
+    }
+
+    .cta-btn.accent {
+      background: var(--star);
+      color: #1E293B;
+    }
+
+    /* Gentle Shake Animation (<= 0.5s) */
+    @keyframes gentleShake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-8px); }
+      50% { transform: translateX(8px); }
+      75% { transform: translateX(-5px); }
+    }
+
+    .shake {
+      animation: gentleShake 0.4s ease;
+    }
+
+    /* Staggered Star Animation (<= 1s total) */
+    @keyframes starPop {
+      0% { opacity: 0; transform: scale(0.4); }
+      70% { opacity: 1; transform: scale(1.15); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    .star-anim {
+      display: inline-block;
+      opacity: 0;
+      animation: starPop 0.35s ease forwards;
+    }
+
+    /* Baca Cerita Panel (Non-fullscreen compact dialog inside card area) */
+    .story-panel {
+      position: fixed;
+      inset: auto 18px 18px 18px;
+      max-width: 780px;
+      margin: 0 auto;
+      max-height: 65dvh;
+      background: #FFFBEB;
+      border: 3px solid var(--warn-border);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: 0 14px 36px rgba(30, 41, 59, 0.22);
+      z-index: 40;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .story-body {
+      overflow-y: auto;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .story-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 18px;
+    }
+
+    .story-table th, .story-table td {
+      border: 2px solid #FCD34D;
+      padding: 8px 10px;
+      text-align: left;
+    }
+
+    .story-table th {
+      background: #FEF3C7;
+    }
+
+    /* Summary Card */
+    .summary-card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 22px;
+      text-align: center;
+      margin-top: 16px;
+    }
+
+    .summary-stars {
+      font-size: 56px;
+      letter-spacing: 8px;
+      color: var(--star);
+      margin-bottom: 8px;
+    }
+
+    .summary-score {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--primary);
+      margin: 6px 0 18px 0;
+    }
+
+    .summary-btns {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* Responsive fine-tuning for smaller portrait tablet screens */
+    @media (max-height: 760px) {
+      .q-img-wrap, .q-img-wrap img { max-height: 26dvh; }
+      .quiz-stage { padding: 12px 16px; gap: 8px; }
+      .options-grid { gap: 12px; }
+      .opt-btn { padding: 10px 14px; }
+      .match-card { padding: 6px 12px; }
+    }
+
+    /* Android HP & layar sempit/pendek: izinkan scroll halus agar soal panjang tidak terpotong */
+    @media (max-width: 600px), (max-height: 680px) {
+      .app.quiz-mode {
+        height: auto;
+        min-height: 100dvh;
+        max-height: none;
+        overflow-y: auto;
+        padding: 10px 12px 24px 12px;
+      }
+      .quiz-stage {
+        overflow: visible;
+        padding: 14px;
+        gap: 12px;
+      }
+      .q-text { font-size: clamp(20px, 5vw, 25px); }
+      .opt-btn { font-size: 18px; padding: 10px 14px; }
+      .match-card { font-size: 16px; padding: 8px 10px; }
+      .nav-btn { padding: 0 12px; font-size: 16px; }
+      .story-btn { padding: 0 12px; font-size: 16px; }
+      .q-img-wrap, .q-img-wrap img { max-height: 28dvh; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app" id="app"></div>
+
+  <script>
+    // =========================================================
+    // 1. Storage & Subject Metadata
+    // =========================================================
+    const STORAGE_KEY = "latihan_kelas3_v1";
+    const SUBJECT_META = {
+      mtk:         { icon: "🔢", color: "#2563EB", bg: "#DBEAFE" },
+      b_indo:      { icon: "📖", color: "#DB2777", bg: "#FCE7F3" },
+      ipas:        { icon: "🌿", color: "#16A34A", bg: "#DCFCE7" },
+      pkn:         { icon: "🇮🇩", color: "#EA580C", bg: "#FFEDD5" },
+      pai:         { icon: "🕌", color: "#059669", bg: "#D1FAE5" },
+      seni_budaya: { icon: "🎨", color: "#D97706", bg: "#FEF3C7" },
+      tik:         { icon: "💻", color: "#4F46E5", bg: "#E0E7FF" },
+      b_ing:       { icon: "🗣️", color: "#7C3AED", bg: "#F3E8FF" },
+      b_sunda:     { icon: "🪕", color: "#B45309", bg: "#FEF3C7" },
+      p_math:      { icon: "⏰", color: "#0891B2", bg: "#CFFAFE" },
+      p_science:   { icon: "🧲", color: "#65A30D", bg: "#ECFCCB" },
+      p_english:   { icon: "🧸", color: "#9333EA", bg: "#FAE8FF" }
+    };
+
+    const MATCH_PALETTE = [
+      { border: "#4F46E5", bg: "#EEF2FF" },
+      { border: "#0891B2", bg: "#ECFEFF" },
+      { border: "#D97706", bg: "#FEF3C7" },
+      { border: "#16A34A", bg: "#DCFCE7" },
+      { border: "#7C3AED", bg: "#F3E8FF" },
+      { border: "#DB2777", bg: "#FCE7F3" },
+      { border: "#0D9488", bg: "#CCFBF1" }
+    ];
+
+    function loadProgress() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {}
+      return { muted: false, stars: {}, wrong: {} };
+    }
+
+    function saveProgress() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
+      } catch (e) {}
+    }
+
+    const state = {
+      screen: "home", // home | missions | quiz | summary
+      subjects: [],
+      currentSubject: null,
+      missions: [],
+      currentMissionIdx: null,
+      isRetryMode: false,
+      questions: [],
+      qIdx: 0,
+      attempt: 1,
+      pointsEarned: 0,
+      wrongThisSession: [],
+      // Per-question UI
+      selectedSet: new Set(),
+      warnOptions: new Set(),
+      isianVal: "",
+      // Matching state
+      activeLeft: null,
+      lockedLefts: {}, // leftIdx -> rightIdx
+      flashWrongPair: null, // { left, right }
+      matchMistakes: 0,
+      // Uraian state
+      uraianRevealed: false,
+      // Story popup
+      storyOpen: false,
+      // Feedback
+      feedback: null, // null | { kind: "ok"|"warn", text: string, done: bool }
+      ttsError: "",
+      speaking: false,
+      progress: loadProgress()
+    };
+
+    // =========================================================
+    // 2. Web Audio API SFX (tanpa file MP3)
+    // =========================================================
+    let audioCtx = null;
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === "suspended") {
+        audioCtx.resume().catch(() => {});
+      }
+      return audioCtx;
+    }
+
+    function playTone(freq, dur, type = "sine", delay = 0, vol = 0.14) {
+      if (state.progress.muted) return;
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime + delay;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, now);
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.exponentialRampToValueAtTime(vol, now + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + dur);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + dur + 0.02);
+    }
+
+    function sfxCorrect() {
+      playTone(587.33, 0.12, "triangle", 0);
+      playTone(880.0, 0.18, "triangle", 0.08);
+    }
+
+    function sfxWarn() {
+      playTone(320, 0.14, "sine", 0, 0.1);
+      playTone(280, 0.16, "sine", 0.09, 0.09);
+    }
+
+    function sfxWin() {
+      [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {
+        playTone(f, 0.2, "triangle", i * 0.08, 0.14);
+      });
+    }
+
+    function toggleMute() {
+      getAudioCtx();
+      state.progress.muted = !state.progress.muted;
+      saveProgress();
+      render();
+    }
+
+    // =========================================================
+    // 3. Tombol 🔊 Baca Soal (Direct click handler, cancel first)
+    // =========================================================
+    function stopSpeech() {
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+      state.speaking = false;
+    }
+
+    function speakQuestion() {
+      state.ttsError = "";
+      if (!("speechSynthesis" in window)) {
+        state.ttsError = "Suara tidak tersedia di browser ini.";
+        render();
+        return;
+      }
+
+      if (state.speaking) {
+        window.speechSynthesis.cancel();
+        state.speaking = false;
+        render();
+        return;
+      }
+
+      const q = state.questions[state.qIdx];
+      if (!q) return;
+
+      window.speechSynthesis.cancel();
+      const lang = (state.currentSubject && state.currentSubject.lang) || "id-ID";
+      const voices = window.speechSynthesis.getVoices() || [];
+      const prefix = lang.split("-")[0].toLowerCase();
+      const matchedVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith(prefix));
+
+      if (voices.length > 0 && !matchedVoice) {
+        state.ttsError = `Voice ${lang} belum tersedia di perangkat ini.`;
+      }
+
+      let textToRead = q.soal.replace(/\.{3,}|_{3,}/g, " titik titik ");
+      if (q.tipe === "pg" || q.tipe === "pg_kompleks") {
+        q.opsi.forEach((opt, i) => {
+          textToRead += `. ${String.fromCharCode(65 + i)}, ${opt}`;
+        });
+      }
+
+      const utter = new SpeechSynthesisUtterance(textToRead);
+      utter.lang = lang;
+      utter.rate = 0.94;
+      if (matchedVoice) utter.voice = matchedVoice;
+
+      utter.onend = () => {
+        state.speaking = false;
+        render();
+      };
+      utter.onerror = () => {
+        state.speaking = false;
+        state.ttsError = `Gagal memutar suara (${lang}).`;
+        render();
+      };
+
+      state.speaking = true;
+      window.speechSynthesis.speak(utter);
+      render();
+    }
+
+    // =========================================================
+    // 4. Data Fetching (?v=timestamp)
+    // =========================================================
+    async function fetchJSON(path) {
+      const sep = path.includes("?") ? "&" : "?";
+      const res = await fetch(`${path}${sep}v=${Date.now()}`, { cache: "no-store" });
+      if (!res.ok) throw new Error(`Gagal memuat ${path}`);
+      return res.json();
+    }
+
+    function calcMissionCount(totalSoal) {
+      if (totalSoal <= 0) return 0;
+      if (totalSoal <= 7) return 1;
+      return Math.max(1, Math.round(totalSoal / 6));
+    }
+
+    function chunkMissions(questions) {
+      const n = questions.length;
+      if (n === 0) return [];
+      const numMissions = calcMissionCount(n);
+      const base = Math.floor(n / numMissions);
+      const rem = n % numMissions;
+      const chunks = [];
+      let pos = 0;
+      for (let i = 0; i < numMissions; i++) {
+        const size = base + (i < rem ? 1 : 0);
+        chunks.push(questions.slice(pos, pos + size));
+        pos += size;
+      }
+      return chunks;
+    }
+
+    async function initApp() {
+      try {
+        const list = await fetchJSON("data/index.json");
+        // Hanya tampilkan mapel berstatus "audited"
+        state.subjects = list.filter(s => s.status === "audited");
+        render();
+      } catch (err) {
+        document.getElementById("app").innerHTML = `
+          <div class="card">
+            <h2 style="margin-top:0;">Gagal memuat daftar mapel</h2>
+            <p style="font-size:18px;">${escapeHtml(err.message)}</p>
+          </div>
+        `;
+      }
+    }
+
+    async function openSubject(subjectId) {
+      getAudioCtx();
+      stopSpeech();
+      try {
+        const data = await fetchJSON(`data/${subjectId}.json`);
+        const cleanQuestions = (data.soal || []).filter(q => !q.needs_review);
+        state.currentSubject = data;
+        state.missions = chunkMissions(cleanQuestions);
+        state.screen = "missions";
+        render();
+      } catch (err) {
+        alert("Gagal memuat soal: " + err.message);
+      }
+    }
+
+    function startMission(missionIdx) {
+      getAudioCtx();
+      stopSpeech();
+      state.isRetryMode = false;
+      state.currentMissionIdx = missionIdx;
+      state.questions = state.missions[missionIdx].map(q => structuredClone(q));
+      resetSessionRun();
+      state.screen = "quiz";
+      render();
+    }
+
+    function startWrongRetry() {
+      getAudioCtx();
+      stopSpeech();
+      const mid = state.currentSubject.id;
+      const wrongIds = new Set(state.progress.wrong[mid] || []);
+      const pool = (state.currentSubject.soal || []).filter(q => !q.needs_review && wrongIds.has(q.id));
+      if (!pool.length) return;
+      state.isRetryMode = true;
+      state.currentMissionIdx = null;
+      state.questions = pool.slice(0, 7).map(q => structuredClone(q));
+      resetSessionRun();
+      state.screen = "quiz";
+      render();
+    }
+
+    function resetSessionRun() {
+      state.qIdx = 0;
+      state.pointsEarned = 0;
+      state.wrongThisSession = [];
+      resetQuestionState();
+    }
+
+    function resetQuestionState() {
+      stopSpeech();
+      state.attempt = 1;
+      state.selectedSet = new Set();
+      state.warnOptions = new Set();
+      state.isianVal = "";
+      state.activeLeft = null;
+      state.lockedLefts = {};
+      state.flashWrongPair = null;
+      state.matchMistakes = 0;
+      state.uraianRevealed = false;
+      state.storyOpen = false;
+      state.feedback = null;
+      state.ttsError = "";
+    }
+
+    // =========================================================
+    // 5. Evaluation & Feedback
+    // =========================================================
+    function normalizeText(str) {
+      let s = (str || "").toLowerCase().trim();
+      s = s.replace(/\s+/g, " ");
+      s = s.replace(/\b(\d{1,3})\.(\d{3})\b/g, "$1$2");
+      s = s.replace(/\.$/, "");
+      return s;
+    }
+
+    function recordWrong(qId) {
+      const mid = state.currentSubject.id;
+      if (!state.progress.wrong[mid]) state.progress.wrong[mid] = [];
+      if (!state.progress.wrong[mid].includes(qId)) {
+        state.progress.wrong[mid].push(qId);
+        saveProgress();
+      }
+      if (!state.wrongThisSession.some(q => q.id === qId)) {
+        state.wrongThisSession.push(state.questions[state.qIdx]);
+      }
+    }
+
+    function clearWrong(qId) {
+      const mid = state.currentSubject.id;
+      if (!state.progress.wrong[mid]) return;
+      state.progress.wrong[mid] = state.progress.wrong[mid].filter(id => id !== qId);
+      saveProgress();
+    }
+
+    function triggerShake() {
+      const stage = document.querySelector(".quiz-stage");
+      if (!stage) return;
+      stage.classList.remove("shake");
+      void stage.offsetWidth;
+      stage.classList.add("shake");
+    }
+
+    function completeQuestion(isCorrect, revealText) {
+      const q = state.questions[state.qIdx];
+      if (isCorrect) {
+        const pts = state.attempt === 1 ? 1 : 0.5;
+        state.pointsEarned += pts;
+        if (state.attempt === 1) clearWrong(q.id);
+        sfxCorrect();
+        state.feedback = {
+          kind: "ok",
+          text: state.attempt === 1 ? "✓ Benar! Hebat!" : "✓ Benar di kesempatan kedua! (+½ poin)",
+          done: true
+        };
+        render();
+      } else if (state.attempt === 1) {
+        sfxWarn();
+        state.attempt = 2;
+        state.feedback = {
+          kind: "warn",
+          text: "Coba lagi ya! (Kesempatan kedua)",
+          done: false
+        };
+        render();
+        triggerShake();
+      } else {
+        sfxWarn();
+        recordWrong(q.id);
+        state.feedback = {
+          kind: "warn",
+          text: `Jawabannya: ${revealText}`,
+          done: true
+        };
+        render();
+      }
+    }
+
+    function pickPG(optIdx) {
+      getAudioCtx();
+      if (state.feedback && state.feedback.done) return;
+      if (state.warnOptions.has(optIdx)) return;
+      const q = state.questions[state.qIdx];
+      const isCorrect = optIdx === q.jawaban;
+      if (!isCorrect && state.attempt === 1) {
+        state.warnOptions.add(optIdx);
+      } else {
+        state.selectedSet = new Set([optIdx]);
+      }
+      const reveal = `${String.fromCharCode(65 + q.jawaban)}. ${q.opsi[q.jawaban]}`;
+      completeQuestion(isCorrect, reveal);
+    }
+
+    function togglePGK(optIdx) {
+      getAudioCtx();
+      if (state.feedback && state.feedback.done) return;
+      if (state.selectedSet.has(optIdx)) state.selectedSet.delete(optIdx);
+      else state.selectedSet.add(optIdx);
+      render();
+    }
+
+    function checkPGK() {
+      getAudioCtx();
+      const q = state.questions[state.qIdx];
+      if (!state.selectedSet.size) return;
+      const picked = [...state.selectedSet].sort((a, b) => a - b);
+      const ans = [...q.jawaban].sort((a, b) => a - b);
+      const isCorrect = picked.length === ans.length && picked.every((v, i) => v === ans[i]);
+      const reveal = ans.map(i => `${String.fromCharCode(65 + i)}. ${q.opsi[i]}`).join(" & ");
+      completeQuestion(isCorrect, reveal);
+    }
+
+    function checkIsian() {
+      getAudioCtx();
+      const q = state.questions[state.qIdx];
+      const el = document.getElementById("isian-input");
+      if (el) state.isianVal = el.value;
+      if (!state.isianVal.trim()) return;
+      const normUser = normalizeText(state.isianVal);
+      const isCorrect = q.jawaban.some(a => normalizeText(a) === normUser);
+      completeQuestion(isCorrect, q.jawaban[0]);
+    }
+
+    // Menjodohkan: Tap kiri lalu tap kanan -> langsung cek pasangan
+    function tapMatchLeft(leftIdx) {
+      getAudioCtx();
+      if (state.feedback && state.feedback.done) return;
+      if (state.lockedLefts[leftIdx] !== undefined) return;
+      state.activeLeft = state.activeLeft === leftIdx ? null : leftIdx;
+      render();
+    }
+
+    function tapMatchRight(rightIdx) {
+      getAudioCtx();
+      if (state.feedback && state.feedback.done) return;
+      if (state.activeLeft === null) return;
+      // Ignore if right card already locked
+      if (Object.values(state.lockedLefts).includes(rightIdx)) return;
+
+      const q = state.questions[state.qIdx];
+      const leftIdx = state.activeLeft;
+      const isMatch = q.jawaban[leftIdx] === rightIdx;
+
+      if (isMatch) {
+        state.lockedLefts[leftIdx] = rightIdx;
+        state.activeLeft = null;
+        sfxCorrect();
+        // Auto-select next unlocked left for speed
+        for (let i = 0; i < q.opsi.kiri.length; i++) {
+          if (state.lockedLefts[i] === undefined) {
+            state.activeLeft = i;
+            break;
+          }
+        }
+        // Check if all matched
+        if (Object.keys(state.lockedLefts).length === q.opsi.kiri.length) {
+          const pts = state.matchMistakes === 0 ? 1 : 0.5;
+          state.pointsEarned += pts;
+          if (state.matchMistakes === 0) clearWrong(q.id);
+          else recordWrong(q.id);
+          state.feedback = {
+            kind: "ok",
+            text: state.matchMistakes === 0 ? "✓ Semua pasangan cocok!" : "✓ Semua cocok! (+½ poin)",
+            done: true
+          };
+        }
+        render();
+      } else {
+        // Salah: kedua kartu goyang kuning lalu kembali netral
+        state.matchMistakes++;
+        sfxWarn();
+        state.flashWrongPair = { left: leftIdx, right: rightIdx };
+        state.feedback = { kind: "warn", text: "Coba lagi ya!", done: false };
+        render();
+        triggerShake();
+        setTimeout(() => {
+          state.flashWrongPair = null;
+          state.activeLeft = null;
+          if (state.feedback && !state.feedback.done) state.feedback = null;
+          render();
+        }, 550);
+      }
+    }
+
+    // Uraian: mode self-check
+    function revealUraian() {
+      getAudioCtx();
+      state.uraianRevealed = true;
+      render();
+    }
+
+    function markUraian(understood) {
+      getAudioCtx();
+      const q = state.questions[state.qIdx];
+      if (understood) {
+        state.pointsEarned += 1;
+        clearWrong(q.id);
+        sfxCorrect();
+      } else {
+        recordWrong(q.id);
+        sfxWarn();
+      }
+      nextQuestion();
+    }
+
+    function nextQuestion() {
+      stopSpeech();
+      if (state.qIdx + 1 < state.questions.length) {
+        state.qIdx++;
+        resetQuestionState();
+        render();
+      } else {
+        finishSession();
+      }
+    }
+
+    function finishSession() {
+      const total = state.questions.length || 1;
+      const pct = (state.pointsEarned / total) * 100;
+      const stars = pct >= 85 ? 3 : pct >= 60 ? 2 : 1;
+      if (!state.isRetryMode && state.currentMissionIdx !== null) {
+        const mid = state.currentSubject.id;
+        if (!state.progress.stars[mid]) state.progress.stars[mid] = {};
+        const prev = state.progress.stars[mid][state.currentMissionIdx] || 0;
+        if (stars > prev) {
+          state.progress.stars[mid][state.currentMissionIdx] = stars;
+          saveProgress();
+        }
+      }
+      state.screen = "summary";
+      render();
+      if (stars >= 2) sfxWin();
+      else sfxCorrect();
+    }
+
+    function retryWrongInSession() {
+      if (!state.wrongThisSession.length) return;
+      state.isRetryMode = true;
+      state.questions = state.wrongThisSession.map(q => structuredClone(q));
+      resetSessionRun();
+      state.screen = "quiz";
+      render();
+    }
+
+    // =========================================================
+    // 6. Render Views
+    // =========================================================
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderStoryContent(bacaan) {
+      if (!bacaan) return "";
+      if (bacaan.includes("|") && bacaan.includes("\n")) {
+        const lines = bacaan.split("\n").map(l => l.trim()).filter(Boolean);
+        let html = `<table class="story-table">`;
+        lines.forEach((line, idx) => {
+          const cells = line.split("|").map(c => c.trim());
+          const tag = idx === 0 ? "th" : "td";
+          html += `<tr>${cells.map(c => `<${tag}>${escapeHtml(c)}</${tag}>`).join("")}</tr>`;
+        });
+        html += `</table>`;
+        return html;
+      }
+      return escapeHtml(bacaan).replace(/\n/g, "<br/>");
+    }
+
+    function renderMuteBtn() {
+      return `<button class="nav-btn ${state.progress.muted ? "mute-on" : ""}" onclick="toggleMute()">
+        ${state.progress.muted ? "🔇 Mute" : "🔊 Suara"}
+      </button>`;
+    }
+
+    function renderHome() {
+      const cards = state.subjects.map(s => {
+        const meta = SUBJECT_META[s.id] || { icon: "📚", color: "#4F46E5", bg: "#EEF2FF" };
+        const totalMissions = calcMissionCount(s.jumlah_soal);
+        const starMap = state.progress.stars[s.id] || {};
+        const doneMissions = Object.values(starMap).filter(v => v > 0).length;
+        const totalStars = Object.values(starMap).reduce((a, b) => a + b, 0);
+        return `
+          <button class="subject-card" style="border-top: 6px solid ${meta.color};" onclick="openSubject('${s.id}')">
+            <div class="subject-top">
+              <div class="subject-icon" style="background:${meta.bg};">${meta.icon}</div>
+              ${totalStars > 0 ? `<span class="star-pill">⭐ ${totalStars}</span>` : ""}
+            </div>
+            <h3 class="subject-name">${escapeHtml(s.nama)}</h3>
+            <div class="subject-prog">
+              <span>${doneMissions}/${totalMissions} misi</span>
+              <span>${s.jumlah_soal} soal</span>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      return `
+        <div class="home-header">
+          <div>
+            <h1 class="home-title">Latihan Ujian Kelas 3</h1>
+            <p class="home-sub">Pilih mata pelajaran di bawah ini</p>
+          </div>
+          ${renderMuteBtn()}
+        </div>
+        <div class="subject-grid">
+          ${cards || `<div class="card">Belum ada mapel siap.</div>`}
+        </div>
+      `;
+    }
+
+    function renderMissions() {
+      const subj = state.currentSubject;
+      const meta = SUBJECT_META[subj.id] || { icon: "📚", color: "#4F46E5", bg: "#EEF2FF" };
+      const wrongList = (state.progress.wrong[subj.id] || []).filter(id =>
+        subj.soal.some(q => q.id === id && !q.needs_review)
+      );
+
+      const missionBtns = state.missions.map((chunk, idx) => {
+        const earned = (state.progress.stars[subj.id] || {})[idx] || 0;
+        const stars = "⭐".repeat(earned) + "☆".repeat(3 - earned);
+        return `
+          <button class="mission-btn ${earned > 0 ? "done" : ""}" onclick="startMission(${idx})">
+            <span style="font-size:20px;font-weight:800;">Misi ${idx + 1}</span>
+            <span style="font-size:16px;font-weight:700;color:var(--muted);">${chunk.length} soal</span>
+            <span style="font-size:22px;color:var(--star);letter-spacing:2px;">${stars}</span>
+          </button>
+        `;
+      }).join("");
+
+      return `
+        <div class="topbar" style="margin-bottom:14px;">
+          <button class="nav-btn" onclick="goHome()">← Menu</button>
+          ${renderMuteBtn()}
+        </div>
+        <div class="card">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+            <div style="display:flex;align-items:center;gap:14px;">
+              <div class="subject-icon" style="background:${meta.bg};">${meta.icon}</div>
+              <div>
+                <h2 style="margin:0;font-size:24px;font-weight:800;">${escapeHtml(subj.nama)}</h2>
+                <div style="font-size:16px;font-weight:700;color:var(--muted);">Pilih misi (5–7 soal per misi)</div>
+              </div>
+            </div>
+            ${wrongList.length > 0 ? `
+              <button class="cta-btn accent" onclick="startWrongRetry()">Ulang Salah (${wrongList.length})</button>
+            ` : ""}
+          </div>
+          <div class="mission-grid">${missionBtns}</div>
+        </div>
+      `;
+    }
+
+    function renderQuiz() {
+      const q = state.questions[state.qIdx];
+      const total = state.questions.length;
+      const doneCount = state.qIdx + (state.feedback && state.feedback.done ? 1 : 0);
+      const pct = Math.round((doneCount / total) * 100);
+      const projectedPct = (state.pointsEarned / total) * 100;
+      const liveStars = projectedPct >= 85 ? 3 : projectedPct >= 60 ? 2 : (state.pointsEarned > 0 ? 1 : 0);
+      const liveStarStr = "⭐".repeat(liveStars) + "☆".repeat(3 - liveStars);
+      const locked = state.feedback && state.feedback.done;
+
+      let interactiveHtml = "";
+      let bottomCta = "";
+
+      if (q.tipe === "pg") {
+        const twoCol = q.opsi.length > 2 ? "two-col" : "";
+        interactiveHtml = `<div class="options-grid ${twoCol}">` + q.opsi.map((opt, idx) => {
+          const ltr = String.fromCharCode(65 + idx);
+          let cls = "opt-btn";
+          if (locked && idx === q.jawaban) cls += " correct";
+          else if (state.warnOptions.has(idx)) cls += " wrong-warn";
+          else if (state.selectedSet.has(idx)) cls += " selected";
+          return `
+            <button class="${cls}" ${locked || state.warnOptions.has(idx) ? "disabled" : ""} onclick="pickPG(${idx})">
+              <span class="opt-badge">${ltr}</span>
+              <span>${escapeHtml(opt)}</span>
+            </button>
+          `;
+        }).join("") + `</div>`;
+      } else if (q.tipe === "pg_kompleks") {
+        interactiveHtml = `<div class="options-grid two-col">` + q.opsi.map((opt, idx) => {
+          const isPicked = state.selectedSet.has(idx);
+          const isAns = q.jawaban.includes(idx);
+          let cls = "opt-btn";
+          if (locked && isAns) cls += " correct";
+          else if (locked && isPicked && !isAns) cls += " wrong-warn";
+          else if (isPicked) cls += " selected";
+          return `
+            <button class="${cls}" ${locked ? "disabled" : ""} onclick="togglePGK(${idx})">
+              <span class="opt-badge">${isPicked ? "✓" : ""}</span>
+              <span>${escapeHtml(opt)}</span>
+            </button>
+          `;
+        }).join("") + `</div>`;
+        if (!locked) {
+          bottomCta = `<button class="cta-btn" ${state.selectedSet.size === 0 ? "disabled" : ""} onclick="checkPGK()">Cek Jawaban</button>`;
+        }
+      } else if (q.tipe === "isian") {
+        const ansStr = (q.jawaban || []).join(" ");
+        let chips = [];
+        if (ansStr.includes("<") || ansStr.includes(">")) chips = ["<", ">"];
+        else if (ansStr.includes("a.m") || ansStr.includes("p.m")) chips = ["a.m", "p.m"];
+        interactiveHtml = `
+          <div class="isian-wrap">
+            <input id="isian-input" class="isian-input" type="text"
+              placeholder="Ketik jawaban di sini..."
+              value="${escapeHtml(state.isianVal)}"
+              ${locked ? "disabled" : ""}
+              autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false"
+              oninput="state.isianVal = this.value"
+              onkeydown="if(event.key==='Enter') checkIsian()" />
+            ${chips.length && !locked ? `
+              <div class="chip-row">
+                ${chips.map(c => `<button class="chip-btn" onclick="insertChip('${c}')">${c}</button>`).join("")}
+              </div>
+            ` : ""}
+          </div>
+        `;
+        if (!locked) {
+          bottomCta = `<button class="cta-btn" onclick="checkIsian()">Cek Jawaban</button>`;
+        }
+      } else if (q.tipe === "menjodohkan") {
+        const rightToLeft = {};
+        for (const [l, r] of Object.entries(state.lockedLefts)) {
+          rightToLeft[r] = Number(l);
+        }
+        const leftCards = q.opsi.kiri.map((item, idx) => {
+          const isLocked = state.lockedLefts[idx] !== undefined;
+          const isWrongFlash = state.flashWrongPair && state.flashWrongPair.left === idx;
+          const pal = MATCH_PALETTE[idx % MATCH_PALETTE.length];
+          let cls = "match-card";
+          if (state.activeLeft === idx) cls += " active-left";
+          if (isWrongFlash) cls += " wrong-flash";
+          const style = isLocked ? `background:${pal.bg};border-color:${pal.border};` : "";
+          return `
+            <button class="${cls}" style="${style}" ${isLocked || locked ? "disabled" : ""} onclick="tapMatchLeft(${idx})">
+              <span style="flex:1;">${item.gambar ? `<img src="${escapeHtml(item.gambar)}" alt="Gambar ${idx+1}" />` : escapeHtml(item.teks)}</span>
+              <span style="font-size:18px;font-weight:800;">${isLocked ? "✓" : idx + 1}</span>
+            </button>
+          `;
+        }).join("");
+
+        const rightCards = q.opsi.kanan.map((txt, rIdx) => {
+          const pairedLeft = rightToLeft[rIdx];
+          const isLocked = pairedLeft !== undefined;
+          const isWrongFlash = state.flashWrongPair && state.flashWrongPair.right === rIdx;
+          const pal = isLocked ? MATCH_PALETTE[pairedLeft % MATCH_PALETTE.length] : null;
+          let cls = "match-card";
+          if (isWrongFlash) cls += " wrong-flash";
+          const style = isLocked ? `background:${pal.bg};border-color:${pal.border};` : "";
+          return `
+            <button class="${cls}" style="${style}" ${isLocked || locked ? "disabled" : ""} onclick="tapMatchRight(${rIdx})">
+              <span style="flex:1;">${escapeHtml(txt)}</span>
+              ${isLocked ? `<span style="font-size:18px;font-weight:800;">✓</span>` : ""}
+            </button>
+          `;
+        }).join("");
+
+        interactiveHtml = `
+          <div class="match-grid">
+            <div class="match-col">${leftCards}</div>
+            <div class="match-col">${rightCards}</div>
+          </div>
+        `;
+      } else if (q.tipe === "uraian") {
+        interactiveHtml = state.uraianRevealed
+          ? `<div class="feedback-pill ok" style="font-size:20px;">Contoh jawaban: ${escapeHtml(Array.isArray(q.jawaban) ? q.jawaban.join(" / ") : q.jawaban)}</div>`
+          : `<button class="cta-btn" onclick="revealUraian()">Tampilkan Contoh Jawaban</button>`;
+        if (state.uraianRevealed) {
+          bottomCta = `
+            <button class="cta-btn secondary" onclick="markUraian(false)">Ulang</button>
+            <button class="cta-btn" onclick="markUraian(true)">Paham</button>
+          `;
+        }
+      }
+
+      if (locked && q.tipe !== "uraian") {
+        bottomCta = `<button class="cta-btn" onclick="nextQuestion()">${state.qIdx + 1 < total ? "Lanjut →" : "Selesai ★"}</button>`;
+      }
+
+      const imgs = q.gambar ? (Array.isArray(q.gambar) ? q.gambar : [q.gambar]) : [];
+
+      return `
+        <div class="topbar">
+          <button class="nav-btn" onclick="backToMissions()">← Menu</button>
+          <div class="quiz-progress">
+            <div class="quiz-progress-top">
+              <span>${state.isRetryMode ? "Ulang" : `Misi ${(state.currentMissionIdx ?? 0) + 1}`} ${state.qIdx + 1}/${total}</span>
+              <span class="stars-inline">${liveStarStr}</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width:${pct}%"></div>
+            </div>
+          </div>
+          ${renderMuteBtn()}
+        </div>
+
+        <div class="quiz-stage">
+          <div class="q-prompt-row">
+            <button class="speak-btn ${state.speaking ? "speaking" : ""}" onclick="speakQuestion()" aria-label="Baca soal">
+              ${state.speaking ? "⏹️" : "🔊"}
+            </button>
+            <div class="q-text-wrap">
+              <p class="q-text">${escapeHtml(q.soal)}</p>
+              ${q.tipe === "pg_kompleks" ? `<div class="q-subnote">Pilih lebih dari 1</div>` : ""}
+              ${state.ttsError ? `<div class="tts-error">${escapeHtml(state.ttsError)}</div>` : ""}
+            </div>
+            ${q.bacaan ? `<button class="story-btn" onclick="toggleStory(true)">📖 Baca Cerita</button>` : ""}
+          </div>
+
+          ${imgs.length ? `<div class="q-img-wrap">${imgs.map(im => `<img src="${escapeHtml(im)}" alt="Gambar soal" />`).join("")}</div>` : ""}
+
+          ${interactiveHtml}
+
+          ${(state.feedback || bottomCta) ? `
+            <div class="bottom-bar">
+              ${state.feedback ? `<div class="feedback-pill ${state.feedback.kind}">${escapeHtml(state.feedback.text)}</div>` : `<div style="flex:1;"></div>`}
+              ${bottomCta}
+            </div>
+          ` : ""}
+        </div>
+
+        ${state.storyOpen && q.bacaan ? `
+          <div class="story-panel">
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <span style="font-size:20px;font-weight:800;">📖 Cerita / Tabel</span>
+              <button class="nav-btn" onclick="toggleStory(false)">Tutup ✕</button>
+            </div>
+            <div class="story-body">${renderStoryContent(q.bacaan)}</div>
+          </div>
+        ` : ""}
+      `;
+    }
+
+    function toggleStory(open) {
+      state.storyOpen = open;
+      render();
+    }
+
+    function insertChip(val) {
+      state.isianVal = val;
+      const el = document.getElementById("isian-input");
+      if (el) {
+        el.value = val;
+        el.focus();
+      }
+    }
+
+    function renderSummary() {
+      const total = state.questions.length || 1;
+      const pct = Math.round((state.pointsEarned / total) * 100);
+      const stars = pct >= 85 ? 3 : pct >= 60 ? 2 : 1;
+      const starIcons = [0, 1, 2].map(i => {
+        const ch = i < stars ? "⭐" : "☆";
+        return `<span class="star-anim" style="animation-delay:${i * 0.28}s">${ch}</span>`;
+      }).join("");
+
+      const hasNextMission = !state.isRetryMode && state.currentMissionIdx !== null && (state.currentMissionIdx + 1 < state.missions.length);
+      const wrongCount = state.wrongThisSession.length;
+
+      return `
+        <div class="topbar">
+          <button class="nav-btn" onclick="backToMissions()">← Menu</button>
+          ${renderMuteBtn()}
+        </div>
+        <div class="summary-card">
+          <div class="summary-stars">${starIcons}</div>
+          <h2 style="margin:6px 0;font-size:26px;font-weight:800;">
+            ${stars === 3 ? "Hebat sekali!" : stars === 2 ? "Bagus! Sedikit lagi 3 bintang!" : "Terus semangat berlatih!"}
+          </h2>
+          <div class="summary-score">Skor: ${state.pointsEarned} / ${total} (${pct}%)</div>
+          <div class="summary-btns">
+            <button class="cta-btn accent" ${wrongCount === 0 ? "disabled" : ""} onclick="retryWrongInSession()">
+              Ulang soal yang salah (${wrongCount})
+            </button>
+            <button class="cta-btn" onclick="${hasNextMission ? `startMission(${state.currentMissionIdx + 1})` : "backToMissions()"}">
+              Lanjut misi berikut
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function goHome() {
+      stopSpeech();
+      state.screen = "home";
+      render();
+    }
+
+    function backToMissions() {
+      stopSpeech();
+      state.screen = "missions";
+      render();
+    }
+
+    function render() {
+      const app = document.getElementById("app");
+      app.classList.toggle("quiz-mode", state.screen === "quiz");
+      if (state.screen === "home") app.innerHTML = renderHome();
+      else if (state.screen === "missions") app.innerHTML = renderMissions();
+      else if (state.screen === "quiz") app.innerHTML = renderQuiz();
+      else if (state.screen === "summary") app.innerHTML = renderSummary();
+    }
+
+    if ("speechSynthesis" in window && window.speechSynthesis.onvoiceschanged !== undefined) {
+      window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    }
+
+    initApp();
+  </script>
+</body>
+</html>

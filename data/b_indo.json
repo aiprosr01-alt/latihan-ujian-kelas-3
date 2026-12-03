@@ -1,0 +1,870 @@
+{
+  "id": "b_indo",
+  "nama": "Bahasa Indonesia",
+  "lang": "id-ID",
+  "soal": [
+    {
+      "id": "b_indo_1",
+      "num": "1",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": "Pertandingan Egrang Di desa kami, ada pertandingan egrang. Egrang adalah permainan tradisional yang menggunakan sepasang bambu untuk berjalan. Cara bermain egrang adalah pemain berdiri di atas egrang dan berjalan. Setelah itu, pemain akan berlomba sampai garis finish. Pemain yang paling cepat sampai garis finish adalah pemenangnya. Sali dan Mina adalah dua sahabat yang ikut dalam pertandingan egrang. Mereka berlatih setiap hari. Sali dan Mina membuat istana kue. Mina menggagas seru dengan gagasan Sali. Mereka membuat kue yang sangat lezat. Sali dan Mina berjanji untuk berlatih dengan sungguh-sungguh dan saling mendukung. Hari pertandingan pun tiba. Sali dan Mina merasa gugup, tetapi mereka berjanji untuk bersenang-senang dan bermain dengan jujur. Sali dan Mina dengan cepat berjalan di atas egrang mereka. Penonton bersorak dan memberikan semangat. Akhirnya, Sali dan Mina mencapai garis finish bersamaan. Mereka berdua menjadi pemenang. Sali dan Mina tersenyum dan merasa bangga dengan usaha dan persahabatan mereka.",
+      "soal": "Judul teks di atas adalah ....",
+      "opsi": [
+        "Pertandingan Egrang",
+        "Pertandingan Balap Karung",
+        "Pertandingan Sepak Bola",
+        "Pertandingan Lari"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_2",
+      "num": "2",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": "Pertandingan Egrang Di desa kami, ada pertandingan egrang. Egrang adalah permainan tradisional yang menggunakan sepasang bambu untuk berjalan. Cara bermain egrang adalah pemain berdiri di atas egrang dan berjalan. Setelah itu, pemain akan berlomba sampai garis finish. Pemain yang paling cepat sampai garis finish adalah pemenangnya. Sali dan Mina adalah dua sahabat yang ikut dalam pertandingan egrang. Mereka berlatih setiap hari. Sali dan Mina membuat istana kue. Mina menggagas seru dengan gagasan Sali. Mereka membuat kue yang sangat lezat. Sali dan Mina berjanji untuk berlatih dengan sungguh-sungguh dan saling mendukung. Hari pertandingan pun tiba. Sali dan Mina merasa gugup, tetapi mereka berjanji untuk bersenang-senang dan bermain dengan jujur. Sali dan Mina dengan cepat berjalan di atas egrang mereka. Penonton bersorak dan memberikan semangat. Akhirnya, Sali dan Mina mencapai garis finish bersamaan. Mereka berdua menjadi pemenang. Sali dan Mina tersenyum dan merasa bangga dengan usaha dan persahabatan mereka.",
+      "soal": "Permainan egrang menggunakan ....",
+      "opsi": [
+        "Sepasang sepatu",
+        "Sepasang sandal",
+        "Sepasang bambu",
+        "Sepasang kaos kaki"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_3",
+      "num": "3",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": "Pertandingan Egrang Di desa kami, ada pertandingan egrang. Egrang adalah permainan tradisional yang menggunakan sepasang bambu untuk berjalan. Cara bermain egrang adalah pemain berdiri di atas egrang dan berjalan. Setelah itu, pemain akan berlomba sampai garis finish. Pemain yang paling cepat sampai garis finish adalah pemenangnya. Sali dan Mina adalah dua sahabat yang ikut dalam pertandingan egrang. Mereka berlatih setiap hari. Sali dan Mina membuat istana kue. Mina menggagas seru dengan gagasan Sali. Mereka membuat kue yang sangat lezat. Sali dan Mina berjanji untuk berlatih dengan sungguh-sungguh dan saling mendukung. Hari pertandingan pun tiba. Sali dan Mina merasa gugup, tetapi mereka berjanji untuk bersenang-senang dan bermain dengan jujur. Sali dan Mina dengan cepat berjalan di atas egrang mereka. Penonton bersorak dan memberikan semangat. Akhirnya, Sali dan Mina mencapai garis finish bersamaan. Mereka berdua menjadi pemenang. Sali dan Mina tersenyum dan merasa bangga dengan usaha dan persahabatan mereka.",
+      "soal": "Siapa yang menjadi pemenang dalam pertandingan egrang?",
+      "opsi": [
+        "Sali saja",
+        "Mina saja",
+        "Penonton",
+        "Sali dan Mina"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_4",
+      "num": "4",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": "Pertandingan Egrang Di desa kami, ada pertandingan egrang. Egrang adalah permainan tradisional yang menggunakan sepasang bambu untuk berjalan. Cara bermain egrang adalah pemain berdiri di atas egrang dan berjalan. Setelah itu, pemain akan berlomba sampai garis finish. Pemain yang paling cepat sampai garis finish adalah pemenangnya. Sali dan Mina adalah dua sahabat yang ikut dalam pertandingan egrang. Mereka berlatih setiap hari. Sali dan Mina membuat istana kue. Mina menggagas seru dengan gagasan Sali. Mereka membuat kue yang sangat lezat. Sali dan Mina berjanji untuk berlatih dengan sungguh-sungguh dan saling mendukung. Hari pertandingan pun tiba. Sali dan Mina merasa gugup, tetapi mereka berjanji untuk bersenang-senang dan bermain dengan jujur. Sali dan Mina dengan cepat berjalan di atas egrang mereka. Penonton bersorak dan memberikan semangat. Akhirnya, Sali dan Mina mencapai garis finish bersamaan. Mereka berdua menjadi pemenang. Sali dan Mina tersenyum dan merasa bangga dengan usaha dan persahabatan mereka.",
+      "soal": "Apa yang dilakukan Sali dan Mina setelah pertandingan?",
+      "opsi": [
+        "Mereka menangis",
+        "Mereka bertengkar",
+        "Mereka pulang dengan sedih",
+        "Mereka tersenyum dan merasa bangga"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_5",
+      "num": "5",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": "Pertandingan Egrang Di desa kami, ada pertandingan egrang. Egrang adalah permainan tradisional yang menggunakan sepasang bambu untuk berjalan. Cara bermain egrang adalah pemain berdiri di atas egrang dan berjalan. Setelah itu, pemain akan berlomba sampai garis finish. Pemain yang paling cepat sampai garis finish adalah pemenangnya. Sali dan Mina adalah dua sahabat yang ikut dalam pertandingan egrang. Mereka berlatih setiap hari. Sali dan Mina membuat istana kue. Mina menggagas seru dengan gagasan Sali. Mereka membuat kue yang sangat lezat. Sali dan Mina berjanji untuk berlatih dengan sungguh-sungguh dan saling mendukung. Hari pertandingan pun tiba. Sali dan Mina merasa gugup, tetapi mereka berjanji untuk bersenang-senang dan bermain dengan jujur. Sali dan Mina dengan cepat berjalan di atas egrang mereka. Penonton bersorak dan memberikan semangat. Akhirnya, Sali dan Mina mencapai garis finish bersamaan. Mereka berdua menjadi pemenang. Sali dan Mina tersenyum dan merasa bangga dengan usaha dan persahabatan mereka.",
+      "soal": "Bagaimana perasaan Sali dan Mina saat hari pertandingan tiba?",
+      "opsi": [
+        "Gugup",
+        "Marah",
+        "Sedih",
+        "Bosan"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_6",
+      "num": "6",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": "Mina dan Permainan Petak Umpet Mina dan teman-teman suka bermain petak umpet di halaman rumah. Mina selalu bersembunyi di tempat yang aman. Mereka bermain dengan jujur. Sali yang mencari teman-temannya yang bersembunyi. Mina bersembunyi di balik pohon. Sali mencari di balik pintu. Ketika bermain petak umpet, kita harus bersembunyi di tempat yang aman, supaya tidak ketahuan.",
+      "soal": "Di mana Mina bersembunyi saat bermain petak umpet?",
+      "opsi": [
+        "Di balik pintu",
+        "Di dalam rumah",
+        "Di balik pohon",
+        "Di dalam lemari"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_7",
+      "num": "7",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": "Mina dan Permainan Petak Umpet Mina dan teman-teman suka bermain petak umpet di halaman rumah. Mina selalu bersembunyi di tempat yang aman. Mereka bermain dengan jujur. Sali yang mencari teman-temannya yang bersembunyi. Mina bersembunyi di balik pohon. Sali mencari di balik pintu. Ketika bermain petak umpet, kita harus bersembunyi di tempat yang aman, supaya tidak ketahuan.",
+      "soal": "Siapa yang mencari teman-temannya yang bersembunyi?",
+      "opsi": [
+        "Mina",
+        "Sali",
+        "Sari",
+        "Sinta"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_8",
+      "num": "8",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": "Mina dan Permainan Petak Umpet Mina dan teman-teman suka bermain petak umpet di halaman rumah. Mina selalu bersembunyi di tempat yang aman. Mereka bermain dengan jujur. Sali yang mencari teman-temannya yang bersembunyi. Mina bersembunyi di balik pohon. Sali mencari di balik pintu. Ketika bermain petak umpet, kita harus bersembunyi di tempat yang aman, supaya tidak ketahuan.",
+      "soal": "Apa yang harus kita lakukan ketika bermain petak umpet?",
+      "opsi": [
+        "Bersembunyi di tempat yang berbahaya",
+        "Bersembunyi di tempat yang sempit",
+        "Bersembunyi di tempat yang aman",
+        "Tidak perlu bersembunyi"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_9",
+      "num": "9",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": "Mina dan Permainan Petak Umpet Mina dan teman-teman suka bermain petak umpet di halaman rumah. Mina selalu bersembunyi di tempat yang aman. Mereka bermain dengan jujur. Sali yang mencari teman-temannya yang bersembunyi. Mina bersembunyi di balik pohon. Sali mencari di balik pintu. Ketika bermain petak umpet, kita harus bersembunyi di tempat yang aman, supaya tidak ketahuan.",
+      "soal": "Bagaimana cara bermain petak umpet dengan baik?",
+      "opsi": [
+        "Bermain dengan curang",
+        "Bermain dengan jujur",
+        "Bermain dengan marah",
+        "Bermain dengan sedih"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_10",
+      "num": "10",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sali dan Mina adalah sahabat yang saling ....",
+      "opsi": [
+        "Mengejek",
+        "Bertengkar",
+        "Mendukung",
+        "Membenci"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_11",
+      "num": "11",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Di bawah ini yang termasuk permainan tradisional adalah ....",
+      "opsi": [
+        "Bermain game di ponsel",
+        "Bermain egrang",
+        "Bermain komputer",
+        "Menonton televisi"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_12",
+      "num": "12",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Apa yang dilakukan Sali dan Mina agar dapat memenangkan pertandingan egrang?",
+      "opsi": [
+        "Mereka berlatih setiap hari",
+        "Mereka bermain dengan curang",
+        "Mereka tidak berlatih",
+        "Mereka mengejek lawan"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_13",
+      "num": "13",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Pertunjukan sirkus biasanya mempertontonkan aksi melompat dan berjalan di atas tali yang disebut ....",
+      "opsi": [
+        "Sulap",
+        "Badut",
+        "Akrobat",
+        "Boneka"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_14",
+      "num": "14",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Salah satu contoh kalimat ajakan adalah ....",
+      "opsi": [
+        "Jangan membuang sampah sembarangan!",
+        "Tolong ambilkan saya minum!",
+        "Semoga lekas sembuh!",
+        "Ayo kita jaga kebersihan kelas!"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_15",
+      "num": "15",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Tanda baca yang digunakan untuk mengakhiri kalimat tanya adalah ....",
+      "opsi": [
+        "Tanda titik (.)",
+        "Tanda seru (!)",
+        "Tanda tanya (?)",
+        "Tanda koma (,)"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_16",
+      "num": "1",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Di bawah ini adalah sikap yang menunjukkan teman yang baik saat bermain adalah ....",
+      "opsi": [
+        "Saling menghargai",
+        "Saling mencurigai",
+        "Saling mendengarkan",
+        "Mau mengecewakan"
+      ],
+      "jawaban": [
+        0,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_17",
+      "num": "2",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Di bawah ini contoh kalimat fakta adalah ....",
+      "opsi": [
+        "Sali dan Mina ingin bermain bersama",
+        "Sali dan Mina ingin membuat istana kue",
+        "Sali dan Mina ingin membuat kue aneka rasa",
+        "Sali dan Mina ingin membuat kue di istana kegembiraan"
+      ],
+      "jawaban": [
+        0,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_18",
+      "num": "3",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Di bawah ini adalah sikap yang menunjukkan teman yang baik saat bermain adalah ....",
+      "opsi": [
+        "Saling menghargai",
+        "Saling mencurigai",
+        "Saling mendengarkan",
+        "Mau mengecewakan"
+      ],
+      "jawaban": [
+        0,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_19",
+      "num": "4",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Di bawah ini contoh kalimat fakta adalah ....",
+      "opsi": [
+        "Sali dan Mina ingin bermain bersama",
+        "Sali dan Mina ingin membuat istana kue",
+        "Sali dan Mina ingin membuat kue aneka rasa",
+        "Sali dan Mina ingin membuat kue di istana kegembiraan"
+      ],
+      "jawaban": [
+        0,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_20",
+      "num": "5",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Di bawah ini contoh kalimat fiksi adalah ....",
+      "opsi": [
+        "Sali punya gagasan membuat kue aneka rasa",
+        "Mina menggagas seru dengan gagasan Sali",
+        "Sali membangun istana balok",
+        "Mina melihat antrean pembeli kue di istana"
+      ],
+      "jawaban": [
+        2,
+        3
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_21",
+      "num": "matching",
+      "bagian": "BAGIAN 1",
+      "tipe": "menjodohkan",
+      "bacaan": null,
+      "soal": "Pasangkan pernyataan di sebelah kiri dengan jawaban di sebelah kanan!",
+      "opsi": {
+        "kiri": [
+          {
+            "teks": "Mari kita membuang sampah pada tempatnya! Kalimat tersebut adalah kalimat perintah jenis ....",
+            "gambar": null
+          },
+          {
+            "teks": "Semoga lekas sembuh! Kalimat tersebut adalah kalimat perintah jenis ....",
+            "gambar": null
+          },
+          {
+            "teks": "Jangan membuang sampah sembarangan! Kalimat tersebut adalah kalimat perintah jenis ....",
+            "gambar": null
+          },
+          {
+            "teks": "Tolong ambilkan saya minum! Kalimat tersebut adalah kalimat perintah jenis ....",
+            "gambar": null
+          },
+          {
+            "teks": "Mohon dibukakan pintu maaf untukku! Kalimat tersebut adalah kalimat perintah jenis ....",
+            "gambar": null
+          }
+        ],
+        "kanan": [
+          "Larangan",
+          "Permohonan",
+          "Ajakan",
+          "Harapan",
+          "Permintaan"
+        ]
+      },
+      "jawaban": [
+        2,
+        3,
+        0,
+        4,
+        1
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_22",
+      "num": "1",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Permainan tradisional dengan sepasang bambu untuk berjalan disebut ........................................",
+      "opsi": [],
+      "jawaban": [
+        "egrang"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_23",
+      "num": "2",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Kata tanya 'adakah' disebut kata tanya ........................................",
+      "opsi": [],
+      "jawaban": [
+        "ya atau tidak",
+        "tertutup",
+        "kalimat tanya tertutup"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_24",
+      "num": "3",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Permainan tradisional dengan sepasang bambu untuk berjalan disebut ........................................",
+      "opsi": [],
+      "jawaban": [
+        "egrang"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_25",
+      "num": "4",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Ketika main petak umpet kita harus bersembunyi di tempat yang aman, supaya tidak ........................................",
+      "opsi": [],
+      "jawaban": [
+        "ketahuan"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_26",
+      "num": "5",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Pertunjukan sirkus biasanya mempertontonkan aksi melompat dan berjalan di atas tali yang disebut ........................................",
+      "opsi": [],
+      "jawaban": [
+        "akrobat"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_27",
+      "num": "1",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Penggunaan tanda titik (.) pada kalimat berikut yang tepat adalah ....",
+      "opsi": [
+        "Adi bermain bersama Andika.",
+        "Mengapa Adi bermain. sama Andika.",
+        "Ayo. bermain bersama Andika.",
+        "Bermainlah sama Andika."
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_28",
+      "num": "2",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Tendanglah bola itu ke arah gawang (...) Tanda baca yang tepat untuk melengkapi kalimat di atas adalah ....",
+      "opsi": [
+        "?",
+        ".",
+        ",",
+        "!"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_29",
+      "num": "3",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": ".... yang memasak sayur ini? Kata tanya yang tepat untuk melengkapi kalimat di atas adalah ....",
+      "opsi": [
+        "Di mana",
+        "Kapan",
+        "Siapa",
+        "Mengapa"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_30",
+      "num": "4",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perhatikan kalimat-kalimat berikut! (1) Kita harus menjaga keselamatan diri! (2) Di mana kamu membeli cat air ini! (3) Kapan kamu pergi ke Bandung? (4) Jangan pulang terlambat ya, Siti! Kalimat yang menggunakan tanda seru (!) dengan tepat ditunjukkan oleh nomor ....",
+      "opsi": [
+        "(1)",
+        "(3)",
+        "(2)",
+        "(4)"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_31",
+      "num": "5",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Ibu berpesan, jangan pulang terlambat ya, mita! Perbaikan yang tepat untuk kalimat di atas adalah ....",
+      "opsi": [
+        "Ibu berpesan, \"jangan pulang terlambat ya, mita!\"",
+        "Ibu berpesan, \"Jangan pulang terlambat ya, Mita?\"",
+        "Ibu berpesan, \"Jangan pulang terlambat ya, Mita!\"",
+        "Ibu berpesan, \"jangan pulang terlambat ya, Mita!\""
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_32",
+      "num": "6",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Penggunaan tanda titik (.) dan tanda koma (,) berikut yang benar adalah ....",
+      "opsi": [
+        "Hedi anak yang. pintar, rajin, dan baik hati.",
+        "Hedi anak. yang pintar, rajin dan baik hati.",
+        "Hedi anak yang pintar, rajin, dan baik hati.",
+        "Hedi anak yang pintar, rajin dan baik hati."
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_33",
+      "num": "7",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Tanda tanya (?) adalah tanda baca yang digunakan untuk ....",
+      "opsi": [
+        "mengakhiri kalimat berita",
+        "mengakhiri kalimat tanya",
+        "mengakhiri kalimat perintah atau seruan",
+        "menyebutkan beberapa unsur"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_34",
+      "num": "8",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": ".... kamu membersihkan halaman ini? Kata tanya yang tepat untuk melengkapi kalimat di atas adalah ....",
+      "opsi": [
+        "Siapa",
+        "Kapan",
+        "Apa",
+        "Di mana"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_35",
+      "num": "9",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Adikku cemberut. Aku tahu biasanya itu tanda dia akan menangis. Aku mengambil .... kemudian melompat sambil bergaya. Kata yang tepat untuk melengkapi kalimat tersebut adalah ....",
+      "opsi": [
+        "ancang-ancang",
+        "kesempatan",
+        "membelit",
+        "melukai"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_36",
+      "num": "10",
+      "bagian": "BAGIAN 1",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Pagi tadi Rudi bermain ke rumah Toni Agar menjadi benar, kalimat di atas diakhiri dengan tanda baca ....",
+      "opsi": [
+        "seru",
+        "titik",
+        "tanya",
+        "koma"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_37",
+      "num": "1",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Cerita tentang peristiwa yang benar-benar terjadi dan dapat dibuktikan kebenarannya disebut cerita ........................................",
+      "opsi": [],
+      "jawaban": [
+        "fakta"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_38",
+      "num": "2",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Gambar yang menunjukkan letak kota, jalan, dan suatu tempat disebut ........................................",
+      "opsi": [],
+      "jawaban": [
+        "denah"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_39",
+      "num": "3",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Permainan tradisional dengan sepasang bambu untuk berjalan disebut ........................................",
+      "opsi": [],
+      "jawaban": [
+        "egrang"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_40",
+      "num": "4",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Kata tanya untuk menanyakan jumlah atau nilai adalah kata tanya ........................................",
+      "opsi": [],
+      "jawaban": [
+        "berapa"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_41",
+      "num": "5",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Kata tanya yang digunakan untuk menanyakan sebab atau alasan adalah kata tanya ........................................",
+      "opsi": [],
+      "jawaban": [
+        "mengapa"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_42",
+      "num": "6",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Kata tanya 'adakah' disebut kata tanya ........................................",
+      "opsi": [],
+      "jawaban": [
+        "ya atau tidak",
+        "tertutup",
+        "kalimat tanya tertutup"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_43",
+      "num": "7",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "........................................ upaya untuk menjaga kesehatan organ pernapasan? (Kata tanya yang tepat)",
+      "opsi": [],
+      "jawaban": [
+        "bagaimana"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_44",
+      "num": "8",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Tanda seru (!) digunakan untuk mengakhiri kalimat ........................................",
+      "opsi": [],
+      "jawaban": [
+        "perintah",
+        "seruan",
+        "seru"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_45",
+      "num": "9",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Ketika main petak umpet kita harus bersembunyi di tempat yang aman, supaya tidak ........................................",
+      "opsi": [],
+      "jawaban": [
+        "ketahuan"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_46",
+      "num": "10",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Cerita khayalan atau sesuatu yang tidak nyata disebut cerita ........................................",
+      "opsi": [],
+      "jawaban": [
+        "fiksi"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_47",
+      "num": "11",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Setelah tidur siang, kucing itu berjemur di bawah sinar ........................................",
+      "opsi": [],
+      "jawaban": [
+        "matahari",
+        "sinar matahari"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_48",
+      "num": "12",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Jawaban kata tanya 'mengapa' biasanya diawali dengan kata ........................................",
+      "opsi": [],
+      "jawaban": [
+        "karena"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_49",
+      "num": "13",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Kemahiran dalam melakukan berbagai ketangkasan atau atraksi disebut ........................................",
+      "opsi": [],
+      "jawaban": [
+        "akrobat"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_indo_50",
+      "num": "14",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Ungkapan rasa senang saat berhasil melakukan sesuatu biasanya menggunakan kata seruan ....",
+      "opsi": [],
+      "jawaban": [
+        "hore",
+        "wah"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "Contoh: hore (senang), wah/wow (kagum)"
+    },
+    {
+      "id": "b_indo_51",
+      "num": "15",
+      "bagian": "BAGIAN 1",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Kata tanya 'bagaimana' digunakan untuk menanyakan ........................................",
+      "opsi": [],
+      "jawaban": [
+        "cara",
+        "keadaan"
+      ],
+      "gambar": null,
+      "needs_review": false
+    }
+  ]
+}

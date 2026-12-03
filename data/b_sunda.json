@@ -1,0 +1,545 @@
+{
+  "id": "b_sunda",
+  "nama": "Basa Sunda",
+  "lang": "id-ID",
+  "soal": [
+    {
+      "id": "b_sunda_1",
+      "num": "1",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Tanah Sunda kawentar ....",
+      "opsi": [
+        "Subur makmur",
+        "Garing kerontang",
+        "Loba gurun",
+        "Tiis pisan"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_2",
+      "num": "2",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sadayana kaayaan di Tanah Sunda, rejeki paparin ti ....",
+      "opsi": [
+        "Papada manusa",
+        "Gusti Nu Maha Suci",
+        "Sasatoan",
+        "Tatangkalan"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_3",
+      "num": "3",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Berekah jadi milik urang ....",
+      "opsi": [
+        "Sunda",
+        "Deungeun",
+        "Kota",
+        "Kampung"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_4",
+      "num": "4",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Tutuwuhan jaradi di gunung-gunung, tangtu loba ....",
+      "opsi": [
+        "Karuksakanana",
+        "Hama jeung panyakitna",
+        "Runtahna",
+        "Dialana (mangpaatna)"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_5",
+      "num": "5",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Hujan turun, caina bakal jadi ....",
+      "opsi": [
+        "Cileuncang",
+        "Kebul",
+        "Hawa panas",
+        "Batu"
+      ],
+      "jawaban": 0,
+      "gambar": "assets/b_sunda/img_01.png",
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_6",
+      "num": "6",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Kawih \"Tanah Sunda\" teh nyaritakeun kaendahan jeung kasuburan alam ....",
+      "opsi": [
+        "Jawa Tengah",
+        "Bali",
+        "Tatar Sunda",
+        "Sumatra"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_7",
+      "num": "7",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Lamun urang miara tutuwuhan di buruan imah, kudu rajin ....",
+      "opsi": [
+        "Ngaruksak daunna",
+        "Nyebor (nyiram) unggal poe",
+        "Ngantepkeun nepi ka garing",
+        "Miceun runtah kana tangkalna"
+      ],
+      "jawaban": 1,
+      "gambar": "assets/b_sunda/img_02.png",
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_8",
+      "num": "8",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sasatoan anu sok dipiara di imah pikeun ngajaga imah sarta sok ngagogog nyaeta ....",
+      "opsi": [
+        "Ucing",
+        "Lauk emas",
+        "Anjing",
+        "Manuk japati"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_9",
+      "num": "9",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Anak hayam mah disebutna ....",
+      "opsi": [
+        "Ciak",
+        "Belo",
+        "Eneng",
+        "Pedet"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_10",
+      "num": "10",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Paribasa \"Ka cai jadi saleuwi, ka darat jadi salebak\" ngandung harti kudu ....",
+      "opsi": [
+        "Pasea jeung babaturan",
+        "Sauyunan jeung rukun",
+        "Nyorangan wae",
+        "Sombong ka batur"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_11",
+      "num": "11",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Kaulinan barudak \"Oray-orayan\" biasana dipaenkeun ku ....",
+      "opsi": [
+        "Sorangan wae",
+        "Lobaan bari kakawihan",
+        "Duaan dina meja",
+        "Dewasa wungkul"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_12",
+      "num": "12",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Dina kakawihan Oray-orayan, \"Oray-orayan luar-leor mapay ....\"",
+      "opsi": [
+        "Jalan raya",
+        "Sawah",
+        "Imah",
+        "Pasar"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_13",
+      "num": "13",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Kaulinan barudak anu make bal leutik jeung kewuk (kuwuk) nyaeta ....",
+      "opsi": [
+        "Beklen",
+        "Congklak",
+        "Egrang",
+        "Gobag sodor"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_14",
+      "num": "14",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perhatikeun gambar di handap! Kaulinan barudak anu make galah awi pikeun leumpang jangkung nyaeta ....",
+      "opsi": [
+        "Galah asin",
+        "Egrang",
+        "Sondah",
+        "Gatrik"
+      ],
+      "jawaban": 1,
+      "gambar": "assets/b_sunda/img_03.png",
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_15",
+      "num": "15",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Kecap lemesna tina \"dahar\" pikeun ka saluhureun (kolot atawa guru) nyaeta ....",
+      "opsi": [
+        "Neda",
+        "Tuang",
+        "Nyatu",
+        "Ngaleueut"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_16",
+      "num": "16",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "\"Pun bapa nuju ... kopi di teras.\" Kecap anu merenah pikeun ngalengkepan kalimah di luhur nyaeta ....",
+      "opsi": [
+        "Nginum",
+        "Ngaleueut",
+        "Dahar",
+        "Sare"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_17",
+      "num": "17",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "\"Abdi ... ka sakola tabuh genep enjing.\" Kecap anu merenah nyaeta ....",
+      "opsi": [
+        "Angkat",
+        "Mios",
+        "Mulih",
+        "Kulem"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_18",
+      "num": "18",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Usum nalika unggal poe turun hujan disebut usum ....",
+      "opsi": [
+        "Halodo",
+        "Ngijih",
+        "Dangdangrat",
+        "Mamareng"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_19",
+      "num": "19",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Lamun usum halodo panjang, sumur jeung walungan sok ....",
+      "opsi": [
+        "Caah (banjir)",
+        "Saat (garing)",
+        "Loba laukna",
+        "Tiis caina"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_20",
+      "num": "20",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Runtah ulah dipiceun ka walungan sabab bisa ngabalukarkeun ....",
+      "opsi": [
+        "Cai jadi beresih",
+        "Caah (banjir)",
+        "Lauk jadi loba",
+        "Lingkungan endah"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_21",
+      "num": "1",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Kampung (era/isin) lamun resep nembangkeun pupuh",
+      "opsi": [
+        "Alus (✓)",
+        "Goreng (✗)"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "Teu meunang era lamun nembangkeun pupuh, kudu reueus kana budaya Sunda."
+    },
+    {
+      "id": "b_sunda_22",
+      "num": "2",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Abdi resep kana budaya Sunda",
+      "opsi": [
+        "Alus (✓)",
+        "Goreng (✗)"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_23",
+      "num": "3",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Abdi teu resep miara tutuwuhan",
+      "opsi": [
+        "Alus (✓)",
+        "Goreng (✗)"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "Urang kudu resep miara tutuwuhan."
+    },
+    {
+      "id": "b_sunda_24",
+      "num": "4",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Abdi seueur ngingu sasatoan tapi tara diparaban",
+      "opsi": [
+        "Alus (✓)",
+        "Goreng (✗)"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "Ngingu sasatoan kudu rajin diparaban, ulah diantepkeun."
+    },
+    {
+      "id": "b_sunda_25",
+      "num": "5",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Miara tutuwuhan sami sareng miara alam",
+      "opsi": [
+        "Alus (✓)",
+        "Goreng (✗)"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_26",
+      "num": "6",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Miceun runtah kana tempatna sangkan lingkungan beresih",
+      "opsi": [
+        "Alus (✓)",
+        "Goreng (✗)"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_27",
+      "num": "7",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Ngaganggu babaturan nu keur ulin oray-orayan",
+      "opsi": [
+        "Alus (✓)",
+        "Goreng (✗)"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "Teu meunang ngaganggu babaturan nu keur ulin."
+    },
+    {
+      "id": "b_sunda_28",
+      "num": "8",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Nyarita ka kolot kudu make basa Sunda anu lemes jeung sopan",
+      "opsi": [
+        "Alus (✓)",
+        "Goreng (✗)"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_29",
+      "num": "1",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Sato anu ngahasilkeun endog jeung daging pikeun kadaharan urang nyaeta .................................................",
+      "opsi": [],
+      "jawaban": [
+        "hayam",
+        "ayam",
+        "meri",
+        "bebek"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_30",
+      "num": "2",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Anak kuda disebutna ....................................................................................................................................",
+      "opsi": [],
+      "jawaban": [
+        "belo"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_31",
+      "num": "3",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Kaulinan oray-orayan ngajarkeun urang sangkan hirup rukun jeung ...........................................................",
+      "opsi": [],
+      "jawaban": [
+        "sauyunan",
+        "babarengan"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_32",
+      "num": "4",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Basa lemesna tina \"sare\" pikeun ka kolot nyaeta ......................................................................................",
+      "opsi": [],
+      "jawaban": [
+        "kulem"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "b_sunda_33",
+      "num": "5",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Sanggeus usum ngijih (hujan), biasana datang usum ................................................................................",
+      "opsi": [],
+      "jawaban": [
+        "halodo"
+      ],
+      "gambar": null,
+      "needs_review": false
+    }
+  ]
+}

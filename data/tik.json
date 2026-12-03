@@ -1,0 +1,555 @@
+{
+  "id": "tik",
+  "nama": "TIK / Informatika",
+  "lang": "id-ID",
+  "soal": [
+    {
+      "id": "tik_1",
+      "num": "1",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "Perhatikan gambar perangkat keras komputer berikut untuk menjawab soal nomor 1 sampai 3!",
+      "soal": "Perangkat komputer yang ditunjukkan oleh huruf A berfungsi untuk menampilkan gambar dan tulisan pada layar. Nama perangkat tersebut adalah ....",
+      "opsi": [
+        "Keyboard",
+        "Monitor",
+        "Mouse",
+        "Printer"
+      ],
+      "jawaban": 1,
+      "gambar": "assets/tik/img_01.png",
+      "needs_review": false
+    },
+    {
+      "id": "tik_2",
+      "num": "2",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "Perhatikan gambar perangkat keras komputer berikut untuk menjawab soal nomor 1 sampai 3!",
+      "soal": "Perangkat pada huruf B merupakan otak dari komputer yang berfungsi memproses semua data. Perangkat ini disebut ....",
+      "opsi": [
+        "CPU",
+        "Speaker",
+        "Scanner",
+        "Proyektor"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_3",
+      "num": "3",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "Perhatikan gambar perangkat keras komputer berikut untuk menjawab soal nomor 1 sampai 3!",
+      "soal": "Alat yang ditunjukkan oleh huruf D digunakan untuk menggerakkan kursor (penunjuk) di layar monitor. Nama alat tersebut adalah ....",
+      "opsi": [
+        "Joystick",
+        "Keyboard",
+        "Mouse",
+        "Flashdisk"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_4",
+      "num": "4",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Kepanjangan dari TIK adalah ....",
+      "opsi": [
+        "Teknologi Informasi dan Komputer",
+        "Teknologi Informasi dan Komunikasi",
+        "Teknik Ilmu dan Komunikasi",
+        "Teknologi Internet dan Komputer"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_5",
+      "num": "5",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Alat yang digunakan untuk mengetik huruf, angka, dan tanda baca ke dalam komputer adalah ....",
+      "opsi": [
+        "Monitor",
+        "Mouse",
+        "Keyboard",
+        "Speaker"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_6",
+      "num": "6",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perangkat keras komputer yang berfungsi untuk mencetak hasil ketikan atau gambar ke atas kertas adalah ....",
+      "opsi": [
+        "Scanner",
+        "Printer",
+        "Webcam",
+        "Microphone"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_7",
+      "num": "7",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perangkat komputer yang berfungsi mengeluarkan suara atau musik agar dapat didengar adalah ....",
+      "opsi": [
+        "Speaker",
+        "Monitor",
+        "Mouse",
+        "CPU"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_8",
+      "num": "8",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perhatikan gambar ikon dan perangkat berikut! Ikon program pengolah kata (Microsoft Word) ditunjukkan oleh ....",
+      "opsi": [
+        "Gambar 1 (Ikon W)",
+        "Gambar 2 (Palet Cat)",
+        "Gambar 3",
+        "Gambar 4"
+      ],
+      "jawaban": 0,
+      "gambar": "assets/tik/img_02.png",
+      "needs_review": false
+    },
+    {
+      "id": "tik_9",
+      "num": "9",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Program aplikasi pada komputer yang digunakan untuk menggambar dan mewarnai (ditunjukkan oleh Gambar 2 di atas) adalah ....",
+      "opsi": [
+        "Microsoft Excel",
+        "Microsoft Paint",
+        "Google Chrome",
+        "Kalkulator"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_10",
+      "num": "10",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Alat penyimpanan data berukuran kecil yang mudah dibawa ke mana-mana seperti pada Gambar 4 disebut ....",
+      "opsi": [
+        "Harddisk",
+        "CD / DVD",
+        "Flashdisk",
+        "Disket"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_11",
+      "num": "11",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perhatikan gambar tombol-tombol pada keyboard berikut! Tombol yang berfungsi untuk membuat baris baru atau menyetujui perintah ditunjukkan oleh ....",
+      "opsi": [
+        "Tombol 1 (Caps Lock)",
+        "Tombol 2 (Enter)",
+        "Tombol 3 (Backspace)",
+        "Tombol 4 (Delete)"
+      ],
+      "jawaban": 1,
+      "gambar": "assets/tik/img_03.png",
+      "needs_review": false
+    },
+    {
+      "id": "tik_12",
+      "num": "12",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Ketika kita salah mengetik huruf di sebelah kiri kursor, tombol yang ditekan untuk menghapusnya adalah ....",
+      "opsi": [
+        "Caps Lock",
+        "Spacebar",
+        "Backspace",
+        "Shift"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_13",
+      "num": "13",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Tombol terpanjang pada keyboard yang berfungsi memberi jarak (spasi) antarkata adalah ....",
+      "opsi": [
+        "Enter",
+        "Spacebar",
+        "Tab",
+        "Esc"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_14",
+      "num": "14",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Jika kita ingin mengetik semua huruf menjadi HURUF KAPITAL (huruf besar), maka tombol yang harus diaktifkan adalah ....",
+      "opsi": [
+        "Caps Lock",
+        "Backspace",
+        "Delete",
+        "Enter"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_15",
+      "num": "15",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perhatikan gambar ikon pengatur teks pada Microsoft Word berikut! Ikon yang berfungsi untuk menebalkan huruf (Bold) ditunjukkan oleh ....",
+      "opsi": [
+        "Ikon 1 (B)",
+        "Ikon 2 (I)",
+        "Ikon 3 (U)",
+        "Ikon 4"
+      ],
+      "jawaban": 0,
+      "gambar": "assets/tik/img_04.png",
+      "needs_review": false
+    },
+    {
+      "id": "tik_16",
+      "num": "16",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Ikon huruf U dengan garis di bawahnya (Ikon 3) berfungsi untuk memberikan efek .... pada tulisan.",
+      "opsi": [
+        "Cetak miring",
+        "Cetak tebal",
+        "Garis bawah",
+        "Warna huruf"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_17",
+      "num": "17",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Ikon huruf I (Italic) pada program pengolah kata berguna untuk membuat tulisan menjadi ....",
+      "opsi": [
+        "Tebal",
+        "Miring",
+        "Bergaris bawah",
+        "Besar"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_18",
+      "num": "18",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perhatikan gambar posisi duduk saat menggunakan komputer di bawah ini! Posisi duduk yang benar dan sehat saat belajar komputer ditunjukkan oleh ....",
+      "opsi": [
+        "Posisi A karena santai",
+        "Posisi B karena punggung tegak dan jarak mata aman",
+        "Posisi A karena mata dekat dengan layar",
+        "Keduanya salah"
+      ],
+      "jawaban": 1,
+      "gambar": "assets/tik/img_05.png",
+      "needs_review": false
+    },
+    {
+      "id": "tik_19",
+      "num": "19",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Jarak pandang yang aman antara mata dengan layar monitor komputer sebaiknya sekitar ....",
+      "opsi": [
+        "10 cm",
+        "20 cm",
+        "45 – 60 cm",
+        "2 meter"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_20",
+      "num": "20",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Akibat jika kita duduk membungkuk terlalu lama di depan komputer adalah ....",
+      "opsi": [
+        "Punggung menjadi sehat",
+        "Punggung terasa sakit dan pegal",
+        "Mata menjadi semakin tajam",
+        "Badan terasa segar"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_21",
+      "num": "21",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Bagian fisik komputer yang dapat dilihat dan disentuh secara langsung disebut ....",
+      "opsi": [
+        "Software (perangkat lunak)",
+        "Hardware (perangkat keras)",
+        "Brainware (pengguna)",
+        "Malware"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_22",
+      "num": "22",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Orang yang menggunakan atau mengoperasikan komputer disebut ....",
+      "opsi": [
+        "Hardware",
+        "Software",
+        "Brainware",
+        "Windows"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_23",
+      "num": "23",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Langkah pertama untuk menyalakan komputer yang sudah terhubung listrik adalah menekan tombol .... pada CPU dan monitor.",
+      "opsi": [
+        "Restart",
+        "Power",
+        "Reset",
+        "Sleep"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_24",
+      "num": "24",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Cara mematikan komputer yang benar setelah selesai digunakan adalah mengklik menu Start lalu memilih ....",
+      "opsi": [
+        "Restart",
+        "Sleep",
+        "Shut down",
+        "Mencabut kabel listrik langsung"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_25",
+      "num": "25",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Di bawah ini yang termasuk contoh alat komunikasi modern adalah ....",
+      "opsi": [
+        "Kentongan",
+        "Surat pos",
+        "Telepon pintar (Smartphone)",
+        "Bedug"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_26",
+      "num": "matching",
+      "bagian": "Menjodohkan",
+      "tipe": "menjodohkan",
+      "bacaan": null,
+      "soal": "Pasangkan pernyataan di sebelah kiri dengan jawaban di sebelah kanan!",
+      "opsi": {
+        "kiri": [
+          {
+            "teks": "Perangkat keras untuk mengetik huruf dan angka",
+            "gambar": null
+          },
+          {
+            "teks": "Program komputer untuk menggambar dan mewarnai",
+            "gambar": null
+          },
+          {
+            "teks": "Tombol untuk memberi jarak spasi antarkata",
+            "gambar": null
+          },
+          {
+            "teks": "Perintah untuk mematikan komputer dengan benar",
+            "gambar": null
+          },
+          {
+            "teks": "Alat untuk mencetak dokumen ke kertas",
+            "gambar": null
+          }
+        ],
+        "kanan": [
+          "Microsoft Paint",
+          "Shut down",
+          "Keyboard",
+          "Printer",
+          "Spacebar"
+        ]
+      },
+      "jawaban": [
+        2,
+        0,
+        4,
+        1,
+        3
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_27",
+      "num": "1",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Perangkat komputer yang bentuknya mirip tikus dan berguna untuk menggerakkan kursor adalah ................................................",
+      "opsi": [],
+      "jawaban": [
+        "mouse"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_28",
+      "num": "2",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Bagian komputer yang disebut sebagai otak pemroses data adalah ................................................",
+      "opsi": [],
+      "jawaban": [
+        "cpu",
+        "central processing unit"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_29",
+      "num": "3",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Ikon huruf B pada Microsoft Word berfungsi untuk membuat tulisan menjadi ................................................",
+      "opsi": [],
+      "jawaban": [
+        "tebal",
+        "bold"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_30",
+      "num": "4",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Saat menggunakan komputer, posisi punggung kita harus duduk dengan ................................................",
+      "opsi": [],
+      "jawaban": [
+        "tegak"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "tik_31",
+      "num": "5",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Alat komunikasi jarak jauh yang dapat dibawa ke mana-mana dan digunakan untuk menelepon atau mengirim pesan adalah ................................................",
+      "opsi": [],
+      "jawaban": [
+        "handphone",
+        "smartphone",
+        "telepon genggam",
+        "hp"
+      ],
+      "gambar": null,
+      "needs_review": false
+    }
+  ]
+}

@@ -1,0 +1,738 @@
+{
+  "id": "seni_budaya",
+  "nama": "Seni Budaya",
+  "lang": "id-ID",
+  "soal": [
+    {
+      "id": "seni_budaya_1",
+      "num": "1",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sifat permukaan benda yang dapat dilihat dan diraba disebut ....",
+      "opsi": [
+        "Warna",
+        "Bidang",
+        "Tekstur",
+        "Garis"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_2",
+      "num": "2",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perhatikan gambar di bawah ini! Yang bukan unsur gambar dekoratif ditunjukkan oleh gambar ....",
+      "opsi": [
+        "Titik",
+        "Bidang",
+        "Garis zigzag",
+        "Tekstur batu"
+      ],
+      "jawaban": 3,
+      "gambar": "assets/seni_budaya/img_01.png",
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_3",
+      "num": "3",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perhatikan gambar di bawah ini! Contoh tekstur semu terdapat pada ....",
+      "opsi": [
+        "Kayu",
+        "Batu",
+        "Pasir",
+        "Lukisan"
+      ],
+      "jawaban": 3,
+      "gambar": "assets/seni_budaya/img_02.png",
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_4",
+      "num": "4",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Benda yang akan digambar dalam kegiatan menggambar bentuk disebut .... gambar.",
+      "opsi": [
+        "Objek",
+        "Media",
+        "Bahan",
+        "Sketsa"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_5",
+      "num": "5",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perbandingan ukuran antarbagian benda saat membuat gambar agar tampak serasi disebut ....",
+      "opsi": [
+        "Proporsi",
+        "Tekstur",
+        "Komposisi",
+        "Perspektif"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_6",
+      "num": "6",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Di bawah ini contoh media yang paling mudah dihias menggunakan hiasan dekoratif adalah ....",
+      "opsi": [
+        "Kaca",
+        "Kertas",
+        "Besi",
+        "Batu"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_7",
+      "num": "7",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Cat tekstil sangat cocok digunakan untuk mewarnai gambar pada media ....",
+      "opsi": [
+        "Kain",
+        "Kertas",
+        "Kayu",
+        "Kaca"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_8",
+      "num": "8",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Alat mewarnai berupa krayon paling tepat digunakan untuk mewarnai gambar pada ....",
+      "opsi": [
+        "Kertas",
+        "Plastik",
+        "Kain",
+        "Keramik"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_9",
+      "num": "9",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perhatikan bagan pencampuran warna berikut! Yang termasuk contoh warna sekunder adalah ....",
+      "opsi": [
+        "Merah, kuning, biru",
+        "Hitam, putih, abu-abu",
+        "Merah, hijau, hitam",
+        "Hijau, oranye, ungu"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_10",
+      "num": "10",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Di bawah ini yang termasuk kelompok warna primer (warna dasar) adalah ....",
+      "opsi": [
+        "Merah, kuning, biru",
+        "Hijau, oranye, ungu",
+        "Merah muda, cokelat, abu-abu",
+        "Kuning, hijau, biru"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_11",
+      "num": "11",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Tahapan terakhir dalam proses menggambar agar gambar terlihat lebih indah adalah ....",
+      "opsi": [
+        "Mewarnai gambar",
+        "Membuat sketsa",
+        "Menentukan tema",
+        "Menghapus garis"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_12",
+      "num": "12",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Cat akrilik bersifat tahan air sehingga cocok digunakan untuk mewarnai gambar dekoratif pada media ....",
+      "opsi": [
+        "Tisu",
+        "Kertas tipis",
+        "Plastik",
+        "Kapas"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_13",
+      "num": "13",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Komik yang dibuat dengan cara memotong beberapa gambar dari majalah/koran lalu menempelkannya menjadi rangkaian cerita disebut komik ....",
+      "opsi": [
+        "Montase",
+        "Konvensional",
+        "Digital",
+        "Karikatur"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_14",
+      "num": "14",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Komik yang dibuat dengan cara menggambar sendiri tokoh-tokoh dan alur ceritanya secara manual disebut komik ....",
+      "opsi": [
+        "Montase",
+        "Konvensional",
+        "Kolase",
+        "Mozaik"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_15",
+      "num": "15",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Di bawah ini yang bukan termasuk prinsip dasar dalam menggambar rumah adalah ....",
+      "opsi": [
+        "Hiasan",
+        "Proporsi",
+        "Komposisi",
+        "Gelap-terang"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_16",
+      "num": "16",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Garis yang berbelok-belok tajam ke atas dan ke bawah secara bergantian disebut garis ....",
+      "opsi": [
+        "Lurus",
+        "Lengkung",
+        "Zigzag",
+        "Spiral"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_17",
+      "num": "17",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Bagian gelap dan terang pada sebuah gambar dapat muncul karena adanya pengaruh ....",
+      "opsi": [
+        "Ukuran kertas",
+        "Arah datangnya cahaya",
+        "Jenis penghapus",
+        "Bingkai gambar"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_18",
+      "num": "18",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Unsur utama dalam seni musik yang berupa rangkaian bunyi teratur dengan panjang pendek tertentu disebut ....",
+      "opsi": [
+        "Tempo",
+        "Irama (ritme)",
+        "Warna suara",
+        "Dinamika"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_19",
+      "num": "19",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Cepat atau lambatnya ketukan dalam sebuah lagu disebut ....",
+      "opsi": [
+        "Tempo",
+        "Melodi",
+        "Harmoni",
+        "Birama"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_20",
+      "num": "20",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Lagu 'Indonesia Raya' dinyanyikan dengan tempo yang bersemangat dan gagah. Tempo cepat disebut juga ....",
+      "opsi": [
+        "Largo",
+        "Andante",
+        "Allegro",
+        "Adagio"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_21",
+      "num": "21",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perhatikan gambar alat musik di bawah ini! Alat musik ritmis (tidak bernada) ditunjukkan oleh huruf ....",
+      "opsi": [
+        "Angklung",
+        "Pianika",
+        "Kendang",
+        "Seruling"
+      ],
+      "jawaban": 2,
+      "gambar": "assets/seni_budaya/img_03.png",
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_22",
+      "num": "22",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Alat musik yang dapat menghasilkan nada-nada melodi seperti pianika, rekorder, dan angklung disebut alat musik ....",
+      "opsi": [
+        "Ritmis",
+        "Melodis",
+        "Perkusi",
+        "Tradisional"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_23",
+      "num": "23",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Unsur utama dalam seni tari yang menggerakkan kepala, tangan, badan, dan kaki disebut ....",
+      "opsi": [
+        "Gerak",
+        "Tata rias",
+        "Panggung",
+        "Kostum"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_24",
+      "num": "24",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Gerak tari yang menirukan gerakan hewan seperti kupu-kupu terbang atau kelinci melompat termasuk jenis gerak ....",
+      "opsi": [
+        "Murni",
+        "Maknawi",
+        "Acak",
+        "Diam"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_25",
+      "num": "25",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Tari Saman yang gerakannya sangat cepat dan kompak berasal dari daerah ....",
+      "opsi": [
+        "Jawa Barat",
+        "Bali",
+        "Aceh",
+        "Papua"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_26",
+      "num": "26",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Dalam seni tari, luas atau sempitnya jangkauan gerak penari di atas panggung disebut unsur ....",
+      "opsi": [
+        "Tenaga",
+        "Waktu",
+        "Ruang",
+        "Iringan"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_27",
+      "num": "27",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Perubahan raut wajah pemain teater untuk menunjukkan perasaan sedih, marah, atau gembira disebut ....",
+      "opsi": [
+        "Mimik (ekspresi)",
+        "Dialog",
+        "Kostum",
+        "Properti"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_28",
+      "num": "28",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Pertunjukan seni teater yang disampaikan hanya melalui gerak tubuh dan ekspresi wajah tanpa mengucapkan kata-kata disebut ....",
+      "opsi": [
+        "Puisi",
+        "Pantomim",
+        "Monolog",
+        "Paduan suara"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_29",
+      "num": "29",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Saat memerankan tokoh yang sedang ketakutan, ekspresi wajah yang tepat adalah ....",
+      "opsi": [
+        "Tersenyum lebar",
+        "Mata terbelalak dan mulut terbuka",
+        "Tertawa terbahak-bahak",
+        "Menguap mengantuk"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_30",
+      "num": "30",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Benda-benda pendukung yang digunakan pemain di atas panggung saat bermain peran (seperti tongkat, buku, atau tas) disebut ....",
+      "opsi": [
+        "Naskah",
+        "Properti",
+        "Panggung",
+        "Sutradara"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_31",
+      "num": "1",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Gambar yang dibuat dengan pola atau motif tertentu untuk membuat permukaan benda lebih menarik disebut gambar ........................................",
+      "opsi": [],
+      "jawaban": [
+        "dekoratif",
+        "gambar dekoratif"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_32",
+      "num": "2",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Karya seni rupa yang menggabungkan gambar, dialog, dan narasi menjadi sebuah cerita bergambar disebut ........................................",
+      "opsi": [],
+      "jawaban": [
+        "komik"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_33",
+      "num": "3",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Kotak yang berisi ilustrasi dan teks yang membentuk alur sebuah cerita pada komik disebut ........................................",
+      "opsi": [],
+      "jawaban": [
+        "panel"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_34",
+      "num": "4",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Alat yang tepat untuk mewarnai gambar dekoratif pada media plastik adalah spidol permanen atau ........................................",
+      "opsi": [],
+      "jawaban": [
+        "cat akrilik",
+        "akrilik"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_35",
+      "num": "5",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Pasir, semen, dan kulit kayu apabila diraba terasa kasar sehingga termasuk benda bertekstur ........................................",
+      "opsi": [],
+      "jawaban": [
+        "nyata",
+        "kasar",
+        "tekstur kasar"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_36",
+      "num": "6",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Gambar atau lukisan pada kertas yang terlihat bergelombang namun halus saat diraba memiliki tekstur ........................................",
+      "opsi": [],
+      "jawaban": [
+        "semu",
+        "tekstur semu"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_37",
+      "num": "7",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Jenis komik berdasarkan cara pembuatannya ada 2 (dua), yaitu komik konvensional dan komik ........................................",
+      "opsi": [],
+      "jawaban": [
+        "montase",
+        "komik montase"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_38",
+      "num": "8",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Bagian gambar komik konvensional terdiri dari tokoh cerita, balon kata, warna, panel, dan ........................................",
+      "opsi": [],
+      "jawaban": [
+        "alur cerita",
+        "alur"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_39",
+      "num": "9",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Tekstur atau sifat permukaan benda dibedakan menjadi 2 (dua), yaitu tekstur nyata dan tekstur ........................................",
+      "opsi": [],
+      "jawaban": [
+        "semu",
+        "tekstur semu"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_40",
+      "num": "10",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Perhatikan gambar di bawah ini! Jika model rumah dan pohon diletakkan pada posisi seimbang antara sebelah kiri dan kanan disebut komposisi ........................................",
+      "opsi": [],
+      "jawaban": [
+        "simetris",
+        "komposisi simetris"
+      ],
+      "gambar": "assets/seni_budaya/img_04.png",
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_41",
+      "num": "11",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Campuran antara warna merah dan warna kuning akan menghasilkan warna sekunder yaitu ........................................",
+      "opsi": [],
+      "jawaban": [
+        "oranye",
+        "jingga"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_42",
+      "num": "12",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Tempat menuliskan percakapan atau dialog tokoh dalam komik disebut ........................................",
+      "opsi": [],
+      "jawaban": [
+        "balon kata"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_43",
+      "num": "13",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Alat musik tradisional Jawa Barat yang terbuat dari bambu dan dimainkan dengan cara digoyangkan adalah ........................................",
+      "opsi": [],
+      "jawaban": [
+        "angklung"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_44",
+      "num": "14",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Gerakan melambaikan tangan saat berpamitan dalam tarian termasuk contoh gerak ........................................",
+      "opsi": [],
+      "jawaban": [
+        "maknawi",
+        "gerak maknawi"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "seni_budaya_45",
+      "num": "15",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Pemain pertunjukan pantomim biasanya merias wajahnya menggunakan bedak berwarna ........................................",
+      "opsi": [],
+      "jawaban": [
+        "putih"
+      ],
+      "gambar": null,
+      "needs_review": false
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "id": "ipas",
+  "nama": "IPAS",
+  "lang": "id-ID",
+  "soal": [
+    {
+      "id": "ipas_1",
+      "num": "1",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Tubuh kita perlu makan makanan bergizi agar tetap sehat dan kuat.",
+      "opsi": [
+        "Benar",
+        "Salah"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_2",
+      "num": "2",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Pada zaman dahulu belum ada televisi maupun telepon genggam di rumah.",
+      "opsi": [
+        "Benar",
+        "Salah"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_3",
+      "num": "3",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Kita harus peduli dan menolong teman yang sedang mengalami kesulitan.",
+      "opsi": [
+        "Benar",
+        "Salah"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_4",
+      "num": "4",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Tumbuhan membutuhkan cahaya matahari untuk membuat makanannya sendiri.",
+      "opsi": [
+        "Benar",
+        "Salah"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_5",
+      "num": "5",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Semua energi di bumi hanya berasal dari aliran listrik.",
+      "opsi": [
+        "Benar",
+        "Salah"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "Energi juga berasal dari matahari, angin, air, makanan, dll."
+    },
+    {
+      "id": "ipas_6",
+      "num": "6",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Candi Borobudur dan keris termasuk benda peninggalan masa lalu.",
+      "opsi": [
+        "Benar",
+        "Salah"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_7",
+      "num": "7",
+      "bagian": "Benar / Salah",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Membeli barang sesuai keinginan meskipun tidak dibutuhkan adalah sikap hemat.",
+      "opsi": [
+        "Benar",
+        "Salah"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false,
+      "pembahasan": "Membeli barang sesuai kebutuhan baru disebut sikap hemat."
+    },
+    {
+      "id": "ipas_8",
+      "num": "1",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Hal utama yang membuat tubuh kita tetap sehat dan bertenaga adalah ....",
+      "opsi": [
+        "Bermain gim sepanjang hari",
+        "Makan makanan bergizi seimbang",
+        "Tidur larut malam",
+        "Makan makanan cepat saji setiap hari"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_9",
+      "num": "2",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Contoh benda peninggalan sejarah masa lalu di Indonesia adalah ....",
+      "opsi": [
+        "Gedung pencakar langit",
+        "Candi",
+        "Kereta cepat",
+        "Televisi berwarna"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_10",
+      "num": "3",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Hewan di bawah ini yang mengalami metamorfosis dalam siklus hidupnya adalah ....",
+      "opsi": [
+        "Kucing",
+        "Katak",
+        "Ayam",
+        "Sapi"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_11",
+      "num": "4",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Energi panas dan cahaya terbesar yang berasal dari matahari disebut ....",
+      "opsi": [
+        "Energi surya (panas)",
+        "Energi listrik",
+        "Energi bunyi",
+        "Energi kimia"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_12",
+      "num": "5",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Kita harus berbelanja sesuai dengan kebutuhan agar ....",
+      "opsi": [
+        "Barang di rumah menumpuk",
+        "Hidup lebih hemat",
+        "Uang saku cepat habis",
+        "Dipuji oleh teman"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_13",
+      "num": "6",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Alat pernapasan utama pada manusia yang berfungsi menghirup oksigen adalah ....",
+      "opsi": [
+        "Jantung dan lambung",
+        "Hidung dan paru-paru",
+        "Ginjal dan hati",
+        "Usus dan tenggorokan"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_14",
+      "num": "7",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Bagian tubuh manusia secara umum terdiri dari ....",
+      "opsi": [
+        "Kepala, badan, dan anggota gerak",
+        "Daun, batang, dan akar",
+        "Kepala, sayap, dan ekor",
+        "Insang, sirip, dan sisik"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_15",
+      "num": "8",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Proses pembuatan makanan pada tumbuhan hijau dengan bantuan cahaya matahari disebut ....",
+      "opsi": [
+        "Adaptasi",
+        "Metamorfosis",
+        "Fotosintesis",
+        "Respirasi"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_16",
+      "num": "9",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Contoh sumber energi yang dapat diperbarui (terbarukan) adalah ....",
+      "opsi": [
+        "Batu bara",
+        "Minyak bumi",
+        "Cahaya matahari dan angin",
+        "Gas alam"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_17",
+      "num": "10",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Jika melihat teman terjatuh saat bermain di halaman sekolah, sikap peduli yang harus dilakukan adalah ....",
+      "opsi": [
+        "Menertawakannya bersama teman lain",
+        "Membiarkannya bangun sendiri",
+        "Segera menolong dan mengobatinya",
+        "Melaporkannya agar dimarahi guru"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_18",
+      "num": "1",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Hal-hal yang membuat tubuh kita tetap sehat dan bugar adalah .... (Pilih 2)",
+      "opsi": [
+        "Makan sayur dan buah",
+        "Tidur hingga larut malam",
+        "Tidur cukup dan olahraga teratur",
+        "Jarang minum air putih"
+      ],
+      "jawaban": [
+        0,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_19",
+      "num": "2",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Benda-benda di bawah ini yang termasuk peninggalan masa lalu adalah .... (Pilih 2)",
+      "opsi": [
+        "Candi Borobudur",
+        "Komputer jinjing",
+        "Keris dan rumah adat",
+        "Mobil listrik"
+      ],
+      "jawaban": [
+        0,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_20",
+      "num": "3",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Agar dapat tumbuh subur dan sehat, tumbuhan memerlukan .... (Pilih 2)",
+      "opsi": [
+        "Tanah dan air",
+        "Cahaya matahari",
+        "Plastik dan kaca",
+        "Asap kendaraan"
+      ],
+      "jawaban": [
+        0,
+        1
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_21",
+      "num": "4",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Sumber energi di bawah ini yang termasuk energi terbarukan adalah .... (Pilih 2)",
+      "opsi": [
+        "Batu bara",
+        "Tenaga surya (matahari)",
+        "Tenaga angin",
+        "Minyak bumi"
+      ],
+      "jawaban": [
+        1,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_22",
+      "num": "5",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Sikap yang menunjukkan rasa peduli terhadap sesama adalah .... (Pilih 2)",
+      "opsi": [
+        "Menolong teman yang kesulitan",
+        "Mengejek teman yang salah menjawab",
+        "Meminjamkan alat tulis kepada teman",
+        "Merebut mainan adik"
+      ],
+      "jawaban": [
+        0,
+        2
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_23",
+      "num": "matching",
+      "bagian": "Menjodohkan",
+      "tipe": "menjodohkan",
+      "bacaan": null,
+      "soal": "Pasangkan pernyataan di sebelah kiri dengan jawaban di sebelah kanan!",
+      "opsi": {
+        "kiri": [
+          {
+            "teks": "Jantung",
+            "gambar": null
+          },
+          {
+            "teks": "Candi Borobudur",
+            "gambar": null
+          },
+          {
+            "teks": "Kupu-kupu",
+            "gambar": null
+          },
+          {
+            "teks": "Sumber energi utama",
+            "gambar": null
+          },
+          {
+            "teks": "Belanja bijak",
+            "gambar": null
+          },
+          {
+            "teks": "Paru-paru",
+            "gambar": null
+          },
+          {
+            "teks": "Energi angin",
+            "gambar": null
+          }
+        ],
+        "kanan": [
+          "Energi matahari",
+          "Peninggalan sejarah",
+          "Alat peredaran darah",
+          "Hewan yang mengalami metamorfosis",
+          "Membeli sesuai kebutuhan",
+          "Menggerakkan kincir angin",
+          "Alat pernapasan manusia"
+        ]
+      },
+      "jawaban": [
+        2,
+        1,
+        3,
+        0,
+        4,
+        6,
+        5
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_24",
+      "num": "1",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Alat utama pada tubuh manusia yang digunakan untuk bernapas adalah ....................................................",
+      "opsi": [],
+      "jawaban": [
+        "hidung",
+        "paru-paru",
+        "hidung dan paru-paru"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_25",
+      "num": "2",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Bagian tubuh kita secara garis besar terdiri dari kepala, badan, dan ....................................................",
+      "opsi": [],
+      "jawaban": [
+        "anggota gerak",
+        "tangan dan kaki"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_26",
+      "num": "3",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Energi yang berasal dari hembusan angin dan dapat memutar kincir adalah energi ....................................................",
+      "opsi": [],
+      "jawaban": [
+        "angin",
+        "gerak"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_27",
+      "num": "4",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Contoh cara hidup hemat energi di rumah adalah mematikan .................................................... jika tidak dipakai.",
+      "opsi": [],
+      "jawaban": [
+        "lampu",
+        "televisi",
+        "tv",
+        "kipas angin",
+        "alat listrik"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_28",
+      "num": "5",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Tumbuhan dapat berkembang biak secara alami maupun buatan, misalnya melalui ....................................................",
+      "opsi": [],
+      "jawaban": [
+        "biji",
+        "tunas",
+        "stek"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "ipas_29",
+      "num": "6",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Benda bersejarah peninggalan kerajaan zaman dahulu yang terbuat dari batu disebut ....................................................",
+      "opsi": [],
+      "jawaban": [
+        "candi",
+        "prasasti",
+        "arca"
+      ],
+      "gambar": null,
+      "needs_review": false
+    }
+  ]
+}

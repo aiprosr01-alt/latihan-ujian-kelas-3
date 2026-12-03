@@ -1,0 +1,810 @@
+{
+  "id": "pkn",
+  "nama": "PKN / Pancasila",
+  "lang": "id-ID",
+  "soal": [
+    {
+      "id": "pkn_1",
+      "num": "1",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Keanu di jalan bertemu dengan teman barunya yang bernama Tian. Sikap Keanu sebaiknya adalah . . . .",
+      "opsi": [
+        "menjauhi",
+        "menyapa",
+        "mengganggu",
+        "pura-pura tidak tahu"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_2",
+      "num": "2",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Rio mempunyai banyak teman di kelasnya. Terdapat banyak keragaman identitas, di antaranya budaya, suku bangsa, agama, maupun bahasa. Meskipun memiliki perbedaan identitas, mereka tetap kompak, saling menghargai dan tolong-menolong apabila ada yang mengalami kesulitan. Berdasarkan cerita tersebut, sikap apa yang harus Rio lakukan agar keragaman budaya yang dimiliki teman-teman tidak punah . . . .",
+      "opsi": [
+        "Keragaman harus dijaga sendiri-sendiri dan dilestarikan.",
+        "Saling menghargai budaya dan melestarikannya.",
+        "Saling menunjukkan kehebatan budaya masing-masing.",
+        "Ikut mempelajari budayanya dan membandingkan dengan budayanya."
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_3",
+      "num": "3",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Rumah Ale berdekatan dengan rumah Pak RT dan Pak Anan. Setiap hari Minggu, Ayah Ale mengikuti kegiatan kerja bakti bersama dengan tetangga rumahnya. Ini artinya, rumah Ale bagian dari satu . . . .",
+      "opsi": [
+        "rukun warga",
+        "rukun tetangga",
+        "kecamatan",
+        "kabupaten"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_4",
+      "num": "4",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Pada hari Minggu Agus ingin belajar kelompok ke rumah Ozan, tetapi tidak tahu alamat rumahnya. Oleh karena itu, saat berangkat, Agus diantar oleh orang tuanya. Selesai belajar kelompok ternyata, orang tua Agus tidak dapat menjemput karena sedang ada tamu. Orang tua Agus berpesan agar nanti pulang sendiri. Maka sikap Agus sebaiknya . . . .",
+      "opsi": [
+        "tetap pulang sendiri tanpa tujuan yang jelas",
+        "memaksa Hasan untuk mengantarnya pulang",
+        "tidak mau pulang sendiri dan menunggu sampai dijemput",
+        "bertanya kepada orang tua Hasan terkait alamat rumahnya"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_5",
+      "num": "5",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Berikut ini yang termasuk identitas diri yaitu .",
+      "opsi": [
+        "harta",
+        "kondisi rumah",
+        "jumlah keluarga",
+        "jumlah mainan"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_6",
+      "num": "6",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Kita perlu mengetahui identitas teman sekelas agar . . . .",
+      "opsi": [
+        "kenal dan akrab",
+        "mudah bertengkar",
+        "saling mencemooh",
+        "saling ejek"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_7",
+      "num": "7",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Hans bersuku Batak, sedangkan Arya bersuku Dayak. Bahasa yang seharusnya digunakan Hans untuk berkenalan dengan Arya yaitu . . . .",
+      "opsi": [
+        "Batak",
+        "Dayak",
+        "Indonesia",
+        "Melayu"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_8",
+      "num": "8",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Raffa memiliki teman dengan banyak perbedaan identitas di kelas. Sikap yang harus ditunjukkan Raffa yaitu . . . .",
+      "opsi": [
+        "merasa identitas diri paling baik",
+        "mencemooh yang berbeda identitasnya",
+        "mengasihi semua teman di kelas",
+        "pura-pura tidak mengenal"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_9",
+      "num": "9",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sikap Abed ketika tersesat sebaiknya adalah . . . .",
+      "opsi": [
+        "teriak-teriak minta tolong agar dibantu",
+        "meminta orang tak dikenal untuk mengantar",
+        "menunggu di tempat semula sampai ada yang menjemput",
+        "bertanya dengan sopan kepada orang lain arah alamat yang dituju"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_10",
+      "num": "10",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Di suatu desa terdapat 12 Kepala Keluarga (KK) yang tinggalnya berdekatan. Kumpulan dari beberapa Kepala Keluarga (KK) tersebut membentuk . . . .",
+      "opsi": [
+        "RT",
+        "RW",
+        "Desa",
+        "Kecamatan"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_11",
+      "num": "11",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Ivan dan Beni memiliki perbedaan suku dan kebiasaan. Walaupun begitu, mereka tetap bermain bersama. Hal ini menunjukkan bahwa Ivan dan Beni . . . .",
+      "opsi": [
+        "tidak saling menghargai",
+        "hanya berteman saat bermain",
+        "saling menghormati perbedaan",
+        "menganggap perbedaan adalah masalah"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_12",
+      "num": "12",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Tempat tinggal kita berada di sebuah provinsi. Provinsi dikepalai oleh seorang . . . .",
+      "opsi": [
+        "camat",
+        "gubernur",
+        "bupati",
+        "lurah"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_13",
+      "num": "13",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Jalan-jalan di kotaku bersih dan tidak ada sampah. Namun, suatu hari Budi melihat sampah berserakan di depan rumah tetangganya. Apa yang sebaiknya Budi lakukan?",
+      "opsi": [
+        "Pura-pura tidak melihat.",
+        "Memarahi tetangganya.",
+        "Membuang sampah itu ke tempat lain.",
+        "Menegur tetangganya dengan sopan atau mengambil sampah itu."
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_14",
+      "num": "14",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Rio dan keluarganya akan pindah ke sebuah rumah baru. Sikap yang harus mereka tunjukkan kepada tetangga baru adalah . . . .",
+      "opsi": [
+        "menutup diri dan tidak berinteraksi",
+        "menyapa tetangga dan memperkenalkan diri",
+        "membuat pesta besar tanpa mengundang tetangga",
+        "menunggu tetangga yang datang terlebih dahulu"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_15",
+      "num": "15",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Setiap anggota keluarga memiliki peran masing-masing. Peran ayah dan ibu yang paling tepat adalah . . . .",
+      "opsi": [
+        "Ayah mencari nafkah, Ibu hanya mengurus rumah.",
+        "Ayah dan Ibu bekerja sama mencari nafkah dan mengurus rumah.",
+        "Ayah hanya mengurus rumah, Ibu mencari nafkah.",
+        "Ayah dan Ibu hanya bermain dan bersantai."
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_16",
+      "num": "16",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Semboyan bangsa Indonesia yang artinya berbeda-beda tetapi tetap satu jua adalah . . . .",
+      "opsi": [
+        "Garuda Pancasila",
+        "Bhinneka Tunggal Ika",
+        "Tut Wuri Handayani",
+        "Merdeka atau Mati"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_17",
+      "num": "17",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Berikut ini yang termasuk perbedaan di Indonesia, kecuali . . . .",
+      "opsi": [
+        "suku bangsa",
+        "agama",
+        "bendera negara",
+        "bahasa daerah"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_18",
+      "num": "18",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Bahasa yang digunakan untuk berbicara dengan teman yang berbeda suku adalah . .",
+      "opsi": [
+        "Bahasa Jawa",
+        "Bahasa Sunda",
+        "Bahasa Indonesia",
+        "Bahasa Inggris"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_19",
+      "num": "19",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Suku Asmat dan Suku Dani berasal dari Pulau . . . .",
+      "opsi": [
+        "Jawa",
+        "Sumatera",
+        "Kalimantan",
+        "Papua"
+      ],
+      "jawaban": 3,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_20",
+      "num": "20",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Suku Rote dan Suku Flores berasal dari . . .",
+      "opsi": [
+        "Nusa Tenggara Timur",
+        "Jawa Barat",
+        "Sumatera Utara",
+        "Papua"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_21",
+      "num": "21",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Yang termasuk identitas diri adalah . . . .",
+      "opsi": [
+        "nama lengkap",
+        "jumlah mainan",
+        "harta orang tua",
+        "warna sepeda"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_22",
+      "num": "22",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Kita perlu mengetahui identitas teman agar . . . .",
+      "opsi": [
+        "mudah mengejek",
+        "kenal dan akrab",
+        "mudah bertengkar",
+        "saling membenci"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_23",
+      "num": "23",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Contoh sikap menghargai perbedaan adalah . . . .",
+      "opsi": [
+        "mengejek teman yang berbeda suku",
+        "memilih teman yang sama sukunya saja",
+        "mau berteman dengan siapa saja",
+        "merasa budayanya paling hebat"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_24",
+      "num": "24",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Dina beragama Islam, sedangkan Sinta beragama Kristen. Sikap Dina yang benar adalah . . . .",
+      "opsi": [
+        "tidak mau berteman dengan Sinta",
+        "menghormati agama Sinta",
+        "mengejek cara beribadah Sinta",
+        "memaksa Sinta pindah agama"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_25",
+      "num": "25",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Tari Saman berasal dari daerah . . . .",
+      "opsi": [
+        "Bali",
+        "Aceh",
+        "Jawa Barat",
+        "Papua"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_26",
+      "num": "26",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Makanan khas Rendang berasal dari suku . . . .",
+      "opsi": [
+        "Minangkabau",
+        "Batak",
+        "Betawi",
+        "Dayak"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_27",
+      "num": "27",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Rumah Gadang adalah rumah adat dari .",
+      "opsi": [
+        "Jawa",
+        "Sumatera Barat",
+        "Bali",
+        "Papua"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_28",
+      "num": "28",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Budi melihat temannya diejek karena logat bahasanya berbeda. Sikap Budi sebaiknya . . . .",
+      "opsi": [
+        "ikut mengejek",
+        "membela temannya dan menasihati yang mengejek",
+        "pura-pura tidak melihat",
+        "ikut tertawa"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_29",
+      "num": "29",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Manfaat dari perbedaan adalah . . . .",
+      "opsi": [
+        "kita jadi sering bertengkar",
+        "kita bisa belajar banyak budaya baru",
+        "kita jadi tidak punya teman",
+        "hidup jadi tidak rukun"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_30",
+      "num": "30",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Walaupun berbeda suku dan agama, kita harus tetap . . . .",
+      "opsi": [
+        "bermusuhan",
+        "bersaudara dan rukun",
+        "saling membenci",
+        "saling menjauhi"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_31",
+      "num": "31",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Di bawah ini suku yang berasal dari Papua adalah . . . .",
+      "opsi": [
+        "Asmat",
+        "Dani",
+        "Sunda",
+        "Jawa"
+      ],
+      "jawaban": [
+        0,
+        1
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_32",
+      "num": "32",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Suku yang berasal dari Nusa Tenggara Timur adalah . . . .",
+      "opsi": [
+        "Rote",
+        "Flores",
+        "Asmat",
+        "Kulawi"
+      ],
+      "jawaban": [
+        0,
+        1
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_33",
+      "num": "33",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Di bawah ini yang termasuk hak anak di rumah adalah . . . .",
+      "opsi": [
+        "mendapatkan makanan dan minuman",
+        "mendapatkan perlindungan dan keamanan",
+        "menggunakan fasilitas sekolah",
+        "bertanya pada guru"
+      ],
+      "jawaban": [
+        0,
+        1
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_34",
+      "num": "34",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Kewajiban anak di sekolah adalah . . . .",
+      "opsi": [
+        "menaati peraturan dan tata tertib sekolah",
+        "menjaga nama baik sekolah",
+        "membantu Ibu di rumah",
+        "membantu menjaga adik di rumah"
+      ],
+      "jawaban": [
+        0,
+        1
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_35",
+      "num": "35",
+      "bagian": "pg_kompleks",
+      "tipe": "pg_kompleks",
+      "bacaan": null,
+      "soal": "Di bawah ini yang merupakan kewajiban anak di rumah adalah . . . .",
+      "opsi": [
+        "mendapatkan kesejahteraan hidup",
+        "mendapatkan perawatan dari orang tua",
+        "membersihkan rumah",
+        "melaksanakan aturan keluarga"
+      ],
+      "jawaban": [
+        2,
+        3
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_36",
+      "num": "matching",
+      "bagian": "Menjodohkan",
+      "tipe": "menjodohkan",
+      "bacaan": null,
+      "soal": "Pasangkan pernyataan di sebelah kiri dengan jawaban di sebelah kanan!",
+      "opsi": {
+        "kiri": [
+          {
+            "teks": "Menjalankan aturan harus dilakukan dengan . . . .",
+            "gambar": null
+          },
+          {
+            "teks": "Sesuatu yang harus diterima oleh seseorang disebut . . . .",
+            "gambar": null
+          },
+          {
+            "teks": "Sesuatu yang harus dilakukan sesuai dengan ketentuan disebut . . . .",
+            "gambar": null
+          },
+          {
+            "teks": "Hak yang didapat setelah lahir adalah hak . . . .",
+            "gambar": null
+          },
+          {
+            "teks": "Hal yang diterima seseorang jika tidak melaksanakan kewajiban adalah . . . .",
+            "gambar": null
+          }
+        ],
+        "kanan": [
+          "Hak",
+          "Azasi",
+          "Kewajiban",
+          "Sanksi",
+          "Ikhlas"
+        ]
+      },
+      "jawaban": [
+        4,
+        0,
+        2,
+        1,
+        3
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_37",
+      "num": "41",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Hak dan kewajiban harus dilaksanakan secara . . . .",
+      "opsi": [],
+      "jawaban": [
+        "seimbang"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_38",
+      "num": "42",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Akibat jika ada orang yang melanggar aturan maka orang tersebut akan mendapatkan . . . .",
+      "opsi": [],
+      "jawaban": [
+        "sanksi",
+        "hukuman"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_39",
+      "num": "43",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Sesama warga sekolah harus saling . . . .",
+      "opsi": [],
+      "jawaban": [
+        "menghormati",
+        "menghargai"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_40",
+      "num": "44",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Membantu ibu di rumah merupakan bentuk . . . di rumah.",
+      "opsi": [],
+      "jawaban": [
+        "kewajiban"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_41",
+      "num": "45",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Mendapatkan kasih sayang guru merupakan . . . di sekolah.",
+      "opsi": [],
+      "jawaban": [
+        "hak"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_42",
+      "num": "46",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Berbeda-beda tetapi tetap satu jua disebut . . . .",
+      "opsi": [],
+      "jawaban": [
+        "bhinneka tunggal ika"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_43",
+      "num": "47",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Bahasa persatuan bangsa Indonesia adalah . . . .",
+      "opsi": [],
+      "jawaban": [
+        "bahasa indonesia",
+        "indonesia"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_44",
+      "num": "48",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Suku Jawa, Suku Sunda, dan Suku Betawi berasal dari Pulau . . . .",
+      "opsi": [],
+      "jawaban": [
+        "jawa"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_45",
+      "num": "49",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Kita tidak boleh . . . teman yang berbeda agama.",
+      "opsi": [],
+      "jawaban": [
+        "mengejek",
+        "mencemooh",
+        "menghina"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pkn_46",
+      "num": "50",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Walaupun berbeda, kita tetap satu . . . Indonesia.",
+      "opsi": [],
+      "jawaban": [
+        "bangsa"
+      ],
+      "gambar": null,
+      "needs_review": false
+    }
+  ]
+}

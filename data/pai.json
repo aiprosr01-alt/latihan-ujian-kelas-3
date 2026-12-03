@@ -1,0 +1,811 @@
+{
+  "id": "pai",
+  "nama": "PAI",
+  "lang": "id-ID",
+  "soal": [
+    {
+      "id": "pai_1",
+      "num": "1",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Surah Al-‘Alaq adalah wahyu pertama yang diturunkan oleh Allah Swt. kepada Nabi Muhammad saw. di ....",
+      "opsi": [
+        "Gua Tsur",
+        "Gua Hira",
+        "Bukit Shafa",
+        "Padang Arafah"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_2",
+      "num": "2",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Arti dari kata \"Iqra'\" yang terdapat pada ayat pertama Surah Al-‘Alaq adalah ....",
+      "opsi": [
+        "Tulislah",
+        "Dengarkanlah",
+        "Bacalah",
+        "Hafalkanlah"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_3",
+      "num": "3",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Surah Al-‘Alaq terdiri atas 19 ayat dan tergolong dalam surah Makkiyah karena diturunkan di kota",
+      "opsi": [
+        "Madinah",
+        "Makkah",
+        "Thaif",
+        "Syam"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_4",
+      "num": "4",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Lanjutan dari bunyi ayat \"Khalaqal-insāna min ....\" adalah ....",
+      "opsi": [
+        "‘alaq",
+        "Qalam",
+        "rabbi",
+        "insān"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_5",
+      "num": "5",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Hukum bacaan Qalqalah artinya memantul. Di bawah ini yang termasuk huruf Qalqalah adalah ....",
+      "opsi": [
+        "ب ، ج ، د ، ط ، ق",
+        "ا ، و ، ي ، ن ، م",
+        "س ، ش ، ص ، ض ، ط",
+        "ل ، ر ، ع ، غ ، ف"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_6",
+      "num": "6",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sifat-sifat yang pasti dimiliki oleh Allah Swt. sesuai dengan keagungan-Nya disebut sifat ....",
+      "opsi": [
+        "Mustahil",
+        "Jaiz",
+        "Wajib",
+        "Sunah"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_7",
+      "num": "7",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sifat wajib bagi Allah Swt. berjumlah ....",
+      "opsi": [
+        "10",
+        "20",
+        "25",
+        "99"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_8",
+      "num": "8",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Allah Swt. memiliki sifat Wujud yang artinya ....",
+      "opsi": [
+        "Ada",
+        "Terdahulu",
+        "Kekal",
+        "Berdiri sendiri"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_9",
+      "num": "9",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sifat mustahil bagi Allah Swt. yang artinya \"mati\" adalah ....",
+      "opsi": [
+        "‘Adam",
+        "Fana",
+        "Mautun",
+        "‘Ajzun"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_10",
+      "num": "10",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Asmaulhusna Al-Wahhab memiliki arti bahwa Allah Maha ....",
+      "opsi": [
+        "Besar",
+        "Pemberi Karunia",
+        "Pengasih",
+        "Mengetahui"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_11",
+      "num": "11",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Cara meneladani Asmaulhusna Al-Kabir (Allah Maha Besar) dalam kehidupan sehari-hari adalah ....",
+      "opsi": [
+        "Bersikap sombong atas kepandaian yang dimiliki",
+        "Merendahkan teman yang kurang mampu",
+        "Selalu rendah hati dan tidak menyombongkan diri",
+        "Memamerkan mainan baru kepada semua teman"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_12",
+      "num": "12",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Ridha Allah Swt. tergantung kepada ridha ....",
+      "opsi": [
+        "Teman sebaya",
+        "Orang tua",
+        "Tetangga",
+        "Saudara"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_13",
+      "num": "13",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Ketika orang tua sedang memberikan nasihat kepada kita, sikap yang harus kita lakukan adalah ....",
+      "opsi": [
+        "Memotong pembicaraannya",
+        "Mendengarkan dengan penuh perhatian dan mematuhinya",
+        "Pergi meninggalkan mereka begitu saja",
+        "Bermain gawai sambil mendengarkan"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_14",
+      "num": "14",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Guru adalah orang tua kita di sekolah. Contoh perilaku menghormati guru adalah ....",
+      "opsi": [
+        "Berbicara dengan nada tinggi di depan guru",
+        "Mengucapkan salam dan menyapa saat bertemu guru",
+        "Membuat keributan saat guru sedang menjelaskan",
+        "Mengabaikan tugas yang diberikan oleh guru"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_15",
+      "num": "15",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Menahan diri dari makan, minum, dan segala hal yang membatalkan sejak terbit fajar hingga terbenam matahari disebut ....",
+      "opsi": [
+        "Zakat",
+        "Haji",
+        "Puasa",
+        "Sedekah"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_16",
+      "num": "16",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Hukum melaksanakan puasa di bulan Ramadan bagi umat Islam yang sudah memenuhi syarat adalah ....",
+      "opsi": [
+        "Sunah",
+        "Wajib",
+        "Makruh",
+        "Mubah"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_17",
+      "num": "17",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Berikut ini yang termasuk syarat sah puasa adalah ....",
+      "opsi": [
+        "Baligh",
+        "Berakal sehat",
+        "Suci dari haid dan nifas",
+        "Mampu melaksanakannya"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_18",
+      "num": "18",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Rukun puasa ada dua, yaitu membaca niat dan ....",
+      "opsi": [
+        "Makan sahur",
+        "Menyegerakan berbuka",
+        "Menahan diri dari segala yang membatalkan puasa",
+        "Tadarus Al-Qur’an"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_19",
+      "num": "19",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Hal di bawah ini yang dapat membatalkan puasa adalah ....",
+      "opsi": [
+        "Tidur di siang hari",
+        "Makan dan minum dengan sengaja",
+        "Berkumur saat berwudu",
+        "Menggosok gigi di pagi hari"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_20",
+      "num": "20",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Amalan sunah yang dianjurkan sebelum terbit fajar bagi orang yang akan berpuasa adalah ....",
+      "opsi": [
+        "Salat Tarawih",
+        "Makan sahur",
+        "Membayar zakat fitrah",
+        "Berbuka dengan yang manis"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_21",
+      "num": "21",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Nabi Muhammad saw. lahir di kota Makkah pada tahun Gajah, tepatnya pada tanggal ....",
+      "opsi": [
+        "12 Rabiulawal",
+        "17 Ramadan",
+        "10 Zulhijah",
+        "1 Muharam"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_22",
+      "num": "22",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Ayah dan ibu Nabi Muhammad saw. bernama ....",
+      "opsi": [
+        "Abu Thalib dan Aminah",
+        "Abdullah dan Aminah",
+        "Abdul Muthalib dan Halimah",
+        "Abdullah dan Khadijah"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_23",
+      "num": "23",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Setelah ibunya wafat pada usia 6 tahun, Nabi Muhammad saw. diasuh oleh kakeknya yang bernama ....",
+      "opsi": [
+        "Abu Thalib",
+        "Abdul Muthalib",
+        "Abu Lahab",
+        "Hamzah"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_24",
+      "num": "24",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Pada masa remaja, Nabi Muhammad saw. diajak pamannya berdagang ke negeri ....",
+      "opsi": [
+        "Mesir",
+        "Yaman",
+        "Syam",
+        "Irak"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_25",
+      "num": "25",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Karena kejujuran dan sifat dapat dipercaya yang dimiliki Nabi Muhammad saw. sejak muda, penduduk Makkah memberinya gelar ....",
+      "opsi": [
+        "Al-Faruq",
+        "Al-Amin",
+        "As-Siddiq",
+        "Dzunnurain"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_26",
+      "num": "26",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sifat wajib Allah Swt. yang berarti \"kekal\" adalah ....",
+      "opsi": [
+        "Qidam",
+        "Baqa",
+        "Wahdaniyah",
+        "Qudrah"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_27",
+      "num": "27",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sifat yang menggambarkan bahwa Allah Swt. Maha Kuasa adalah ....",
+      "opsi": [
+        "Iradah",
+        "Sama'",
+        "Qudrah",
+        "Hayat"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_28",
+      "num": "28",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sifat Allah Swt. tidak membutuhkan bantuan makhluk-Nya adalah ....",
+      "opsi": [
+        "Qiyamuhu binafsihi",
+        "Hayat",
+        "Sama'",
+        "Basar"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_29",
+      "num": "29",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sifat Allah Swt. yang artinya berbeda dengan makhluk-Nya adalah ....",
+      "opsi": [
+        "Qudrah",
+        "Mukhalafatu lilhawadisi",
+        "Hayat",
+        "Qidam"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_30",
+      "num": "30",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "No | Lafal Ayat\n1 | Alladzi 'allama bil qalam\n2 | 'Allamal insana ma lam ya'lam\n3 | Iqra wa rabbukal akram\n4 | Iqra bismi rabbikalladzi khalaq\n5 | Khalaqal insana min 'alaq",
+      "soal": "Perhatikan tabel di bawah ini! Urutan ayat yang benar dari Surah Al-‘Alaq ayat 1–5 adalah ....",
+      "opsi": [
+        "1 - 2 - 3 - 4 – 5",
+        "2 - 1 - 4 - 3 - 5",
+        "4 - 5 - 3 - 1 – 2",
+        "4 - 3 - 5 - 1 - 2"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_31",
+      "num": "31",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Kata \"Al-‘Alaq\" secara bahasa memiliki arti segumpal ....",
+      "opsi": [
+        "Daging",
+        "Tanah",
+        "Darah",
+        "Tulang"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_32",
+      "num": "32",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "No | Lafal | Jenis Qalqalah\n1 | وَالْعَادِيَاتِ | Kubra\n2 | الْفَلَقِ | Kubra\n3 | اِقْرَأْ | Sugra\n4 | لِيَطْغَى | Kubra\n5 | الْخَلْقِ | Sugra",
+      "soal": "Perhatikan tabel di bawah ini! Pasangan lafal dan jenis bacaan Qalqalah yang tepat ditunjukkan oleh nomor ....",
+      "opsi": [
+        "1 dan 2",
+        "2 dan 3",
+        "2 dan 5",
+        "3 dan 4"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_33",
+      "num": "33",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Berbakti kepada kedua orang tua berarti ....",
+      "opsi": [
+        "Patuh dan taat",
+        "Suka bermain sendiri",
+        "Bermain di rumah terus",
+        "Membantah perintahnya"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_34",
+      "num": "34",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Salah satu ciri anak yang berbakti kepada orang tua adalah ....",
+      "opsi": [
+        "Menjauh dari orang tua",
+        "Mendengarkan nasihatnya",
+        "Tidak mendengarkan perintahnya",
+        "Berbicara dengan nada kasar"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_35",
+      "num": "35",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": "No | Pernyataan Sikap\n1 | Mendengarkan nasihatnya\n2 | Bermain saat pelajaran berlangsung\n3 | Menyelesaikan tugas yang diberikan\n4 | Memperhatikan penjelasannya di kelas\n5 | Mencuci pakaiannya",
+      "soal": "Perhatikan pernyataan berikut! Ciri-ciri sikap berbakti kepada guru terdapat pada nomor ....",
+      "opsi": [
+        "1, 2, dan 4",
+        "1, 3, dan 4",
+        "2, 3, dan 5",
+        "3, 4, dan 5"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_36",
+      "num": "36",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sifat-sifat ketidaksempurnaan yang tidak mungkin ada pada Allah Swt. disebut sifat ....",
+      "opsi": [
+        "Wajib",
+        "Mustahil",
+        "Jaiz",
+        "Mubah"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_37",
+      "num": "37",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Siswa yang rajin belajar dan mematuhi nasihat guru akan ....",
+      "opsi": [
+        "Menjadi nakal",
+        "Dimarahi gurunya",
+        "Menjadi pandai",
+        "Tertinggal pelajaran"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_38",
+      "num": "38",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Manfaat atau akibat baik dari sikap menghormati orang lain adalah ....",
+      "opsi": [
+        "Dijauhi oleh teman",
+        "Sering mendapat masalah",
+        "Banyak yang membantu ketika susah",
+        "Tidak disukai tetangga"
+      ],
+      "jawaban": 2,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_39",
+      "num": "39",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Sifat wajib bagi Allah Swt. Qidam memiliki arti ....",
+      "opsi": [
+        "Baru",
+        "Terdahulu",
+        "Sama",
+        "Kekal"
+      ],
+      "jawaban": 1,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_40",
+      "num": "40",
+      "bagian": "pg",
+      "tipe": "pg",
+      "bacaan": null,
+      "soal": "Allah Swt. adalah Dzat yang berdiri sendiri. Oleh karena itu, Allah Swt. mustahil bersifat Ihtiyaju lighairihi yang artinya ....",
+      "opsi": [
+        "Membutuhkan bantuan makhluk-Nya",
+        "Maha Mendengar",
+        "Tidak membutuhkan bantuan makhluk-Nya",
+        "Maha Kuasa"
+      ],
+      "jawaban": 0,
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_41",
+      "num": "matching",
+      "bagian": "Menjodohkan",
+      "tipe": "menjodohkan",
+      "bacaan": null,
+      "soal": "Pasangkan pernyataan di sebelah kiri dengan jawaban di sebelah kanan!",
+      "opsi": {
+        "kiri": [
+          {
+            "teks": "Berbakti pada orang tua dan guru adalah sikap ....",
+            "gambar": null
+          },
+          {
+            "teks": "Patuh dan taat pada orang tua adalah kebaikan bernilai ....",
+            "gambar": null
+          },
+          {
+            "teks": "Manusia diciptakan Allah Swt. berbeda-beda, maka hormatilah ....",
+            "gambar": null
+          },
+          {
+            "teks": "Menghormati orang lain berarti telah menghormati ....",
+            "gambar": null
+          },
+          {
+            "teks": "Sifat wajib Allah Swt. Sami'an artinya ....",
+            "gambar": null
+          }
+        ],
+        "kanan": [
+          "Maha Mendengar",
+          "Maha Melihat",
+          "Ibadah",
+          "Terpuji",
+          "Diri sendiri",
+          "Perbedaan",
+          "Kesamaan"
+        ]
+      },
+      "jawaban": [
+        3,
+        2,
+        5,
+        4,
+        0
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_42",
+      "num": "1",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Malaikat yang menyampaikan wahyu Surah Al-‘Alaq kepada Nabi Muhammad saw. adalah Malaikat ........................................",
+      "opsi": [],
+      "jawaban": [
+        "jibril",
+        "malaikat jibril"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_43",
+      "num": "2",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Allah Swt. tidak membutuhkan bantuan makhluk lain karena memiliki sifat Qiyamuhu Binafsihi yang artinya ........................................",
+      "opsi": [],
+      "jawaban": [
+        "berdiri sendiri"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_44",
+      "num": "3",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Asmaulhusna Al-Kabir memiliki arti Allah Maha ........................................",
+      "opsi": [],
+      "jawaban": [
+        "besar"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_45",
+      "num": "4",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Membaca niat puasa Ramadan sebaiknya dilakukan pada waktu ........................................",
+      "opsi": [],
+      "jawaban": [
+        "malam hari",
+        "malam",
+        "sebelum terbit fajar"
+      ],
+      "gambar": null,
+      "needs_review": false
+    },
+    {
+      "id": "pai_46",
+      "num": "5",
+      "bagian": "isian",
+      "tipe": "isian",
+      "bacaan": null,
+      "soal": "Pekerjaan yang dilakukan Nabi Muhammad saw. saat masih kecil untuk membantu pamannya adalah menggembalakan ........................................",
+      "opsi": [],
+      "jawaban": [
+        "kambing",
+        "domba"
+      ],
+      "gambar": null,
+      "needs_review": false
+    }
+  ]
+}
