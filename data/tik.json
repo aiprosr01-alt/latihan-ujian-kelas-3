@@ -19,7 +19,8 @@
       "jawaban": 1,
       "gambar": "assets/tik/img_01.png",
       "needs_review": false,
-      "audio": "assets/audio/tik/tik_1.mp3"
+      "audio": "assets/audio/tik/tik_1.mp3",
+      "bacaan_audio": "assets/audio/_stories/tik_75fbf715a3.mp3"
     },
     {
       "id": "tik_2",
@@ -37,7 +38,8 @@
       "jawaban": 0,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/tik/tik_2.mp3"
+      "audio": "assets/audio/tik/tik_2.mp3",
+      "bacaan_audio": "assets/audio/_stories/tik_75fbf715a3.mp3"
     },
     {
       "id": "tik_3",
@@ -55,7 +57,8 @@
       "jawaban": 2,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/tik/tik_3.mp3"
+      "audio": "assets/audio/tik/tik_3.mp3",
+      "bacaan_audio": "assets/audio/_stories/tik_75fbf715a3.mp3"
     },
     {
       "id": "tik_4",
@@ -581,6 +584,81 @@
       "gambar": null,
       "needs_review": false,
       "audio": "assets/audio/tik/tik_31.mp3"
+    },
+    {
+      "id": "tik_u1",
+      "num": "U1",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkan 3 contoh perangkat keras (hardware) komputer beserta kegunaannya masing-masing!",
+      "opsi": [],
+      "jawaban": [
+        "Monitor (menampilkan gambar/tulisan), Keyboard (mengetik huruf/angka), Mouse (menggerakkan kursor), Printer (mencetak ke kertas)."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/tik/tik_u1.mp3"
+    },
+    {
+      "id": "tik_u2",
+      "num": "U2",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Jelaskan perbedaan fungsi tombol Backspace dan tombol Spacebar pada keyboard!",
+      "opsi": [],
+      "jawaban": [
+        "Backspace menghapus huruf/karakter di sebelah kiri kursor, sedangkan Spacebar memberi jarak (spasi) antarkata."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/tik/tik_u2.mp3"
+    },
+    {
+      "id": "tik_u3",
+      "num": "U3",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Tuliskan 3 aturan menjaga kesehatan dan keselamatan saat belajar di ruang komputer!",
+      "opsi": [],
+      "jawaban": [
+        "Duduk dengan punggung tegak, menjaga jarak mata 45–60 cm dari layar, tidak membawa makanan/minuman, dan tidak menyentuh kabel listrik."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/tik/tik_u3.mp3"
+    },
+    {
+      "id": "tik_u4",
+      "num": "U4",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkan 2 program aplikasi komputer yang kamu ketahui beserta fungsinya!",
+      "opsi": [],
+      "jawaban": [
+        "Microsoft Word (mengetik dan mengolah dokumen) dan Microsoft Paint (menggambar dan mewarnai)."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/tik/tik_u4.mp3"
+    },
+    {
+      "id": "tik_u5",
+      "num": "U5",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Bagaimana urutan langkah yang benar untuk mematikan komputer setelah selesai digunakan?",
+      "opsi": [],
+      "jawaban": [
+        "Tutup semua program -> Klik menu Start -> Pilih Power -> Klik Shut down -> Tunggu layar mati lalu matikan monitor."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/tik/tik_u5.mp3"
     }
   ]
 }

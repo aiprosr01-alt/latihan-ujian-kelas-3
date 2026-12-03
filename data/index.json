@@ -3,73 +3,91 @@
     "id": "mtk",
     "nama": "Matematika",
     "lang": "id-ID",
-    "jumlah_soal": 46,
-    "total_parsed": 46,
-    "status": "audited"
+    "jumlah_soal": 53,
+    "total_parsed": 53,
+    "status": "audited",
+    "jumlah_kuis": 46,
+    "jumlah_uraian": 7
   },
   {
     "id": "b_indo",
     "nama": "Bahasa Indonesia",
     "lang": "id-ID",
-    "jumlah_soal": 51,
-    "total_parsed": 51,
-    "status": "audited"
+    "jumlah_soal": 61,
+    "total_parsed": 61,
+    "status": "audited",
+    "jumlah_kuis": 51,
+    "jumlah_uraian": 10
   },
   {
     "id": "ipas",
     "nama": "IPAS",
     "lang": "id-ID",
-    "jumlah_soal": 29,
-    "total_parsed": 29,
-    "status": "audited"
+    "jumlah_soal": 34,
+    "total_parsed": 34,
+    "status": "audited",
+    "jumlah_kuis": 29,
+    "jumlah_uraian": 5
   },
   {
     "id": "pkn",
     "nama": "PKN / Pancasila",
     "lang": "id-ID",
-    "jumlah_soal": 46,
-    "total_parsed": 46,
-    "status": "audited"
+    "jumlah_soal": 55,
+    "total_parsed": 55,
+    "status": "audited",
+    "jumlah_kuis": 46,
+    "jumlah_uraian": 9
   },
   {
     "id": "pai",
     "nama": "PAI",
     "lang": "id-ID",
-    "jumlah_soal": 46,
-    "total_parsed": 46,
-    "status": "audited"
+    "jumlah_soal": 55,
+    "total_parsed": 55,
+    "status": "audited",
+    "jumlah_kuis": 46,
+    "jumlah_uraian": 9
   },
   {
     "id": "seni_budaya",
     "nama": "Seni Budaya",
     "lang": "id-ID",
-    "jumlah_soal": 45,
-    "total_parsed": 45,
-    "status": "audited"
+    "jumlah_soal": 50,
+    "total_parsed": 50,
+    "status": "audited",
+    "jumlah_kuis": 45,
+    "jumlah_uraian": 5
   },
   {
     "id": "tik",
     "nama": "TIK / Informatika",
     "lang": "id-ID",
-    "jumlah_soal": 31,
-    "total_parsed": 31,
-    "status": "audited"
+    "jumlah_soal": 36,
+    "total_parsed": 36,
+    "status": "audited",
+    "jumlah_kuis": 31,
+    "jumlah_uraian": 5
   },
   {
     "id": "b_ing",
     "nama": "Bahasa Inggris",
     "lang": "en-US",
-    "jumlah_soal": 36,
-    "total_parsed": 36,
-    "status": "audited"
+    "jumlah_soal": 56,
+    "total_parsed": 56,
+    "status": "audited",
+    "jumlah_kuis": 36,
+    "jumlah_uraian": 20
   },
   {
     "id": "b_sunda",
     "nama": "Basa Sunda",
     "lang": "id-ID",
-    "jumlah_soal": 33,
-    "total_parsed": 33,
-    "status": "audited"
+    "jumlah_soal": 38,
+    "total_parsed": 38,
+    "status": "audited",
+    "jumlah_kuis": 33,
+    "jumlah_uraian": 5
   },
   {
     "id": "p_math",
@@ -77,22 +95,28 @@
     "lang": "en-US",
     "jumlah_soal": 45,
     "total_parsed": 45,
-    "status": "audited"
+    "status": "audited",
+    "jumlah_kuis": 45,
+    "jumlah_uraian": 0
   },
   {
     "id": "p_science",
     "nama": "Primary Science",
     "lang": "en-US",
-    "jumlah_soal": 26,
-    "total_parsed": 26,
-    "status": "audited"
+    "jumlah_soal": 40,
+    "total_parsed": 40,
+    "status": "audited",
+    "jumlah_kuis": 26,
+    "jumlah_uraian": 14
   },
   {
     "id": "p_english",
     "nama": "Primary English",
     "lang": "en-US",
-    "jumlah_soal": 30,
-    "total_parsed": 30,
-    "status": "audited"
+    "jumlah_soal": 39,
+    "total_parsed": 39,
+    "status": "audited",
+    "jumlah_kuis": 30,
+    "jumlah_uraian": 9
   }
 ]

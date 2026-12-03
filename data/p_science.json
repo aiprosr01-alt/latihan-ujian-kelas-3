@@ -16,7 +16,7 @@
         "Ring magnet",
         "Cylinder magnet"
       ],
-      "jawaban": 1,
+      "jawaban": 0,
       "gambar": "assets/p_science/img_01.png",
       "needs_review": false,
       "audio": "assets/audio/p_science/p_science_1.mp3"
@@ -34,7 +34,7 @@
         "Button magnet",
         "Horseshoe magnet"
       ],
-      "jawaban": 3,
+      "jawaban": 1,
       "gambar": "assets/p_science/img_02.png",
       "needs_review": false,
       "audio": "assets/audio/p_science/p_science_2.mp3"
@@ -235,6 +235,7 @@
       "jawaban": 1,
       "gambar": "assets/p_science/img_03.jpeg",
       "needs_review": false,
+      "pembahasan": "Wood logs came from trees, which were once alive (catatan: kunci lama tertulis C).",
       "audio": "assets/audio/p_science/p_science_13.mp3"
     },
     {
@@ -304,7 +305,7 @@
         "Leaf",
         "Flower"
       ],
-      "jawaban": 2,
+      "jawaban": 3,
       "gambar": "assets/p_science/img_04.jpeg",
       "needs_review": false,
       "audio": "assets/audio/p_science/p_science_17.mp3"
@@ -340,7 +341,7 @@
         "Doctors",
         "Dentists"
       ],
-      "jawaban": 1,
+      "jawaban": 2,
       "gambar": null,
       "needs_review": false,
       "audio": "assets/audio/p_science/p_science_19.mp3"
@@ -516,6 +517,216 @@
       "gambar": null,
       "needs_review": false,
       "audio": "assets/audio/p_science/p_science_26.mp3"
+    },
+    {
+      "id": "p_science_u1",
+      "num": "U1",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Write 3 examples each for: Living things, Things that have never lived, Things that were once alive!",
+      "opsi": [],
+      "jawaban": [
+        "Living things: Plant, Human, Animal | Never lived: Air, Rock, Plastic bag | Once alive: Fossil, Wool, Fried chicken"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/p_science/p_science_u1.mp3"
+    },
+    {
+      "id": "p_science_u2",
+      "num": "U2",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Write 3 things plants need to grow well!",
+      "opsi": [],
+      "jawaban": [
+        "Sunlight, Water, Air (and Soil/Nutrition)."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/p_science/p_science_u2.mp3"
+    },
+    {
+      "id": "p_science_u3",
+      "num": "U3",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "What is the part of the plant marked with 'X'?",
+      "opsi": [],
+      "jawaban": [
+        "Fruit."
+      ],
+      "gambar": "assets/p_science/img_05.png",
+      "needs_review": false,
+      "audio": "assets/audio/p_science/p_science_u3.mp3"
+    },
+    {
+      "id": "p_science_u4",
+      "num": "U4",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "What is the part of the plant marked with 'X'?",
+      "opsi": [],
+      "jawaban": [
+        "Flower."
+      ],
+      "gambar": "assets/p_science/img_11.jpeg",
+      "needs_review": false,
+      "audio": "assets/audio/p_science/p_science_u4.mp3"
+    },
+    {
+      "id": "p_science_u5",
+      "num": "U5",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "What is the part of the plant marked with 'X'?",
+      "opsi": [],
+      "jawaban": [
+        "Roots."
+      ],
+      "gambar": "assets/p_science/img_12.png",
+      "needs_review": false,
+      "audio": "assets/audio/p_science/p_science_u5.mp3"
+    },
+    {
+      "id": "p_science_u6",
+      "num": "U6",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Write 3 magnetic objects!",
+      "opsi": [],
+      "jawaban": [
+        "Iron nail, steel spoon, nickel coin (or metal bottle)."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/p_science/p_science_u6.mp3"
+    },
+    {
+      "id": "p_science_u7",
+      "num": "U7",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Classify as Solid (7) or Liquid (3): Pencil, Orange juice, Rock, Oil, Spoon, Bottle, Bag, Watermelon, Honey, Pillow",
+      "opsi": [],
+      "jawaban": [
+        "Solid: Pencil, Rock, Spoon, Bottle, Bag, Watermelon, Pillow | Liquid: Orange juice, Oil, Honey"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/p_science/p_science_u7.mp3"
+    },
+    {
+      "id": "p_science_u8",
+      "num": "U8",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Some marbles and water are poured into new containers. How will they look like?",
+      "opsi": [],
+      "jawaban": [
+        "Marbles stay at the bottom with fixed round shape | Water takes the shape of the new container."
+      ],
+      "gambar": "assets/p_science/img_13.png",
+      "needs_review": false,
+      "audio": "assets/audio/p_science/p_science_u8.mp3"
+    },
+    {
+      "id": "p_science_u9",
+      "num": "U9",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Four magnets attract each other. Label all unknown poles A, B, C, D, E, F!",
+      "opsi": [],
+      "jawaban": [
+        "A = N, B = S, C = N, D = S, E = N, F = S"
+      ],
+      "gambar": "assets/p_science/img_14.png",
+      "needs_review": false,
+      "audio": "assets/audio/p_science/p_science_u9.mp3"
+    },
+    {
+      "id": "p_science_u10",
+      "num": "U10",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "How will the magnets move when placed near each other (N-N and N-S)?",
+      "opsi": [],
+      "jawaban": [
+        "a) N meets N -> Repel (<--  -->)  |  b) N meets S -> Attract (-->  <--)"
+      ],
+      "gambar": "assets/p_science/img_15.png",
+      "needs_review": false,
+      "audio": "assets/audio/p_science/p_science_u10.mp3"
+    },
+    {
+      "id": "p_science_u11",
+      "num": "U11",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Write 2 examples of fossils!",
+      "opsi": [],
+      "jawaban": [
+        "Body fossil, Trace fossil."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/p_science/p_science_u11.mp3"
+    },
+    {
+      "id": "p_science_u12",
+      "num": "U12",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "What is a force?",
+      "opsi": [],
+      "jawaban": [
+        "Force is a push and a pull."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/p_science/p_science_u12.mp3"
+    },
+    {
+      "id": "p_science_u13",
+      "num": "U13",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Which direction do the pulling force arrows point in the tug-of-war game?",
+      "opsi": [],
+      "jawaban": [
+        "Arrows pointing in opposite directions (<-- for Team A, --> for Team B)."
+      ],
+      "gambar": "assets/p_science/img_16.png",
+      "needs_review": false,
+      "audio": "assets/audio/p_science/p_science_u13.mp3"
+    },
+    {
+      "id": "p_science_u14",
+      "num": "U14",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Label the 4 parts of this forcemeter!",
+      "opsi": [],
+      "jawaban": [
+        "1: Handle, 2: Spring, 3: Scale, 4: Hook"
+      ],
+      "gambar": "assets/p_science/img_17.png",
+      "needs_review": false,
+      "audio": "assets/audio/p_science/p_science_u14.mp3"
     }
   ]
 }

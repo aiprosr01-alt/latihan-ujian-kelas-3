@@ -851,6 +851,141 @@
       "gambar": null,
       "needs_review": false,
       "audio": "assets/audio/pkn/pkn_46.mp3"
+    },
+    {
+      "id": "pkn_u1",
+      "num": "U1",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Mengapa kita harus mendahulukan kewajiban daripada hak?",
+      "opsi": [],
+      "jawaban": [
+        "Karena jika ingin mendapatkan hak, kita harus melaksanakan kewajiban terlebih dahulu."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_u1.mp3"
+    },
+    {
+      "id": "pkn_u2",
+      "num": "U2",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkan tiga kewajiban anak di sekolah!",
+      "opsi": [],
+      "jawaban": [
+        "Belajar dengan tekun, mematuhi tata tertib sekolah, dan menghormati guru."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_u2.mp3"
+    },
+    {
+      "id": "pkn_u3",
+      "num": "U3",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Tuliskan contoh peraturan tata tertib yang ada di sekolah!",
+      "opsi": [],
+      "jawaban": [
+        "Datang ke sekolah tidak terlambat, memakai seragam sesuai jadwal, dan siap menerima pelajaran sebelum masuk kelas."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_u3.mp3"
+    },
+    {
+      "id": "pkn_u4",
+      "num": "U4",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkan tiga suku yang ada di Pulau Jawa!",
+      "opsi": [],
+      "jawaban": [
+        "Suku Jawa, Suku Sunda, dan Suku Betawi (atau Suku Madura)."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_u4.mp3"
+    },
+    {
+      "id": "pkn_u5",
+      "num": "U5",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Jika seorang siswa datang terlambat ke kelas dan membuang sampah sembarangan: a) Apakah melanggar aturan? b) Apa akibatnya?",
+      "opsi": [],
+      "jawaban": [
+        "a) Iya, keduanya pelanggaran aturan. b) Terlambat membuat ketinggalan pelajaran; membuang sampah sembarangan menimbulkan bau dan penyakit."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_u5.mp3"
+    },
+    {
+      "id": "pkn_u6",
+      "num": "U6",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkan 3 contoh perbedaan yang ada di Indonesia!",
+      "opsi": [],
+      "jawaban": [
+        "Suku bangsa, agama, budaya, bahasa daerah, dan kebiasaan."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_u6.mp3"
+    },
+    {
+      "id": "pkn_u7",
+      "num": "U7",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkan 6 agama yang diakui di Indonesia!",
+      "opsi": [],
+      "jawaban": [
+        "Islam, Kristen, Katolik, Hindu, Buddha, dan Konghucu."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_u7.mp3"
+    },
+    {
+      "id": "pkn_u8",
+      "num": "U8",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Bagaimana sikapmu jika mempunyai teman yang berbeda suku dan berbeda agama?",
+      "opsi": [],
+      "jawaban": [
+        "Saling menghargai, menghormati, mau berteman dengan siapa saja, tidak mengejek, dan saling tolong-menolong."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_u8.mp3"
+    },
+    {
+      "id": "pkn_u9",
+      "num": "U9",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Mengapa berbeda itu indah?",
+      "opsi": [],
+      "jawaban": [
+        "Karena kita bisa belajar banyak budaya dan bahasa baru, memiliki banyak teman, serta hidup menjadi rukun dan damai."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pkn/pkn_u9.mp3"
     }
   ]
 }

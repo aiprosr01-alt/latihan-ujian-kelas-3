@@ -852,6 +852,141 @@
       "gambar": null,
       "needs_review": false,
       "audio": "assets/audio/pai/pai_46.mp3"
+    },
+    {
+      "id": "pai_u1",
+      "num": "U1",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Tuliskan pesan pokok yang terkandung dalam Surah Al-‘Alaq ayat 1–5!",
+      "opsi": [],
+      "jawaban": [
+        "Perintah rajin membaca dan menuntut ilmu dengan menyebut nama Allah; manusia diciptakan dari segumpal darah dan Allah mengajarkan ilmu melalui pena."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_u1.mp3"
+    },
+    {
+      "id": "pai_u2",
+      "num": "U2",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkan 3 cara mensyukuri nikmat dan karunia pemberian Allah Swt. (Al-Wahhab)!",
+      "opsi": [],
+      "jawaban": [
+        "Mengucapkan hamdalah (Alhamdulillah), rajin beribadah kepada Allah Swt., dan berbagi rezeki/bersedekah kepada sesama."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_u2.mp3"
+    },
+    {
+      "id": "pai_u3",
+      "num": "U3",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Tuliskan 3 contoh perilaku berbakti kepada kedua orang tua di rumah!",
+      "opsi": [],
+      "jawaban": [
+        "Membantu pekerjaan orang tua, mendoakan kedua orang tua setiap selesai salat, dan berbicara dengan bahasa yang sopan."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_u3.mp3"
+    },
+    {
+      "id": "pai_u4",
+      "num": "U4",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkan 3 hikmah atau manfaat melaksanakan ibadah puasa bagi seorang muslim!",
+      "opsi": [],
+      "jawaban": [
+        "Melatih kesabaran dan pengendalian diri, menumbuhkan rasa empati terhadap fakir miskin, serta menyehatkan tubuh dan meningkatkan ketakwaan."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_u4.mp3"
+    },
+    {
+      "id": "pai_u5",
+      "num": "U5",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkan 3 sifat terpuji Nabi Muhammad saw. pada masa kanak-kanak dan remaja yang patut kita teladani!",
+      "opsi": [],
+      "jawaban": [
+        "Jujur dan dapat dipercaya (Al-Amin), pekerja keras dan mandiri, serta penyayang dan suka menolong sesama."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_u5.mp3"
+    },
+    {
+      "id": "pai_u6",
+      "num": "U6",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkan 2 macam hukum bacaan Qalqalah beserta pengertian singkatnya!",
+      "opsi": [],
+      "jawaban": [
+        "Qalqalah Sugra (pantulan kecil saat huruf qalqalah bersukun di tengah kata) dan Qalqalah Kubra (pantulan besar saat diwakafkan di akhir ayat)."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_u6.mp3"
+    },
+    {
+      "id": "pai_u7",
+      "num": "U7",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Mengapa Allah Swt. memiliki sifat mustahil Ta'addud (berbilang)? Jelaskan!",
+      "opsi": [],
+      "jawaban": [
+        "Karena Allah Swt. memiliki sifat wajib Wahdaniyah (Maha Esa), tunggal, tidak berbilang, dan tidak ada Tuhan selain Allah."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_u7.mp3"
+    },
+    {
+      "id": "pai_u8",
+      "num": "U8",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Pada usia berapa dan di manakah Nabi Muhammad saw. diangkat menjadi Rasul?",
+      "opsi": [],
+      "jawaban": [
+        "Sejak usia 40 tahun, saat menerima wahyu pertama (Surah Al-‘Alaq ayat 1–5) di Gua Hira."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_u8.mp3"
+    },
+    {
+      "id": "pai_u9",
+      "num": "U9",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Mengapa Allah Swt. memiliki sifat wajib Wujud?",
+      "opsi": [],
+      "jawaban": [
+        "Karena Allah Swt. benar-benar ada dan keberadaan-Nya dibuktikan dengan adanya alam semesta beserta seluruh isinya."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/pai/pai_u9.mp3"
     }
   ]
 }

@@ -573,6 +573,81 @@
       "gambar": null,
       "needs_review": false,
       "audio": "assets/audio/b_sunda/b_sunda_33.mp3"
+    },
+    {
+      "id": "b_sunda_u1",
+      "num": "U1",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Perhatikeun gambar kaulinan di handap! Sebutkeun lengkep syair kakawihan 'Oray-Orayan'!",
+      "opsi": [],
+      "jawaban": [
+        "Oray-orayan, luar-leor mapay sawah / Entong ka sawah, di sawah keur loba nu ngangon / Mending ge ka leuwi, di leuwi loba nu mandi / Saha nu mandi? Anu mandina pandori / Oray-orayan, oray naon? Oray bungka / Bungka naon? Bungka laut / Laut naon? Laut dipa / Dipa naon? Dipandeuri, ri, ri, ri, ri... (Kok!)"
+      ],
+      "gambar": "assets/b_sunda/img_04.png",
+      "needs_review": false,
+      "audio": "assets/audio/b_sunda/b_sunda_u1.mp3"
+    },
+    {
+      "id": "b_sunda_u2",
+      "num": "U2",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkeun 3 cara miara tutuwuhan sangkan subur jeung henteu paeh!",
+      "opsi": [],
+      "jawaban": [
+        "Nyebor (nyiram) unggal isuk jeung sore, mere pupuk sangkan subur, sarta meresihan jukut liar di sabudeureunana."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/b_sunda/b_sunda_u2.mp3"
+    },
+    {
+      "id": "b_sunda_u3",
+      "num": "U3",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkeun 3 conto kaulinan barudak Sunda anu hidep apal!",
+      "opsi": [],
+      "jawaban": [
+        "Oray-orayan, congklak, beklen, egrang, sondah, galah asin, gatrik."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/b_sunda/b_sunda_u3.mp3"
+    },
+    {
+      "id": "b_sunda_u4",
+      "num": "U4",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Robah kalimah ieu kana basa Sunda lemes: \"Bapa keur dahar sangu di dapur.\"",
+      "opsi": [],
+      "jawaban": [
+        "\"Pun bapa nuju tuang sangu di dapur.\""
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/b_sunda/b_sunda_u4.mp3"
+    },
+    {
+      "id": "b_sunda_u5",
+      "num": "U5",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Naon akibatna lamun urang sok nuar tatangkalan di leuweung sambarangan?",
+      "opsi": [],
+      "jawaban": [
+        "Leuweung jadi gundul sarta bisa ngabalukarkeun musibah caah (banjir) jeung longsor."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/b_sunda/b_sunda_u5.mp3"
     }
   ]
 }

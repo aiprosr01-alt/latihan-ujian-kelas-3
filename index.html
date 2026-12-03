@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>Latihan Ujian Kelas 3</title>
 
-  <!-- Minimal PWA untuk Android Chrome & iPad Safari -->
+  <!-- Minimal PWA + iPad Safari Home Screen (TANPA Service Worker untuk HTTP lokal) -->
   <link rel="manifest" href="manifest.json" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -168,6 +168,12 @@
       color: var(--warn-text);
     }
 
+    .nav-btn.active-toggle {
+      background: var(--primary-soft);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
     /* Thick Progress Bar in Quiz Topbar */
     .quiz-progress {
       flex: 1;
@@ -215,6 +221,14 @@
       justify-content: space-between;
       gap: 12px;
       margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .home-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
     }
 
     .home-title {
@@ -304,11 +318,25 @@
       padding: 20px;
     }
 
+    .mission-toolbar {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    .mission-section-title {
+      margin: 18px 0 0 0;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--muted);
+    }
+
     .mission-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
       gap: 12px;
-      margin-top: 16px;
+      margin-top: 12px;
     }
 
     .mission-btn {
@@ -353,6 +381,12 @@
       flex-shrink: 0;
     }
 
+    .q-tools {
+      display: flex;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
     .speak-btn {
       min-width: 60px;
       min-height: 60px;
@@ -382,7 +416,7 @@
 
     .q-text {
       margin: 0;
-      font-size: clamp(24px, 2.5vw, 28px);
+      font-size: clamp(24px, 2.4vw, 27px);
       font-weight: 800;
       line-height: 1.3;
       color: var(--text);
@@ -419,19 +453,32 @@
       white-space: nowrap;
     }
 
+    .scratch-btn {
+      min-height: 60px;
+      padding: 0 16px;
+      border-radius: 16px;
+      border: 2px solid var(--primary);
+      background: var(--card);
+      color: var(--primary);
+      font-size: 18px;
+      font-weight: 800;
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
     /* Image max 40% height */
     .q-img-wrap {
       display: flex;
       justify-content: center;
       align-items: center;
       gap: 12px;
-      max-height: 34dvh;
+      max-height: min(32dvh, 230px);
       min-height: 0;
       flex-shrink: 1;
     }
 
     .q-img-wrap img {
-      max-height: 34dvh;
+      max-height: min(32dvh, 230px);
       max-width: 100%;
       object-fit: contain;
       border-radius: 14px;
@@ -583,7 +630,7 @@
       border: 2px solid var(--border);
       background: var(--bg);
       color: var(--text);
-      font-size: 20px;
+      font-size: 22px;
       font-weight: 700;
       text-align: left;
       display: flex;
@@ -623,6 +670,8 @@
     .feedback-pill {
       flex: 1;
       min-height: 60px;
+      max-height: 22dvh;
+      overflow-y: auto;
       border-radius: 16px;
       padding: 10px 16px;
       font-size: 18px;
@@ -697,22 +746,51 @@
       animation: starPop 0.35s ease forwards;
     }
 
-    /* Baca Cerita Panel (Non-fullscreen compact dialog inside card area) */
-    .story-panel {
+    /* Floating Non-Fullscreen Panels (Cerita & Coretan) */
+    .story-panel, .scratch-panel {
       position: fixed;
       inset: auto 18px 18px 18px;
       max-width: 780px;
       margin: 0 auto;
-      max-height: 65dvh;
+      max-height: 68dvh;
       background: #FFFBEB;
       border: 3px solid var(--warn-border);
       border-radius: 22px;
-      padding: 20px;
+      padding: 18px;
       box-shadow: 0 14px 36px rgba(30, 41, 59, 0.22);
       z-index: 40;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
+    }
+
+    .scratch-panel {
+      background: #FFFFFF;
+      border-color: var(--primary);
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .panel-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    #scratch-canvas {
+      width: 100%;
+      height: 250px;
+      border: 2px dashed var(--border);
+      border-radius: 14px;
+      background: #FFFDF7;
+      touch-action: none;
+      cursor: crosshair;
+      display: block;
     }
 
     .story-body {
@@ -770,16 +848,16 @@
       flex-wrap: wrap;
     }
 
-    /* Responsive fine-tuning for smaller portrait tablet screens */
+    /* Responsive fine-tuning for smaller portrait screens so 0 scroll holds */
     @media (max-height: 760px) {
       .q-img-wrap, .q-img-wrap img { max-height: 26dvh; }
       .quiz-stage { padding: 12px 16px; gap: 8px; }
       .options-grid { gap: 12px; }
       .opt-btn { padding: 10px 14px; }
-      .match-card { padding: 6px 12px; }
+      .match-card { padding: 6px 12px; font-size: 20px; }
     }
 
-    /* Android HP & layar sempit/pendek: izinkan scroll halus agar soal panjang tidak terpotong */
+    /* Android HP & layar sempit/pendek */
     @media (max-width: 600px), (max-height: 680px) {
       .app.quiz-mode {
         height: auto;
@@ -797,7 +875,7 @@
       .opt-btn { font-size: 18px; padding: 10px 14px; }
       .match-card { font-size: 16px; padding: 8px 10px; }
       .nav-btn { padding: 0 12px; font-size: 16px; }
-      .story-btn { padding: 0 12px; font-size: 16px; }
+      .story-btn, .scratch-btn { padding: 0 12px; font-size: 16px; }
       .q-img-wrap, .q-img-wrap img { max-height: 28dvh; }
     }
   </style>
@@ -836,11 +914,12 @@
     ];
 
     function loadProgress() {
+      const defaults = { muted: false, shuffleOpts: false, stars: {}, wrong: {} };
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
-        if (raw) return JSON.parse(raw);
+        if (raw) return { ...defaults, ...JSON.parse(raw) };
       } catch (e) {}
-      return { muted: false, stars: {}, wrong: {} };
+      return defaults;
     }
 
     function saveProgress() {
@@ -854,8 +933,11 @@
       subjects: [],
       currentSubject: null,
       missions: [],
+      uraianMissions: [],
       currentMissionIdx: null,
+      isUraianSession: false,
       isRetryMode: false,
+      confirmReset: false,
       questions: [],
       qIdx: 0,
       attempt: 1,
@@ -867,13 +949,16 @@
       isianVal: "",
       // Matching state
       activeLeft: null,
-      lockedLefts: {}, // leftIdx -> rightIdx
-      flashWrongPair: null, // { left, right }
+      lockedLefts: {},
+      flashWrongPair: null,
       matchMistakes: 0,
       // Uraian state
       uraianRevealed: false,
-      // Story popup
+      // Floating Panels
       storyOpen: false,
+      storySpeaking: false,
+      scratchOpen: false,
+      scratchDataUrl: null,
       // Feedback
       feedback: null, // null | { kind: "ok"|"warn", text: string, done: bool }
       ttsError: "",
@@ -938,9 +1023,40 @@
     }
 
     // =========================================================
-    // 3. Tombol 🔊 Baca Soal (Neural MP3 + Smart Web Speech fallback)
+    // 3. Tombol 🔊 Baca Soal & Cerita (Neural MP3 + Smart Web Speech)
     // =========================================================
     let ttsAudio = null;
+    const preloadedUrls = new Set();
+
+    function preloadUrl(url, kind) {
+      if (!url || preloadedUrls.has(url)) return;
+      preloadedUrls.add(url);
+      if (kind === "image") {
+        const img = new Image();
+        img.src = url;
+      } else {
+        const a = new Audio();
+        a.preload = "auto";
+        a.src = url;
+      }
+    }
+
+    function preloadNext() {
+      if (state.screen !== "quiz") return;
+      const nextQ = state.questions[state.qIdx + 1];
+      if (!nextQ) return;
+      if (nextQ.audio && !nextQ._optionsShuffled) preloadUrl(nextQ.audio, "audio");
+      if (nextQ.bacaan_audio) preloadUrl(nextQ.bacaan_audio, "audio");
+      if (nextQ.gambar) {
+        const list = Array.isArray(nextQ.gambar) ? nextQ.gambar : [nextQ.gambar];
+        list.forEach(u => preloadUrl(u, "image"));
+      }
+      if (nextQ.tipe === "menjodohkan" && nextQ.opsi && nextQ.opsi.kiri) {
+        nextQ.opsi.kiri.forEach(item => {
+          if (item.gambar) preloadUrl(item.gambar, "image");
+        });
+      }
+    }
 
     function stopSpeech() {
       if (ttsAudio) {
@@ -953,6 +1069,7 @@
         window.speechSynthesis.cancel();
       }
       state.speaking = false;
+      state.storySpeaking = false;
     }
 
     function normalizeSpokenText(text, lang) {
@@ -997,20 +1114,38 @@
       return { voice: candidates[0], anyVoices: true };
     }
 
-    function speakWithWebSpeech(q) {
+    function speakWithWebSpeechText(textToRead, lang, isStory = false) {
       if (!("speechSynthesis" in window)) {
         state.speaking = false;
+        state.storySpeaking = false;
         state.ttsError = "Suara tidak tersedia di browser ini.";
         render();
         return;
       }
       window.speechSynthesis.cancel();
-      const lang = (state.currentSubject && state.currentSubject.lang) || "id-ID";
       const { voice, anyVoices } = pickBestVoice(lang);
       if (anyVoices && !voice) {
         state.ttsError = `Voice ${lang} belum tersedia di perangkat ini.`;
       }
+      const utter = new SpeechSynthesisUtterance(textToRead);
+      utter.lang = lang;
+      utter.rate = 0.96;
+      utter.pitch = 1.04;
+      if (voice) utter.voice = voice;
+      utter.onend = () => { state.speaking = false; state.storySpeaking = false; render(); };
+      utter.onerror = () => {
+        state.speaking = false;
+        state.storySpeaking = false;
+        state.ttsError = `Gagal memutar suara (${lang}).`;
+        render();
+      };
+      if (isStory) state.storySpeaking = true;
+      else state.speaking = true;
+      window.speechSynthesis.speak(utter);
+      render();
+    }
 
+    function buildQuestionSpeechText(q, lang) {
       let textToRead = normalizeSpokenText(q.soal, lang) + ".";
       if (q.tipe === "pg" || q.tipe === "pg_kompleks") {
         if (q.tipe === "pg_kompleks") {
@@ -1022,21 +1157,7 @@
           textToRead += ` ${prefix} ${normalizeSpokenText(opt, lang)}.`;
         });
       }
-
-      const utter = new SpeechSynthesisUtterance(textToRead);
-      utter.lang = lang;
-      utter.rate = 0.96;
-      utter.pitch = 1.04;
-      if (voice) utter.voice = voice;
-      utter.onend = () => { state.speaking = false; render(); };
-      utter.onerror = () => {
-        state.speaking = false;
-        state.ttsError = `Gagal memutar suara (${lang}).`;
-        render();
-      };
-      state.speaking = true;
-      window.speechSynthesis.speak(utter);
-      render();
+      return textToRead;
     }
 
     function speakQuestion() {
@@ -1049,31 +1170,54 @@
       const q = state.questions[state.qIdx];
       if (!q) return;
       stopSpeech();
+      const lang = (state.currentSubject && state.currentSubject.lang) || "id-ID";
 
-      if (q.audio) {
+      // Jika opsi sudah diacak, baca langsung via Web Speech agar urutan A/B/C/D cocok 100% dengan layar
+      if (q.audio && !q._optionsShuffled) {
         if (!ttsAudio) ttsAudio = new Audio();
         ttsAudio.src = q.audio;
-        ttsAudio.onended = () => {
-          state.speaking = false;
-          render();
-        };
-        ttsAudio.onerror = () => {
-          speakWithWebSpeech(q);
-        };
+        ttsAudio.onended = () => { state.speaking = false; render(); };
+        ttsAudio.onerror = () => speakWithWebSpeechText(buildQuestionSpeechText(q, lang), lang, false);
         state.speaking = true;
         const p = ttsAudio.play();
-        if (p && p.catch) {
-          p.catch(() => speakWithWebSpeech(q));
-        }
+        if (p && p.catch) p.catch(() => speakWithWebSpeechText(buildQuestionSpeechText(q, lang), lang, false));
         render();
         return;
       }
 
-      speakWithWebSpeech(q);
+      speakWithWebSpeechText(buildQuestionSpeechText(q, lang), lang, false);
+    }
+
+    function speakStory() {
+      state.ttsError = "";
+      if (state.storySpeaking) {
+        stopSpeech();
+        render();
+        return;
+      }
+      const q = state.questions[state.qIdx];
+      if (!q || !q.bacaan) return;
+      stopSpeech();
+      const lang = (state.currentSubject && state.currentSubject.lang) || "id-ID";
+      const cleanStory = normalizeSpokenText(q.bacaan.replace(/\|/g, ", "), lang);
+
+      if (q.bacaan_audio) {
+        if (!ttsAudio) ttsAudio = new Audio();
+        ttsAudio.src = q.bacaan_audio;
+        ttsAudio.onended = () => { state.storySpeaking = false; render(); };
+        ttsAudio.onerror = () => speakWithWebSpeechText(cleanStory, lang, true);
+        state.storySpeaking = true;
+        const p = ttsAudio.play();
+        if (p && p.catch) p.catch(() => speakWithWebSpeechText(cleanStory, lang, true));
+        render();
+        return;
+      }
+
+      speakWithWebSpeechText(cleanStory, lang, true);
     }
 
     // =========================================================
-    // 4. Data Fetching (?v=timestamp)
+    // 4. Data Fetching, Chunking & Shuffling
     // =========================================================
     async function fetchJSON(path) {
       const sep = path.includes("?") ? "&" : "?";
@@ -1085,7 +1229,8 @@
     function calcMissionCount(totalSoal) {
       if (totalSoal <= 0) return 0;
       if (totalSoal <= 7) return 1;
-      return Math.max(1, Math.round(totalSoal / 6));
+      if (totalSoal <= 9) return 2;
+      return Math.round(totalSoal / 6);
     }
 
     function chunkMissions(questions) {
@@ -1104,10 +1249,44 @@
       return chunks;
     }
 
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function prepareQuestion(qOrig, shuffleOpts) {
+      const q = structuredClone(qOrig);
+      // Selalu acak posisi opsi kanan di menjodohkan (MP3 hanya baca instruksi, aman 100%)
+      if (q.tipe === "menjodohkan" && q.opsi && Array.isArray(q.opsi.kanan)) {
+        const m = q.opsi.kanan.length;
+        const perm = shuffleArray([...Array(m).keys()]);
+        const oldToNew = {};
+        perm.forEach((oldIdx, newIdx) => { oldToNew[oldIdx] = newIdx; });
+        q.opsi.kanan = perm.map(oldIdx => q.opsi.kanan[oldIdx]);
+        q.jawaban = q.jawaban.map(oldIdx => oldToNew[oldIdx]);
+      } else if (shuffleOpts && (q.tipe === "pg" || q.tipe === "pg_kompleks") && q.opsi.length > 2) {
+        const m = q.opsi.length;
+        const perm = shuffleArray([...Array(m).keys()]);
+        const oldToNew = {};
+        perm.forEach((oldIdx, newIdx) => { oldToNew[oldIdx] = newIdx; });
+        q.opsi = perm.map(oldIdx => q.opsi[oldIdx]);
+        if (q.tipe === "pg") {
+          q.jawaban = oldToNew[q.jawaban];
+        } else {
+          q.jawaban = q.jawaban.map(oldIdx => oldToNew[oldIdx]).sort((a, b) => a - b);
+        }
+        q._optionsShuffled = true;
+      }
+      return q;
+    }
+
     async function initApp() {
       try {
         const list = await fetchJSON("data/index.json");
-        // Hanya tampilkan mapel berstatus "audited"
         state.subjects = list.filter(s => s.status === "audited");
         render();
       } catch (err) {
@@ -1126,8 +1305,11 @@
       try {
         const data = await fetchJSON(`data/${subjectId}.json`);
         const cleanQuestions = (data.soal || []).filter(q => !q.needs_review);
+        const quizPool = cleanQuestions.filter(q => q.tipe !== "uraian");
+        const uraianPool = cleanQuestions.filter(q => q.tipe === "uraian");
         state.currentSubject = data;
-        state.missions = chunkMissions(cleanQuestions);
+        state.missions = chunkMissions(quizPool);
+        state.uraianMissions = chunkMissions(uraianPool);
         state.screen = "missions";
         render();
       } catch (err) {
@@ -1135,12 +1317,37 @@
       }
     }
 
-    function startMission(missionIdx) {
+    function toggleShuffleOpts() {
+      state.progress.shuffleOpts = !state.progress.shuffleOpts;
+      saveProgress();
+      render();
+    }
+
+    function startMission(missionIdx, isUraian = false) {
       getAudioCtx();
       stopSpeech();
       state.isRetryMode = false;
+      state.isUraianSession = isUraian;
       state.currentMissionIdx = missionIdx;
-      state.questions = state.missions[missionIdx].map(q => structuredClone(q));
+      const rawChunk = isUraian ? state.uraianMissions[missionIdx] : state.missions[missionIdx];
+      const shuf = !!state.progress.shuffleOpts;
+      const list = shuf ? shuffleArray(rawChunk) : rawChunk;
+      state.questions = list.map(q => prepareQuestion(q, shuf));
+      resetSessionRun();
+      state.screen = "quiz";
+      render();
+    }
+
+    function startRandomChallenge() {
+      getAudioCtx();
+      stopSpeech();
+      const pool = (state.currentSubject.soal || []).filter(q => !q.needs_review && q.tipe !== "uraian");
+      if (!pool.length) return;
+      state.isRetryMode = true;
+      state.isUraianSession = false;
+      state.currentMissionIdx = null;
+      const picked = shuffleArray(pool).slice(0, Math.min(10, pool.length));
+      state.questions = picked.map(q => prepareQuestion(q, !!state.progress.shuffleOpts));
       resetSessionRun();
       state.screen = "quiz";
       render();
@@ -1154,8 +1361,10 @@
       const pool = (state.currentSubject.soal || []).filter(q => !q.needs_review && wrongIds.has(q.id));
       if (!pool.length) return;
       state.isRetryMode = true;
+      state.isUraianSession = false;
       state.currentMissionIdx = null;
-      state.questions = pool.slice(0, 7).map(q => structuredClone(q));
+      const picked = shuffleArray(pool).slice(0, 7);
+      state.questions = picked.map(q => prepareQuestion(q, !!state.progress.shuffleOpts));
       resetSessionRun();
       state.screen = "quiz";
       render();
@@ -1180,6 +1389,8 @@
       state.matchMistakes = 0;
       state.uraianRevealed = false;
       state.storyOpen = false;
+      state.scratchOpen = false;
+      state.scratchDataUrl = null;
       state.feedback = null;
       state.ttsError = "";
     }
@@ -1248,9 +1459,10 @@
       } else {
         sfxWarn();
         recordWrong(q.id);
+        const note = q.pembahasan ? ` — ${q.pembahasan}` : "";
         state.feedback = {
           kind: "warn",
-          text: `Jawabannya: ${revealText}`,
+          text: `Jawabannya: ${revealText}${note}`,
           done: true
         };
         render();
@@ -1302,7 +1514,6 @@
       completeQuestion(isCorrect, q.jawaban[0]);
     }
 
-    // Menjodohkan: Tap kiri lalu tap kanan -> langsung cek pasangan
     function tapMatchLeft(leftIdx) {
       getAudioCtx();
       if (state.feedback && state.feedback.done) return;
@@ -1315,7 +1526,6 @@
       getAudioCtx();
       if (state.feedback && state.feedback.done) return;
       if (state.activeLeft === null) return;
-      // Ignore if right card already locked
       if (Object.values(state.lockedLefts).includes(rightIdx)) return;
 
       const q = state.questions[state.qIdx];
@@ -1326,14 +1536,12 @@
         state.lockedLefts[leftIdx] = rightIdx;
         state.activeLeft = null;
         sfxCorrect();
-        // Auto-select next unlocked left for speed
         for (let i = 0; i < q.opsi.kiri.length; i++) {
           if (state.lockedLefts[i] === undefined) {
             state.activeLeft = i;
             break;
           }
         }
-        // Check if all matched
         if (Object.keys(state.lockedLefts).length === q.opsi.kiri.length) {
           const pts = state.matchMistakes === 0 ? 1 : 0.5;
           state.pointsEarned += pts;
@@ -1347,7 +1555,6 @@
         }
         render();
       } else {
-        // Salah: kedua kartu goyang kuning lalu kembali netral
         state.matchMistakes++;
         sfxWarn();
         state.flashWrongPair = { left: leftIdx, right: rightIdx };
@@ -1363,7 +1570,6 @@
       }
     }
 
-    // Uraian: mode self-check
     function revealUraian() {
       getAudioCtx();
       state.uraianRevealed = true;
@@ -1402,9 +1608,10 @@
       if (!state.isRetryMode && state.currentMissionIdx !== null) {
         const mid = state.currentSubject.id;
         if (!state.progress.stars[mid]) state.progress.stars[mid] = {};
-        const prev = state.progress.stars[mid][state.currentMissionIdx] || 0;
+        const key = state.isUraianSession ? `u_${state.currentMissionIdx}` : String(state.currentMissionIdx);
+        const prev = state.progress.stars[mid][key] || 0;
         if (stars > prev) {
-          state.progress.stars[mid][state.currentMissionIdx] = stars;
+          state.progress.stars[mid][key] = stars;
           saveProgress();
         }
       }
@@ -1417,14 +1624,102 @@
     function retryWrongInSession() {
       if (!state.wrongThisSession.length) return;
       state.isRetryMode = true;
-      state.questions = state.wrongThisSession.map(q => structuredClone(q));
+      state.questions = shuffleArray(state.wrongThisSession).map(q => prepareQuestion(q, !!state.progress.shuffleOpts));
       resetSessionRun();
       state.screen = "quiz";
       render();
     }
 
     // =========================================================
-    // 6. Render Views
+    // 6. Scratchpad Canvas (Khusus Matematika & Primary Math)
+    // =========================================================
+    function toggleScratch(open) {
+      if (open) state.storyOpen = false;
+      state.scratchOpen = open;
+      render();
+    }
+
+    function clearScratch() {
+      state.scratchDataUrl = null;
+      const canvas = document.getElementById("scratch-canvas");
+      if (canvas) {
+        const ctx = canvas.getContext("2d");
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+    }
+
+    function initScratchCanvas() {
+      const canvas = document.getElementById("scratch-canvas");
+      if (!canvas) return;
+      const rect = canvas.getBoundingClientRect();
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+      canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+      const ctx = canvas.getContext("2d");
+      ctx.scale(dpr, dpr);
+      ctx.strokeStyle = "#1E293B";
+      ctx.lineWidth = 4;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+
+      if (state.scratchDataUrl) {
+        const img = new Image();
+        img.onload = () => ctx.drawImage(img, 0, 0, rect.width, rect.height);
+        img.src = state.scratchDataUrl;
+      }
+
+      let drawing = false;
+      function getPos(e) {
+        const r = canvas.getBoundingClientRect();
+        return { x: e.clientX - r.left, y: e.clientY - r.top };
+      }
+
+      canvas.onpointerdown = (e) => {
+        e.preventDefault();
+        drawing = true;
+        canvas.setPointerCapture(e.pointerId);
+        const p = getPos(e);
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y);
+      };
+      canvas.onpointermove = (e) => {
+        if (!drawing) return;
+        const p = getPos(e);
+        ctx.lineTo(p.x, p.y);
+        ctx.stroke();
+      };
+      const finishStroke = () => {
+        if (!drawing) return;
+        drawing = false;
+        try { state.scratchDataUrl = canvas.toDataURL(); } catch (err) {}
+      };
+      canvas.onpointerup = finishStroke;
+      canvas.onpointercancel = finishStroke;
+    }
+
+    // =========================================================
+    // 7. Reset Progress (Inline 2-Step Confirm)
+    // =========================================================
+    function askResetProgress() {
+      state.confirmReset = true;
+      render();
+    }
+
+    function cancelResetProgress() {
+      state.confirmReset = false;
+      render();
+    }
+
+    function confirmResetProgress() {
+      state.progress.stars = {};
+      state.progress.wrong = {};
+      state.confirmReset = false;
+      saveProgress();
+      render();
+    }
+
+    // =========================================================
+    // 8. Render Views
     // =========================================================
     function escapeHtml(str) {
       return String(str || "")
@@ -1459,7 +1754,9 @@
     function renderHome() {
       const cards = state.subjects.map(s => {
         const meta = SUBJECT_META[s.id] || { icon: "📚", color: "#4F46E5", bg: "#EEF2FF" };
-        const totalMissions = calcMissionCount(s.jumlah_soal);
+        const qCount = s.jumlah_kuis ?? s.jumlah_soal;
+        const uCount = s.jumlah_uraian ?? 0;
+        const totalMissions = calcMissionCount(qCount) + calcMissionCount(uCount);
         const starMap = state.progress.stars[s.id] || {};
         const doneMissions = Object.values(starMap).filter(v => v > 0).length;
         const totalStars = Object.values(starMap).reduce((a, b) => a + b, 0);
@@ -1478,13 +1775,21 @@
         `;
       }).join("");
 
+      const resetControls = state.confirmReset
+        ? `<button class="nav-btn mute-on" onclick="confirmResetProgress()">Yakin Hapus?</button>
+           <button class="nav-btn" onclick="cancelResetProgress()">Batal</button>`
+        : `<button class="nav-btn" onclick="askResetProgress()">🗑️ Reset</button>`;
+
       return `
         <div class="home-header">
           <div>
             <h1 class="home-title">Latihan Ujian Kelas 3</h1>
             <p class="home-sub">Pilih mata pelajaran di bawah ini</p>
           </div>
-          ${renderMuteBtn()}
+          <div class="home-actions">
+            ${resetControls}
+            ${renderMuteBtn()}
+          </div>
         </div>
         <div class="subject-grid">
           ${cards || `<div class="card">Belum ada mapel siap.</div>`}
@@ -1500,12 +1805,24 @@
       );
 
       const missionBtns = state.missions.map((chunk, idx) => {
-        const earned = (state.progress.stars[subj.id] || {})[idx] || 0;
+        const earned = (state.progress.stars[subj.id] || {})[String(idx)] || 0;
         const stars = "⭐".repeat(earned) + "☆".repeat(3 - earned);
         return `
-          <button class="mission-btn ${earned > 0 ? "done" : ""}" onclick="startMission(${idx})">
+          <button class="mission-btn ${earned > 0 ? "done" : ""}" onclick="startMission(${idx}, false)">
             <span style="font-size:20px;font-weight:800;">Misi ${idx + 1}</span>
             <span style="font-size:16px;font-weight:700;color:var(--muted);">${chunk.length} soal</span>
+            <span style="font-size:22px;color:var(--star);letter-spacing:2px;">${stars}</span>
+          </button>
+        `;
+      }).join("");
+
+      const uraianBtns = state.uraianMissions.map((chunk, idx) => {
+        const earned = (state.progress.stars[subj.id] || {})[`u_${idx}`] || 0;
+        const stars = "⭐".repeat(earned) + "☆".repeat(3 - earned);
+        return `
+          <button class="mission-btn ${earned > 0 ? "done" : ""}" onclick="startMission(${idx}, true)">
+            <span style="font-size:20px;font-weight:800;">Uraian ${idx + 1}</span>
+            <span style="font-size:16px;font-weight:700;color:var(--muted);">${chunk.length} soal esai</span>
             <span style="font-size:22px;color:var(--star);letter-spacing:2px;">${stars}</span>
           </button>
         `;
@@ -1525,11 +1842,25 @@
                 <div style="font-size:16px;font-weight:700;color:var(--muted);">Pilih misi (5–7 soal per misi)</div>
               </div>
             </div>
+          </div>
+
+          <div class="mission-toolbar">
+            <button class="nav-btn ${state.progress.shuffleOpts ? "active-toggle" : ""}" onclick="toggleShuffleOpts()">
+              🔀 Acak Soal & Opsi: ${state.progress.shuffleOpts ? "Nyala" : "Mati"}
+            </button>
+            <button class="cta-btn" onclick="startRandomChallenge()">🎲 Kuis Acak (10 Soal)</button>
             ${wrongList.length > 0 ? `
               <button class="cta-btn accent" onclick="startWrongRetry()">Ulang Salah (${wrongList.length})</button>
             ` : ""}
           </div>
+
+          <div class="mission-section-title">Misi Kuis</div>
           <div class="mission-grid">${missionBtns}</div>
+
+          ${uraianBtns ? `
+            <div class="mission-section-title">Latihan Uraian (Cek Sendiri)</div>
+            <div class="mission-grid">${uraianBtns}</div>
+          ` : ""}
         </div>
       `;
     }
@@ -1543,6 +1874,7 @@
       const liveStars = projectedPct >= 85 ? 3 : projectedPct >= 60 ? 2 : (state.pointsEarned > 0 ? 1 : 0);
       const liveStarStr = "⭐".repeat(liveStars) + "☆".repeat(3 - liveStars);
       const locked = state.feedback && state.feedback.done;
+      const isMath = state.currentSubject && (state.currentSubject.id === "mtk" || state.currentSubject.id === "p_math");
 
       let interactiveHtml = "";
       let bottomCta = "";
@@ -1582,12 +1914,14 @@
         }
       } else if (q.tipe === "isian") {
         const ansStr = (q.jawaban || []).join(" ");
+        const isNumeric = q.jawaban && q.jawaban.length > 0 && /^\d[\d.,]*$/.test(q.jawaban[0].trim());
         let chips = [];
         if (ansStr.includes("<") || ansStr.includes(">")) chips = ["<", ">"];
         else if (ansStr.includes("a.m") || ansStr.includes("p.m")) chips = ["a.m", "p.m"];
         interactiveHtml = `
           <div class="isian-wrap">
             <input id="isian-input" class="isian-input" type="text"
+              ${isNumeric ? 'inputmode="numeric" pattern="[0-9.,]*"' : ""}
               placeholder="Ketik jawaban di sini..."
               value="${escapeHtml(state.isianVal)}"
               ${locked ? "disabled" : ""}
@@ -1649,7 +1983,7 @@
         `;
       } else if (q.tipe === "uraian") {
         interactiveHtml = state.uraianRevealed
-          ? `<div class="feedback-pill ok" style="font-size:20px;">Contoh jawaban: ${escapeHtml(Array.isArray(q.jawaban) ? q.jawaban.join(" / ") : q.jawaban)}</div>`
+          ? `<div class="feedback-pill ok" style="font-size:20px;align-items:flex-start;">Contoh jawaban: ${escapeHtml(Array.isArray(q.jawaban) ? q.jawaban.join(" / ") : q.jawaban)}</div>`
           : `<button class="cta-btn" onclick="revealUraian()">Tampilkan Contoh Jawaban</button>`;
         if (state.uraianRevealed) {
           bottomCta = `
@@ -1664,13 +1998,18 @@
       }
 
       const imgs = q.gambar ? (Array.isArray(q.gambar) ? q.gambar : [q.gambar]) : [];
+      const modeLabel = state.isRetryMode
+        ? "Acak/Ulang"
+        : state.isUraianSession
+          ? `Uraian ${(state.currentMissionIdx ?? 0) + 1}`
+          : `Misi ${(state.currentMissionIdx ?? 0) + 1}`;
 
       return `
         <div class="topbar">
           <button class="nav-btn" onclick="backToMissions()">← Menu</button>
           <div class="quiz-progress">
             <div class="quiz-progress-top">
-              <span>${state.isRetryMode ? "Ulang" : `Misi ${(state.currentMissionIdx ?? 0) + 1}`} ${state.qIdx + 1}/${total}</span>
+              <span>${modeLabel} • ${state.qIdx + 1}/${total}</span>
               <span class="stars-inline">${liveStarStr}</span>
             </div>
             <div class="progress-track">
@@ -1690,7 +2029,10 @@
               ${q.tipe === "pg_kompleks" ? `<div class="q-subnote">Pilih lebih dari 1</div>` : ""}
               ${state.ttsError ? `<div class="tts-error">${escapeHtml(state.ttsError)}</div>` : ""}
             </div>
-            ${q.bacaan ? `<button class="story-btn" onclick="toggleStory(true)">📖 Baca Cerita</button>` : ""}
+            <div class="q-tools">
+              ${isMath ? `<button class="scratch-btn" onclick="toggleScratch(true)">✏️ Coretan</button>` : ""}
+              ${q.bacaan ? `<button class="story-btn" onclick="toggleStory(true)">📖 Baca Cerita</button>` : ""}
+            </div>
           </div>
 
           ${imgs.length ? `<div class="q-img-wrap">${imgs.map(im => `<img src="${escapeHtml(im)}" alt="Gambar soal" />`).join("")}</div>` : ""}
@@ -1707,17 +2049,37 @@
 
         ${state.storyOpen && q.bacaan ? `
           <div class="story-panel">
-            <div style="display:flex;align-items:center;justify-content:space-between;">
+            <div class="panel-header">
               <span style="font-size:20px;font-weight:800;">📖 Cerita / Tabel</span>
-              <button class="nav-btn" onclick="toggleStory(false)">Tutup ✕</button>
+              <div class="panel-actions">
+                <button class="speak-btn ${state.storySpeaking ? "speaking" : ""}" onclick="speakStory()">
+                  ${state.storySpeaking ? "⏹️ Stop" : "🔊 Baca"}
+                </button>
+                <button class="nav-btn" onclick="toggleStory(false)">Tutup ✕</button>
+              </div>
             </div>
             <div class="story-body">${renderStoryContent(q.bacaan)}</div>
+          </div>
+        ` : ""}
+
+        ${state.scratchOpen ? `
+          <div class="scratch-panel">
+            <div class="panel-header">
+              <span style="font-size:20px;font-weight:800;">✏️ Papan Coret-Coret</span>
+              <div class="panel-actions">
+                <button class="nav-btn" onclick="clearScratch()">Hapus</button>
+                <button class="nav-btn" onclick="toggleScratch(false)">Tutup ✕</button>
+              </div>
+            </div>
+            <canvas id="scratch-canvas"></canvas>
           </div>
         ` : ""}
       `;
     }
 
     function toggleStory(open) {
+      if (open) state.scratchOpen = false;
+      else if (state.storySpeaking) stopSpeech();
       state.storyOpen = open;
       render();
     }
@@ -1740,7 +2102,8 @@
         return `<span class="star-anim" style="animation-delay:${i * 0.28}s">${ch}</span>`;
       }).join("");
 
-      const hasNextMission = !state.isRetryMode && state.currentMissionIdx !== null && (state.currentMissionIdx + 1 < state.missions.length);
+      const pool = state.isUraianSession ? state.uraianMissions : state.missions;
+      const hasNextMission = !state.isRetryMode && state.currentMissionIdx !== null && (state.currentMissionIdx + 1 < pool.length);
       const wrongCount = state.wrongThisSession.length;
 
       return `
@@ -1758,7 +2121,7 @@
             <button class="cta-btn accent" ${wrongCount === 0 ? "disabled" : ""} onclick="retryWrongInSession()">
               Ulang soal yang salah (${wrongCount})
             </button>
-            <button class="cta-btn" onclick="${hasNextMission ? `startMission(${state.currentMissionIdx + 1})` : "backToMissions()"}">
+            <button class="cta-btn" onclick="${hasNextMission ? `startMission(${state.currentMissionIdx + 1}, ${state.isUraianSession})` : "backToMissions()"}">
               Lanjut misi berikut
             </button>
           </div>
@@ -1768,6 +2131,7 @@
 
     function goHome() {
       stopSpeech();
+      state.confirmReset = false;
       state.screen = "home";
       render();
     }
@@ -1785,6 +2149,11 @@
       else if (state.screen === "missions") app.innerHTML = renderMissions();
       else if (state.screen === "quiz") app.innerHTML = renderQuiz();
       else if (state.screen === "summary") app.innerHTML = renderSummary();
+
+      if (state.screen === "quiz") {
+        preloadNext();
+        if (state.scratchOpen) initScratchCanvas();
+      }
     }
 
     if ("speechSynthesis" in window && window.speechSynthesis.onvoiceschanged !== undefined) {

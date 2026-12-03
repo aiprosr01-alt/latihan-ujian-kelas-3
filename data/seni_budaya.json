@@ -778,6 +778,81 @@
       "gambar": null,
       "needs_review": false,
       "audio": "assets/audio/seni_budaya/seni_budaya_45.mp3"
+    },
+    {
+      "id": "seni_budaya_u1",
+      "num": "U1",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Jelaskan perbedaan antara komik konvensional dan komik montase!",
+      "opsi": [],
+      "jawaban": [
+        "Komik Konvensional digambar dan ditulis tangan secara manual. Komik Montase dibuat dengan memotong beberapa gambar lalu menempelkannya menjadi cerita."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_u1.mp3"
+    },
+    {
+      "id": "seni_budaya_u2",
+      "num": "U2",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Jelaskan apa yang dimaksud dengan tekstur semu dan berikan 1 contohnya!",
+      "opsi": [],
+      "jawaban": [
+        "Sifat permukaan benda yang terlihat kasar atau berlekuk, tetapi saat diraba terasa halus (contoh: lukisan pemandangan atau foto batu)."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_u2.mp3"
+    },
+    {
+      "id": "seni_budaya_u3",
+      "num": "U3",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Tuliskan masing-masing 3 contoh alat dan bahan dalam kegiatan menggambar!",
+      "opsi": [],
+      "jawaban": [
+        "Alat gambar: Pensil, penghapus, krayon, spidol, kuas. | Bahan gambar: Kertas gambar, kanvas, kertas karton, cat air/akrilik."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_u3.mp3"
+    },
+    {
+      "id": "seni_budaya_u4",
+      "num": "U4",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkan 3 contoh alat musik ritmis dan 3 contoh alat musik melodis!",
+      "opsi": [],
+      "jawaban": [
+        "Ritmis: Kendang, tamborin, triangle, marakas, drum. | Melodis: Pianika, seruling/rekorder, angklung, piano, gitar."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_u4.mp3"
+    },
+    {
+      "id": "seni_budaya_u5",
+      "num": "U5",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Mengapa ekspresi wajah (mimik) sangat penting dalam pertunjukan pantomim?",
+      "opsi": [],
+      "jawaban": [
+        "Karena dalam pantomim pemain tidak berbicara (tanpa dialog), sehingga ekspresi wajah dan gerak tubuh menjadi alat utama menyampaikan cerita."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/seni_budaya/seni_budaya_u5.mp3"
     }
   ]
 }

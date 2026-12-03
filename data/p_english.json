@@ -91,7 +91,8 @@
       "jawaban": 0,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/p_english/p_english_5.mp3"
+      "audio": "assets/audio/p_english/p_english_5.mp3",
+      "bacaan_audio": "assets/audio/_stories/p_english_9f513533b2.mp3"
     },
     {
       "id": "p_english_6",
@@ -109,7 +110,8 @@
       "jawaban": 1,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/p_english/p_english_6.mp3"
+      "audio": "assets/audio/p_english/p_english_6.mp3",
+      "bacaan_audio": "assets/audio/_stories/p_english_9f513533b2.mp3"
     },
     {
       "id": "p_english_7",
@@ -127,7 +129,8 @@
       "jawaban": 0,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/p_english/p_english_7.mp3"
+      "audio": "assets/audio/p_english/p_english_7.mp3",
+      "bacaan_audio": "assets/audio/_stories/p_english_9f513533b2.mp3"
     },
     {
       "id": "p_english_8",
@@ -145,7 +148,8 @@
       "jawaban": 2,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/p_english/p_english_8.mp3"
+      "audio": "assets/audio/p_english/p_english_8.mp3",
+      "bacaan_audio": "assets/audio/_stories/p_english_9f513533b2.mp3"
     },
     {
       "id": "p_english_9",
@@ -163,7 +167,8 @@
       "jawaban": 1,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/p_english/p_english_9.mp3"
+      "audio": "assets/audio/p_english/p_english_9.mp3",
+      "bacaan_audio": "assets/audio/_stories/p_english_9f513533b2.mp3"
     },
     {
       "id": "p_english_10",
@@ -559,6 +564,141 @@
       "gambar": null,
       "needs_review": false,
       "audio": "assets/audio/p_english/p_english_30.mp3"
+    },
+    {
+      "id": "p_english_u1",
+      "num": "U1",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Make a short dialogue about toy!",
+      "opsi": [],
+      "jawaban": [
+        "A: Do you like toy car? B: Yes, I do. A: Do you like doll? B: Yes, I do."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_u1.mp3"
+    },
+    {
+      "id": "p_english_u2",
+      "num": "U2",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "What is inside Hyunsuk's toy box? Write 4 toys!",
+      "opsi": [],
+      "jawaban": [
+        "Train set, ball, robot, teddy bear."
+      ],
+      "gambar": "assets/p_english/img_05.jpeg",
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_u2.mp3"
+    },
+    {
+      "id": "p_english_u3",
+      "num": "U3",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Arrange these words: a) I - like - don't - puppet - the  b) They - a - big - have - toy - box",
+      "opsi": [],
+      "jawaban": [
+        "a) I don't like the puppet.  |  b) They have a big toy box."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_u3.mp3"
+    },
+    {
+      "id": "p_english_u4",
+      "num": "U4",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Why should we eat breakfast? Give 3 reasons!",
+      "opsi": [],
+      "jawaban": [
+        "1) Give us energy, 2) Help us study, 3) Help us focus at school."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_u4.mp3"
+    },
+    {
+      "id": "p_english_u5",
+      "num": "U5",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Write the steps how to make a sandwich!",
+      "opsi": [],
+      "jawaban": [
+        "1) Slice butter, 2) Put lettuce, 3) Put tomato, 4) Put meat, 5) Put bread."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_u5.mp3"
+    },
+    {
+      "id": "p_english_u6",
+      "num": "U6",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Write 5 toys that you know!",
+      "opsi": [],
+      "jawaban": [
+        "Robot, puppet, dollhouse, toy car, doll."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_u6.mp3"
+    },
+    {
+      "id": "p_english_u7",
+      "num": "U7",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Make a sentence from: a) Breakfast  b) Lunch",
+      "opsi": [],
+      "jawaban": [
+        "a) I have rice for breakfast.  |  b) I have rice for lunch."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_u7.mp3"
+    },
+    {
+      "id": "p_english_u8",
+      "num": "U8",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Arrange the words: a) Have - a - toy - we - big  b) Favourite - toy - my - is teddy bear",
+      "opsi": [],
+      "jawaban": [
+        "a) We have a big toy.  |  b) My favourite toy is teddy bear."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_u8.mp3"
+    },
+    {
+      "id": "p_english_u9",
+      "num": "U9",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Make one short dialogue about toys and meals!",
+      "opsi": [],
+      "jawaban": [
+        "A: Do you like toy car? B: No, I don't like it. A: Do you like train set? B: Yes, I do."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/p_english/p_english_u9.mp3"
     }
   ]
 }

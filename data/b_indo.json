@@ -19,7 +19,8 @@
       "jawaban": 0,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/b_indo/b_indo_1.mp3"
+      "audio": "assets/audio/b_indo/b_indo_1.mp3",
+      "bacaan_audio": "assets/audio/_stories/b_indo_6b5435677f.mp3"
     },
     {
       "id": "b_indo_2",
@@ -37,7 +38,8 @@
       "jawaban": 2,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/b_indo/b_indo_2.mp3"
+      "audio": "assets/audio/b_indo/b_indo_2.mp3",
+      "bacaan_audio": "assets/audio/_stories/b_indo_6b5435677f.mp3"
     },
     {
       "id": "b_indo_3",
@@ -55,7 +57,8 @@
       "jawaban": 3,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/b_indo/b_indo_3.mp3"
+      "audio": "assets/audio/b_indo/b_indo_3.mp3",
+      "bacaan_audio": "assets/audio/_stories/b_indo_6b5435677f.mp3"
     },
     {
       "id": "b_indo_4",
@@ -73,7 +76,8 @@
       "jawaban": 3,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/b_indo/b_indo_4.mp3"
+      "audio": "assets/audio/b_indo/b_indo_4.mp3",
+      "bacaan_audio": "assets/audio/_stories/b_indo_6b5435677f.mp3"
     },
     {
       "id": "b_indo_5",
@@ -91,7 +95,8 @@
       "jawaban": 0,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/b_indo/b_indo_5.mp3"
+      "audio": "assets/audio/b_indo/b_indo_5.mp3",
+      "bacaan_audio": "assets/audio/_stories/b_indo_6b5435677f.mp3"
     },
     {
       "id": "b_indo_6",
@@ -109,7 +114,8 @@
       "jawaban": 2,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/b_indo/b_indo_6.mp3"
+      "audio": "assets/audio/b_indo/b_indo_6.mp3",
+      "bacaan_audio": "assets/audio/_stories/b_indo_2b87c7295a.mp3"
     },
     {
       "id": "b_indo_7",
@@ -127,7 +133,8 @@
       "jawaban": 1,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/b_indo/b_indo_7.mp3"
+      "audio": "assets/audio/b_indo/b_indo_7.mp3",
+      "bacaan_audio": "assets/audio/_stories/b_indo_2b87c7295a.mp3"
     },
     {
       "id": "b_indo_8",
@@ -145,7 +152,8 @@
       "jawaban": 2,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/b_indo/b_indo_8.mp3"
+      "audio": "assets/audio/b_indo/b_indo_8.mp3",
+      "bacaan_audio": "assets/audio/_stories/b_indo_2b87c7295a.mp3"
     },
     {
       "id": "b_indo_9",
@@ -163,7 +171,8 @@
       "jawaban": 1,
       "gambar": null,
       "needs_review": false,
-      "audio": "assets/audio/b_indo/b_indo_9.mp3"
+      "audio": "assets/audio/b_indo/b_indo_9.mp3",
+      "bacaan_audio": "assets/audio/_stories/b_indo_2b87c7295a.mp3"
     },
     {
       "id": "b_indo_10",
@@ -916,6 +925,156 @@
       "gambar": null,
       "needs_review": false,
       "audio": "assets/audio/b_indo/b_indo_51.mp3"
+    },
+    {
+      "id": "b_indo_u1",
+      "num": "U1",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Jelaskan arti dari: a) Fiksi  b) Fakta",
+      "opsi": [],
+      "jawaban": [
+        "a) Fiksi: cerita khayalan atau peristiwa tidak nyata. b) Fakta: cerita atau kejadian yang benar-benar terjadi dan dapat dibuktikan."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_u1.mp3"
+    },
+    {
+      "id": "b_indo_u2",
+      "num": "U2",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Perbaiki tanda baca dan huruf kapital: a) toni membeli salak bali di bekasi  b) ketika bayu berlibur ke bandung, dia membawa oleh-oleh pisang ambon",
+      "opsi": [],
+      "jawaban": [
+        "a) Toni membeli salak bali di Bekasi. b) Ketika Bayu berlibur ke Bandung, dia membawa oleh-oleh pisang ambon."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_u2.mp3"
+    },
+    {
+      "id": "b_indo_u3",
+      "num": "U3",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sempurnakan kalimat langsung berikut: a) ibu berkata saya mau pergi ke pasar  b) mengapa kamu belum tidur tanya ibu  c) ayo kita jaga kebersihan kelas seru guru",
+      "opsi": [],
+      "jawaban": [
+        "a) Ibu berkata, \"Saya mau pergi ke pasar.\" b) \"Mengapa kamu belum tidur?\" tanya Ibu. c) \"Ayo kita jaga kebersihan kelas!\" seru Guru."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_u3.mp3"
+    },
+    {
+      "id": "b_indo_u4",
+      "num": "U4",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkan dan jelaskan kegunaan kata tanya (Apa, Siapa, Kapan, Di mana, Mengapa, Bagaimana)!",
+      "opsi": [],
+      "jawaban": [
+        "Apa (benda/perbuatan), Siapa (orang), Kapan (waktu), Di mana (tempat), Mengapa (sebab/alasan), Bagaimana (cara/keadaan)."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_u4.mp3"
+    },
+    {
+      "id": "b_indo_u5",
+      "num": "U5",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Tulislah 2 contoh kalimat tunggal berpola S-P-O dari kata: a) Bermain  b) Menulis",
+      "opsi": [],
+      "jawaban": [
+        "a) Rudi (S) bermain (P) bola (O).  b) Siti (S) menulis (P) surat (O)."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_u5.mp3"
+    },
+    {
+      "id": "b_indo_u6",
+      "num": "U6",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Bersembunyi di balik pintu saat bermain petak umpet: aman atau tidak aman? Jelaskan alasannya!",
+      "opsi": [],
+      "jawaban": [
+        "Aman, karena terlindung di dalam rumah dan tidak berbahaya."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_u6.mp3"
+    },
+    {
+      "id": "b_indo_u7",
+      "num": "U7",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Bersembunyi di atas pohon saat bermain petak umpet: aman atau tidak aman? Jelaskan alasannya!",
+      "opsi": [],
+      "jawaban": [
+        "Tidak aman, karena ranting pohon bisa patah dan kita bisa terjatuh."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_u7.mp3"
+    },
+    {
+      "id": "b_indo_u8",
+      "num": "U8",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Bersembunyi di kolam / dalam air saat bermain petak umpet: aman atau tidak aman? Jelaskan alasannya!",
+      "opsi": [],
+      "jawaban": [
+        "Tidak aman, karena bisa terpeleset atau tenggelam."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_u8.mp3"
+    },
+    {
+      "id": "b_indo_u9",
+      "num": "U9",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Bersembunyi di gudang saat bermain petak umpet: aman atau tidak aman? Jelaskan alasannya!",
+      "opsi": [],
+      "jawaban": [
+        "Tidak aman, karena ruangannya gelap, pengap, dan banyak barang berdebu atau benda tajam."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_u9.mp3"
+    },
+    {
+      "id": "b_indo_u10",
+      "num": "U10",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Buatlah kalimat tanya menggunakan kata tanya: a) Mengapa  b) Bagaimana",
+      "opsi": [],
+      "jawaban": [
+        "a) Mengapa kamu belum mengerjakan tugas sekolah?  b) Bagaimana cara membuat kue bolu yang lembut?"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/b_indo/b_indo_u10.mp3"
     }
   ]
 }

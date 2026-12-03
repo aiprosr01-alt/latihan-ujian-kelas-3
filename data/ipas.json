@@ -564,6 +564,81 @@
       "gambar": null,
       "needs_review": false,
       "audio": "assets/audio/ipas/ipas_29.mp3"
+    },
+    {
+      "id": "ipas_u1",
+      "num": "U1",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Mengapa kita harus menjaga kesehatan tubuh setiap hari?",
+      "opsi": [],
+      "jawaban": [
+        "Agar tubuh tetap kuat, tidak mudah terserang penyakit, serta bisa belajar dan bermain dengan semangat."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_u1.mp3"
+    },
+    {
+      "id": "ipas_u2",
+      "num": "U2",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Apa yang kamu ketahui tentang peninggalan masa lalu di daerahmu? Sebutkan 3 contohnya!",
+      "opsi": [],
+      "jawaban": [
+        "Benda atau bangunan dari zaman dahulu yang masih ada sampai sekarang. Contohnya: Candi Borobudur, keris, batik, dan rumah adat."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_u2.mp3"
+    },
+    {
+      "id": "ipas_u3",
+      "num": "U3",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Bagaimana cara kita menunjukkan sikap peduli kepada teman yang sedang mengalami kesulitan?",
+      "opsi": [],
+      "jawaban": [
+        "Dengan cara menolongnya, menghiburnya, meminjamkan barang/alat tulis yang dibutuhkan, dan tidak mengejeknya."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_u3.mp3"
+    },
+    {
+      "id": "ipas_u4",
+      "num": "U4",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Mengapa tumbuhan sangat membutuhkan cahaya matahari bagi kehidupannya?",
+      "opsi": [],
+      "jawaban": [
+        "Untuk melakukan proses fotosintesis (membuat makanannya sendiri) supaya tumbuhan dapat tumbuh besar dan sehat."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_u4.mp3"
+    },
+    {
+      "id": "ipas_u5",
+      "num": "U5",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Sebutkan 2 contoh sumber energi terbarukan dan jelaskan masing-masing manfaatnya bagi manusia!",
+      "opsi": [],
+      "jawaban": [
+        "Matahari (menjemur pakaian, mengeringkan padi, PLTS) dan Angin (menggerakkan kincir angin dan perahu layar)."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/ipas/ipas_u5.mp3"
     }
   ]
 }

@@ -862,6 +862,111 @@
       "needs_review": false,
       "pembahasan": "400 - 125 = 275 buah",
       "audio": "assets/audio/mtk/mtk_46.mp3"
+    },
+    {
+      "id": "mtk_u1",
+      "num": "U1",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Hitunglah hasil penjumlahan berikut dengan cara bersusun panjang! a) 2.371 + 624 = ....  b) 4.899 + 1.456 = ....",
+      "opsi": [],
+      "jawaban": [
+        "a) 2.371 + 624 = 2.995  |  b) 4.899 + 1.456 = 6.355"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_u1.mp3"
+    },
+    {
+      "id": "mtk_u2",
+      "num": "U2",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Hitunglah hasil perkalian berikut dengan cara bersusun! a) 24 x 5 = ....  b) 56 x 8 = ....",
+      "opsi": [],
+      "jawaban": [
+        "a) 24 x 5 = 120  |  b) 56 x 8 = 448"
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_u2.mp3"
+    },
+    {
+      "id": "mtk_u3",
+      "num": "U3",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Umur Ayah 4 kali umur Ade. Jika umur Ade sekarang adalah 10 tahun, berapa tahun umur Ayah?",
+      "opsi": [],
+      "jawaban": [
+        "Umur Ayah = 4 x 10 tahun = 40 tahun."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_u3.mp3"
+    },
+    {
+      "id": "mtk_u4",
+      "num": "U4",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Perhatikan gambar uang di bawah ini! Kak Siska membawa 2 lembar uang Rp 2.000, 1 lembar uang Rp 1.000, dan 3 keping uang Rp 500. Berapa rupiah jumlah uang Kak Siska semuanya?",
+      "opsi": [],
+      "jawaban": [
+        "(2 x 2.000) + 1.000 + (3 x 500) = 4.000 + 1.000 + 1.500 = Rp 6.500."
+      ],
+      "gambar": "assets/mtk/img_03.png",
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_u4.mp3"
+    },
+    {
+      "id": "mtk_u5",
+      "num": "U5",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Hitunglah hasil operasi hitung campuran berikut: 3.187 - 1.839 + 2.654 = ....",
+      "opsi": [],
+      "jawaban": [
+        "3.187 - 1.839 + 2.654 = 1.348 + 2.654 = 4.002."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_u5.mp3"
+    },
+    {
+      "id": "mtk_u6",
+      "num": "U6",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Di dalam kotak terdapat beberapa bola. Ayah memasukkan 45 bola lagi sehingga sekarang menjadi 125 bola. Tuliskan kalimat matematikanya dan hitung berapa banyak bola mula-mula!",
+      "opsi": [],
+      "jawaban": [
+        "[ ] + 45 = 125 -> Bola mula-mula = 125 - 45 = 80 bola."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_u6.mp3"
+    },
+    {
+      "id": "mtk_u7",
+      "num": "U7",
+      "bagian": "Uraian",
+      "tipe": "uraian",
+      "bacaan": null,
+      "soal": "Perpustakaan kelas memiliki 350 buku. Sebanyak beberapa buku dipinjam siswa sehingga sekarang tersisa 225 buku. Tuliskan kalimat matematikanya dan hitung berapa banyak buku yang dipinjam!",
+      "opsi": [],
+      "jawaban": [
+        "350 - [ ] = 225 -> Buku dipinjam = 350 - 225 = 125 buku."
+      ],
+      "gambar": null,
+      "needs_review": false,
+      "audio": "assets/audio/mtk/mtk_u7.mp3"
     }
   ]
 }
